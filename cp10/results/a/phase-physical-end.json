@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "A-physical-N50-k2-a0": {
+      "valid": 1998,
+      "insufficient": 2
+    },
+    "A-physical-N50-k2-a250": {
+      "valid": 1999,
+      "insufficient": 1
+    },
+    "A-physical-N25-k2-a0": {
+      "valid": 2000
+    },
+    "A-physical-N25-k2-a250": {
+      "valid": 2000
+    }
+  },
+  "seconds": 1505.9103875350047
+}

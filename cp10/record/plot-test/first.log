@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/work/cp10-git/cp10/tools/check_plot_b.py", line 22, in <module>
+    frozen.fig_b()
+  File "/workspace/work/cp10-git/cp10/plot.py", line 79, in fig_b
+    ci(axes[bool(k)],[int(r["N"]) for r in s],s,low="lo",high="hi",label=f"k={k}: "+(str(a) if a else "full"))
+  File "/workspace/work/cp10-git/cp10/plot.py", line 28, in ci
+    ax.errorbar(x,r,yerr=[np.maximum(0,r-lo),np.maximum(0,hi-r)],marker=marker,label=label,capsize=3)
+    ^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'errorbar'

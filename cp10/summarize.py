@@ -300,10 +300,10 @@ def analyze_a():
                         "A_only":diff["A_only"],"B_only":diff["B_only"]})
         if o:
             r=rng(A,Scenario("A",97,n,k,o),identity.domain,5)
-            desc["onset"]={}
+            desc["onset_recovery"]={}
             for name,m in (("all",np.ones(len(p),dtype=bool)),("global_rejected",v["reject"][:,0].astype(bool))):
                 stat=onset_stats(v["winner"][m],o,r)
-                desc["onset"][name]=stat
+                desc["onset_recovery"][name]=stat
                 if not stat["n"]:
                     continue
                 onset_rows.append({"scenario":path.name,"mode":mode,"N":n,"kappa":k/2,"true_onset":o,

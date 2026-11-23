@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/work/cp10-git/cp10/summarize.py", line 397, in <module>
+    {"calibrate":calibrate,"analyze-a":analyze_a,"analyze-b":analyze_b}[action]()
+  File "/workspace/work/cp10-git/cp10/summarize.py", line 330, in analyze_a
+    reference=groups[f"A-conditional-N{g['N']}-k{g['k2']}-a{g['onset']}"]
+              ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: "A-conditional-N25-k2-a{'all': {'n': 2000, 'mean_error': -6.67, 'mean_error_ci95': [-8.44425, -5.013], 'median_error': -10.0, 'median_error_ci95': [-10.0, -10.0], 'mae': 30.25, 'mae_ci95': [29.33725, 31.19425], 'median_ae': 30.0, 'median_ae_ci95': [30.0, 30.0], 'within20': {'reject': 910, 'n': 2000, 'rate': 0.455, 'ci95': [0.433005429123489, 0.4771266870781249]}, 'below': {'reject': 1142, 'n': 2000, 'rate': 0.571, 'ci95': [0.5489680933414274, 0.5928234377532179]}, 'winner_hist': {'200': 369, '210': 178, '220': 170, '230': 200, '240': 225, '250': 247, '260': 121, '270': 117, '280': 86, '290': 89, '300': 53, '310': 45, '320': 38, '330': 22, '340': 17, '350': 11, '360': 5, '380': 4, '390': 3}}, 'global_rejected': {'n': 668, 'mean_error': -18.44311377245509, 'mean_error_ci95': [-20.465568862275447, -16.149700598802394], 'median_error': -20.0, 'median_error_ci95': [-20.0, -20.0], 'mae': 28.622754491017965, 'mae_ci95': [27.40868263473054, 29.986526946107784], 'median_ae': 30.0, 'median_ae_ci95': [30.0, 30.0], 'within20': {'reject': 298, 'n': 668, 'rate': 0.44610778443113774, 'ci95': [0.4079736296604052, 0.484720078647642]}, 'below': {'reject': 477, 'n': 668, 'rate': 0.7140718562874252, 'ci95': [0.6781634709359944, 0.7480762119949175]}, 'winner_hist': {'200': 159, '210': 80, '220': 70, '230': 79, '240': 89, '250': 72, '260': 33, '270': 25, '280': 26, '290': 18, '300': 8, '310': 3, '320': 3, '330': 1, '350': 2}}}"

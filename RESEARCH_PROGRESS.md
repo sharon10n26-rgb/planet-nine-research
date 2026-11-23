@@ -40,3 +40,7 @@ CP7 获限定批准。CP8 从 `25d71c1413f2b5746a467ae0dc4c94a08a9b1175` 分支�
 ## CP9｜2026-11-23｜正式三维合成批次完成
 
 学生限定批准 CP8，授权冻结设计的 CP9。两组各 5,000 个指定编号已完成。N=50 有效 4,997、候选不足 3，主要 Global Score 为 221/4,997（4.42%，精确 95% 区间 [3.87%,5.03%]），按协议与 5% 相容。N=25 有效 5,000、248 拒绝（辅助 4.96%，[4.37%,5.60%]）。同批四种扫描、两种 200 AU 单门槛、配对差、零点 Fig. 2 及 100 原始分片交付。冻结提交 `ce8ba9565b480716797c07288314b20c85d48036`，未开展其他实验。 [报告](CHECKPOINT_9_REPORT.md) · [交付分支](https://github.com/sharon10n26-rgb/planet-nine-research/commits/simulation/checkpoint-9-3d-fpr)
+
+## CP10-A｜2026-11-24｜完整交付
+
+学生已限定批准 CP9 并授权 CP10。A 冻结 `522b3fbb99fc6a6dcb2483f40fd28783889f7086`，独立经验阈值冻结 `39b3bcdce3c1fff00f80c2b765c39abe96cbfb65`。15 个条件场景和四个完整物理场景完成，独立零训练各 N 5,000 个计划编号。唯一主要终点为 2,831/4,997（56.65%，95% CI [55.27%, 58.03%]）。原始数据、训练阈值、CP9 外部核验和 Fig. 3 归档。B 独立协议与门控仅在 A 远端交付后执行。 [报告](CHECKPOINT_10_REPORT.md) · [分支](https://github.com/sharon10n26-rgb/planet-nine-research/commits/simulation/checkpoint-10-power)
