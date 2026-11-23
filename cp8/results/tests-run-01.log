@@ -1,0 +1,13 @@
+test_forward_reflection_reconstructs_positions (test_preflight.CP8.test_forward_reflection_reconstructs_positions) ... ok
+test_frozen_2d_forward_and_score (test_preflight.CP8.test_frozen_2d_forward_and_score) ... ok
+test_independent_physics_detects_corruption (test_preflight.CP8.test_independent_physics_detects_corruption) ... ok
+test_selection_window_wrap_distance_and_explicit_counterexample (test_preflight.CP8.test_selection_window_wrap_distance_and_explicit_counterexample) ... ok
+test_shared_sign_scan_vs_direct_pseudoinverse (test_preflight.CP8.test_shared_sign_scan_vs_direct_pseudoinverse) ... ok
+test_vmf_inverse_and_direction_frames (test_preflight.CP8.test_vmf_inverse_and_direction_frames) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.013s
+
+OK
+D5 forward error 8.881784197001252e-16 score max error 1.0658141036401503e-14
+D1 deterministic max error 3.9968028886505635e-15
