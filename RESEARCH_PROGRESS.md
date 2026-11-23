@@ -24,3 +24,7 @@
 ## CP5E｜2026-11-23｜独立完整巡天 Score 校准完成
 
 学生批准 CP5D 诊断结束、结果维持 UNRESOLVED，原 CP5 未获批准。A 重放 96 轮确认网格为 \([200,340,420,1000]\) AU，旧报告笔误另存勘误。B 协议与三个独立根在 `5bb0b442bbf86d84aa7673f173c2adfbbe202bed` 冻结并核验远端。C 复核已有 96 个观测及 2,000 个翻转，最大 LRT 差 \(4.21\times10^{-12}\)，上尾未变；记录 11 个未收敛起点、7 个完全分离门槛。D–E 一次独立 Score 完整巡天，10,000 有效、520 拒绝、5.20%，95% 精确区间 [4.77%, 5.65%]，按固定标准与名义 5% 相容。无候选不足、无效 p 或替代批次。F 仅估 LRT 三种预算。原异常和正式网格仍开放。完成后等待“批准检查点 5E”。 [报告](CHECKPOINT_5E_REPORT.md) · [提交分支](https://github.com/sharon10n26-rgb/planet-nine-research/commits/validation/checkpoint-5e)
+
+## CP6｜2026-11-23｜完成
+
+CP5E 获学生限定批准，原 CP5 未批准。CP6 先核查原文及粗网格，再实现密集 Score 批量层及同巡天配对。6 项确定性检查通过，协议、源码、依赖与六根在 `abea44a2e36fb852239daf507ac5b51a6d092b1d` 冻结并核验。三组共 15,000 有效，无候选不足和数值异常。唯一主要终点 268/5,000，5.36%，95% 精确区间 [4.75%,6.02%]，与名义 5% 相容；其他 14 项 Global 经调整无超拒绝。名义 5% 时 naive 为 12.16%–22.02%，两种传统多重校正低于 1%。附全部配对差、单门槛、K 与 \(N_{\rm eff}\) 结果。G 只做旧数据计时与预算。等待明确回复“批准检查点 6”。 [主报告](CHECKPOINT_6_REPORT.md) · [分支提交记录](https://github.com/sharon10n26-rgb/planet-nine-research/commits/method/checkpoint-6)

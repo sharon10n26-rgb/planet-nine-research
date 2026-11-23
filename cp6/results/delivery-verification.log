@@ -1,0 +1,3 @@
+PASS Markdown text and relative report links
+PASS unchanged historical log prefixes and exact new student decision
+PASS 15,000 rows, 30 compressed shards, 90 rate rows, 45 paired contrasts, archived-only LRT timing

@@ -1,0 +1,22 @@
+{
+  "state": "complete",
+  "groups": [
+    {
+      "N": 100,
+      "state": "complete",
+      "gate": "continue"
+    },
+    {
+      "N": 50,
+      "state": "complete",
+      "gate": "continue"
+    },
+    {
+      "N": 25,
+      "state": "complete",
+      "gate": "continue"
+    }
+  ],
+  "seconds": 753.0937223680012,
+  "peak_rss_kib": 106096
+}

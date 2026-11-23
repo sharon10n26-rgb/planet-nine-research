@@ -1,0 +1,54 @@
+/tmp/cp6_render_report.py:53: SyntaxWarning: invalid escape sequence '\('
+  f"**{phrase}。** \(N=100,\alpha=0.05\) 的 Global Score 为 {frac(p)}，双侧 95% Clopper–Pearson 区间 {cint(p['pointwise_ci95'])}，较 5% {pp(p['difference_percentage_points'])} 个百分点。该经验结果的适用范围为本轮冻结二维生成器、25 个候选门槛、最小子样本 10 与 \(B=199\)。",
+/tmp/cp6_render_report.py:53: SyntaxWarning: invalid escape sequence '\('
+  f"**{phrase}。** \(N=100,\alpha=0.05\) 的 Global Score 为 {frac(p)}，双侧 95% Clopper–Pearson 区间 {cint(p['pointwise_ci95'])}，较 5% {pp(p['difference_percentage_points'])} 个百分点。该经验结果的适用范围为本轮冻结二维生成器、25 个候选门槛、最小子样本 10 与 \(B=199\)。",
+/tmp/cp6_render_report.py:58: SyntaxWarning: invalid escape sequence '\`'
+  f"远端冻结提交 \`{receipt['frozen_commit']}\`，协议 SHA-256 \`{receipt['protocol_sha256']}\`，配置 SHA-256 \`{receipt['config_sha256']}\`。核实六个根未复用历史文本中的随机种子，30,000 个初始子流指纹各异。按 \(N=100,50,25\) 运行，候选门槛 200–440 AU、步长 10 AU，四法按同一次巡天和同一组可参与门槛配对。 [冻结协议](PROTOCOL_CP6.md) · [回执](cp6/freeze-receipt.json)",
+/tmp/cp6_render_report.py:58: SyntaxWarning: invalid escape sequence '\`'
+  f"远端冻结提交 \`{receipt['frozen_commit']}\`，协议 SHA-256 \`{receipt['protocol_sha256']}\`，配置 SHA-256 \`{receipt['config_sha256']}\`。核实六个根未复用历史文本中的随机种子，30,000 个初始子流指纹各异。按 \(N=100,50,25\) 运行，候选门槛 200–440 AU、步长 10 AU，四法按同一次巡天和同一组可参与门槛配对。 [冻结协议](PROTOCOL_CP6.md) · [回执](cp6/freeze-receipt.json)",
+/tmp/cp6_render_report.py:58: SyntaxWarning: invalid escape sequence '\`'
+  f"远端冻结提交 \`{receipt['frozen_commit']}\`，协议 SHA-256 \`{receipt['protocol_sha256']}\`，配置 SHA-256 \`{receipt['config_sha256']}\`。核实六个根未复用历史文本中的随机种子，30,000 个初始子流指纹各异。按 \(N=100,50,25\) 运行，候选门槛 200–440 AU、步长 10 AU，四法按同一次巡天和同一组可参与门槛配对。 [冻结协议](PROTOCOL_CP6.md) · [回执](cp6/freeze-receipt.json)",
+/tmp/cp6_render_report.py:58: SyntaxWarning: invalid escape sequence '\`'
+  f"远端冻结提交 \`{receipt['frozen_commit']}\`，协议 SHA-256 \`{receipt['protocol_sha256']}\`，配置 SHA-256 \`{receipt['config_sha256']}\`。核实六个根未复用历史文本中的随机种子，30,000 个初始子流指纹各异。按 \(N=100,50,25\) 运行，候选门槛 200–440 AU、步长 10 AU，四法按同一次巡天和同一组可参与门槛配对。 [冻结协议](PROTOCOL_CP6.md) · [回执](cp6/freeze-receipt.json)",
+/tmp/cp6_render_report.py:60: SyntaxWarning: invalid escape sequence '\('
+  "| \(N\) | 计划 / 已运行 / 合格 / Global 有效 | 候选不足 | 无合格门槛 | 数值异常 | 近并列（含精确） | 耗时（秒） |",
+/tmp/cp6_render_report.py:71: SyntaxWarning: invalid escape sequence '\('
+  "| \(N\) | 名义 \(\alpha\) | 拒绝数 / 有效数（比率） | 点态 95% | Bonferroni 同时 95% | 偏差（百分点） |",
+/tmp/cp6_render_report.py:89: SyntaxWarning: invalid escape sequence '\('
+  storage.append(f"\(N={n},\alpha={alpha:.2f}\) {direction}")
+/tmp/cp6_render_report.py:89: SyntaxWarning: invalid escape sequence '\)'
+  storage.append(f"\(N={n},\alpha={alpha:.2f}\) {direction}")
+/tmp/cp6_render_report.py:91: SyntaxWarning: invalid escape sequence '\('
+  "辅助点态区间排除名义值的项目为 " + ("、".join(point_flags) if point_flags else "无") + "。调整后仍排除名义值的项目为 " + ("、".join(family_flags) if family_flags else "无") + "。科学停止依照冻结规则，以调整后辅助超拒绝为触发。每种方法的同时区间对其 15 项使用 \(\alpha_{\rm CI}=0.05/15\)，与巡天内对 \(K\) 个局部 p 的 Bonferroni 校正是两项不同计算。 [全部区间和数据](cp6/results/rates.csv)",
+/tmp/cp6_render_report.py:93: SyntaxWarning: invalid escape sequence '\('
+  "下表展示预设的 \(\alpha=0.05\)。五个 \(\alpha\) 的四法和两个固定 200 AU 对照的拒绝数、分母、百分点偏差、点态和同时区间见 CSV。秩不足使 naive 无法适用时，配对差会使用两者共同有定义的分母。", "",
+/tmp/cp6_render_report.py:94: SyntaxWarning: invalid escape sequence '\('
+  "| \(N\) | Global | Naive 扫描 | Bonferroni | Šidák | 固定 200 AU 渐近 | 固定 200 AU 随机化 |",
+/tmp/cp6_render_report.py:100: SyntaxWarning: invalid escape sequence '\('
+  "| \(N\) | Naive − Global | Bonferroni − Global | Šidák − Global |",
+/tmp/cp6_render_report.py:109: SyntaxWarning: invalid escape sequence '\('
+  "", "## \(K\) 与描述性 \(N_{\rm eff}\)", "",
+/tmp/cp6_render_report.py:110: SyntaxWarning: invalid escape sequence '\('
+  "| \(N\) | \(K\) 中位数（范围） | \(N_{\rm eff}\) 中位数 [p05,p95] | \(N_{\rm eff}\) 最大值 | 未定义（比例） | 超过 \(K\) | Spearman（描述性） |",
+/tmp/cp6_render_report.py:122: SyntaxWarning: invalid escape sequence '\('
+  out += ["", "未定义状态按 \(p_g=1\) 且获胜局部 \(p_l<1\)、两者均为 1、其他非有限值分别存档。\(N_{\rm eff}\) 有限时完整保留，超过 \(K\) 的值也进入分位数。这个依赖单次观察 p 的转换用于描述，不能当作独立试验次数。各摘要提供完整 \(K\) 频数、\(N_{\rm eff}\) 分位数及按 \(K\) 的分位数。", "",
+/tmp/cp6_render_report.py:130: SyntaxWarning: invalid escape sequence '\('
+  f"- 6 项确定性测试全部通过。小几何 4,096 个符号向量和旧 CP5 8 个巡天×3 种 \(N\)×40 向量均与原 Score 逐位相同。独立公式的最大绝对误差 \(8.88\times10^{{-15}}\)。正式样本含秩不足合格门槛的巡天数为 {rank_total}。 [测试原始日志](cp6/results/tests-run-01.log)",
+/tmp/cp6_render_report.py:130: SyntaxWarning: invalid escape sequence '\)'
+  f"- 6 项确定性测试全部通过。小几何 4,096 个符号向量和旧 CP5 8 个巡天×3 种 \(N\)×40 向量均与原 Score 逐位相同。独立公式的最大绝对误差 \(8.88\times10^{{-15}}\)。正式样本含秩不足合格门槛的巡天数为 {rank_total}。 [测试原始日志](cp6/results/tests-run-01.log)",
+/tmp/cp6_render_report.py:146: SyntaxWarning: invalid escape sequence '\('
+  "| \(N\) | 生成重建中位数（ms） | 冷缓存一次扫描中位数（ms） | 暖缓存一次扫描中位数（ms） | 8 次冷扫描中的合格子样本分离 |",
+/tmp/cp6_render_report.py:153: SyntaxWarning: invalid escape sequence '\('
+  out += ["", "外推串行小时为 \(n_{\rm outer}[t_{\rm gen}+t_{\rm cold}+B t_{\rm warm}]/3600\)。两 CPU 完全均衡时理论下限为表中时间的一半。重复同一向量的缓存时间未覆盖实际参考向量的分离、非收敛、持久化开销和并发调度，预算应留裕量。", "",
+/tmp/cp6_render_report.py:154: SyntaxWarning: invalid escape sequence '\('
+  "| \(N\) | 外层巡天 | \(B=99\) 串行小时 | \(B=199\) 串行小时 | 5% 拒绝率的近似 95% 半宽（百分点） |",
+/tmp/cp6_render_report.py:163: SyntaxWarning: invalid escape sequence '\('
+  "外层精度按名义 5% 估算，最终仍应报告精确二项区间。内层 \(B=99,199\) 的 p 分辨率分别为 .010、.005。外层 10,000、\(B=199\) 的最大值和门槛各用 float64 共约 32 MB，每个参考完整符号向量另存位打包字节、种子和数值状态。不同 \(N\) 的预算和状态见机器结果。 [旧样本重放计时和预算](cp6/results/lrt-budget.json)",
+/tmp/cp6_render_report.py:167: SyntaxWarning: invalid escape sequence '\('
+  "- 密集网格可能出现更多接近 \(n_{\min}=10\) 的拟合。分离、近分离与几何病态能改变有效秩、有限 MLE 的存在和每个向量所需时间。CP5E 在 2,000 个旧翻转中发现 7 个完全分离门槛，独立上确界复核一致。该比例不能直接用于预测新网格。正式运行应逐门槛记录有限拟合、完全或准完全分离、拟合异常、上确界和上尾近并列。 [原存档审计](CP5E_LRT_NUMERICAL_AUDIT.md)",
+/tmp/cp6_render_report.py:168: SyntaxWarning: invalid escape sequence '\('
+  "- 若另外批准，建议先冻结一个主要终点 \(N=100,\alpha=.05\)，优先 B=199，依据可用预算选择 2,000（约 ±0.96 个百分点）作初始独立校准，或 5,000（约 ±0.60 个百分点）提高精度。更大样本及其他 \(N\) 需现成资源、预定不确定性目标和独立种子。此建议未执行。",
+/tmp/cp6_render_report.py:172: SyntaxWarning: invalid escape sequence '\`'
+  Path("CHECKPOINT_6_REPORT.md").write_text(render_report().replace("\\\`","\`"))
+/tmp/cp6_render_report.py:172: SyntaxWarning: invalid escape sequence '\`'
+  Path("CHECKPOINT_6_REPORT.md").write_text(render_report().replace("\\\`","\`"))

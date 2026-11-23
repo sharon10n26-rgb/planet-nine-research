@@ -35,3 +35,10 @@
 - Git SSH 探查受工作区系统 SSH 配置权限限制，改走已有认证的 HTTPS。冻结提交和协议 SHA 已向 GitHub 核实。首次生成冻结收据时 Matplotlib 默认配置目录只读，自动退回临时缓存。后续数值命令指定可写缓存。
 - 附加环境盘点首次尝试读取未安装在默认解释器路径的 pytest 元数据失败，保留日志。盘点改为本轮求解时实际使用的依赖。冻结前合成检查使用 Python 断言，三类优化例均与手算吻合。 [首次盘点](cp5e/results/env-inventory-attempt-1.log) · [实际环境](cp5e/results/env-inventory.log) · [合成检查](cp5e/results/pre-freeze-check.log)
 - F 的匹配档案计时在 D 执行期间用另一个进程读取已审计旧向量。预算交付在 E 后，附加计时早于协议所列的 F 阶段，可能轻微影响并行时的墙钟。该计时使用固定旧向量，不影响 Score 随机流、样本、配置及判读。 [预算](CP5E_LRT_BUDGET.md)
+
+## 2026-11-23｜CP6
+
+- CP5E 1000 AU 门槛恒空，420 AU 有 574 轮未达到最小样本量。旧档案与合规矩阵保持原字节，另存核查结果。 [核查](CP6_PREFLIGHT_AUDIT.md)
+- 冻结前 6 项确定性测试首次通过，独立二阶矩公式最大误差 \(8.88\times10^{-15}\)。15,000 个正式巡天未出现需停止的打分或档案异常。 [测试日志](cp6/results/tests-run-01.log) · [运行日志](cp6/results/run.log) · [归档核验](cp6/results/analysis.log)
+- 在生成报告草稿时，排版脚本的 Python 字符串转义警告及首轮控制字符核查发现两个 TeX 表达式需转义。保留原警告与核查，修订后重新核验报告文本。冻结的实验、统计规则、代码及结果无变化。 [原警告](cp6/results/report-format-preflight.log) · [初次检查](cp6/results/report-format-verify-01.log)
+- LRT 的附加实测只读取 CP5E 固定 8 个已经归档的巡天向量，作为成本估计。无新 LRT 运行批次。 [预算](CP6_LRT_BUDGET.md)
