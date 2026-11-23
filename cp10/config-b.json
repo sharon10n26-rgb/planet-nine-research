@@ -1,0 +1,7 @@
+{
+  "root":202611231011,"namespace":11,"population":262144,"B":199,"alpha":0.05,
+  "sizes":[25,50,100],"physics":[[0,0],[2,0],[2,250],[4,0],[4,250]],
+  "outer_per_physics":3000,"benchmark_per_physics":400,
+  "grid_start":200,"grid_stop":440,"grid_step":10,"n_min":10,"shortage_fraction_gate":0.01,
+  "workers":2,"shard_rows":100,"worker_cap_mib":1536,"disk_floor_gib":0.55,"budget_factor":1.45
+}

@@ -1,0 +1,14 @@
+{
+  "baseline": "8c37eb3e8602129abb9f36a66fa5f1c781c44f31",
+  "root": 202611231010, "namespace": 10,
+  "roles": {"population":0,"window":1,"selection":2,"flips":3,"labels":4,"boundary":5},
+  "domains": {"conditional":1,"physical":2,"training":3,"validation":4,"benchmark":90,"bootstrap":97},
+  "population": 131072, "B":199, "alpha":0.05, "grid_start":200, "grid_stop":440, "grid_step":10, "n_min":10,
+  "conditional": {"50":{"k2":[1,2,4],"onset":[0,250,350]},"25":{"k2":[1,2,4],"onset":[0,250]}},
+  "physical": {"sizes":[50,25],"k2":2,"onsets":[0,250],"outer":2000},
+  "training": {"sizes":[50,25],"outer":5000},
+  "primary":{"mode":"conditional","N":50,"k2":2,"onset":250,"decision":"nominal_global"},
+  "workers":2, "shard_rows":100, "bootstrap_reps":499,
+  "benchmark_trials_per_arm":8, "benchmark_population_probe":32768,
+  "total_wall_cap_seconds":32400,"worker_cap_mib":1536,"disk_floor_gib":0.55,"budget_factor":1.45
+}

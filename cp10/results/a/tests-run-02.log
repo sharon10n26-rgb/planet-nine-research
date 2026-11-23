@@ -1,0 +1,11 @@
+test_archive_preserves_a_whole_ineligible_shard (test_cp10.CP10.test_archive_preserves_a_whole_ineligible_shard) ... ok
+test_condition_logit_null_direction_strict_onset (test_cp10.CP10.test_condition_logit_null_direction_strict_onset) ... ok
+test_cp7_ties_entire_vector_and_fixed_oracles (test_cp10.CP10.test_cp7_ties_entire_vector_and_fixed_oracles) ... ok
+test_cp8_null_unchanged_and_selection_law (test_cp10.CP10.test_cp8_null_unchanged_and_selection_law) ... ok
+test_mixed_forward_vmf_against_separate_fixed_inputs (test_cp10.CP10.test_mixed_forward_vmf_against_separate_fixed_inputs) ... ok
+test_train_validation_tie_boundary_and_sample_coupling (test_cp10.CP10.test_train_validation_tie_boundary_and_sample_coupling) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.383s
+
+OK
