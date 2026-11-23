@@ -1,0 +1,9 @@
+{
+  "state": "complete",
+  "generated": 10000,
+  "insufficient": 52,
+  "generation_errors": 0,
+  "generation_seconds": 283.6472896469986,
+  "fitted": 9948,
+  "fit_seconds": 31.46140314799959
+}

@@ -89,7 +89,7 @@ def summarize(group,stream):
         "effect_q95_relative":float(abs(q95/THEORETICAL.ppf(.95)-1)),
         "criteria":criteria(point[0],se,ks.statistic,ks.pvalue,q95),
         "estimates":[{"quantity":label,"value":float(p),"theory":float(t),
-                      "bias":float(p-t),"bias_ci95":bounds}
+                      "bias":float(p-t),"bias_ci95":bounds.tolist()}
                      for label,p,t,bounds in zip(["mean","q50","q90","q95","q99"],point,REFERENCE,
                                                   np.asarray(ci(draws-REFERENCE)).T,strict=True)],
     }

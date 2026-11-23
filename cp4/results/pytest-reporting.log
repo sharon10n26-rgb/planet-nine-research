@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-8.4.2, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+rootdir: /workspace/work/checkpoint4
+collecting ... collected 6 items
+
+cp4/tests/test_cp4.py::test_gate_uses_planned_denominator_and_strict_threshold PASSED [ 16%]
+cp4/tests/test_cp4.py::test_original_ks_is_strict_and_effects_independent PASSED [ 33%]
+cp4/tests/test_cp4.py::test_reference_and_dkw PASSED                     [ 50%]
+cp4/tests/test_cp4.py::test_fit_preserves_bad_geometry_as_failure PASSED [ 66%]
+cp4/tests/test_cp4.py::test_seed_domains PASSED                          [ 83%]
+cp4/tests/test_cp4.py::test_summarize_serializes_bootstrap_intervals PASSED [100%]
+
+============================== 6 passed in 1.56s ===============================

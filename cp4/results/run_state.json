@@ -1,0 +1,23 @@
+{
+  "groups": {
+    "production": {
+      "state": "complete",
+      "generated": 10000,
+      "insufficient": 52,
+      "generation_errors": 0,
+      "generation_seconds": 283.6472896469986,
+      "fitted": 9948,
+      "fit_seconds": 31.46140314799959
+    },
+    "independent": {
+      "state": "complete",
+      "generated": 10000,
+      "insufficient": 56,
+      "generation_errors": 0,
+      "generation_seconds": 759.3479001989999,
+      "fitted": 9944,
+      "fit_seconds": 30.783761770999263
+    }
+  },
+  "wall_seconds": 1105.2717105400006
+}

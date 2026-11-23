@@ -1,0 +1,25 @@
+{
+  "commit": "e969f299fdd1c09c38f49a8b0b72a34fd69e0070",
+  "protocol_sha256": "41e8990f6cbd1e364d167292847701069d378fc2bf595d5685d87387ffb34031",
+  "config_sha256": "33b1ee12ac4887fa82d195ae2f43c23bc8a61be0914d32dc4696f1c5320d022c",
+  "source_manifest_sha256": "c3af558211c4f3ecd91e5990ade7a39112aa67f9b01692cb02b655575cd21f88",
+  "remote_ref": "refs/heads/replication/checkpoint-4",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "numpy_rng": "PCG64 via a fresh SeedSequence(root, spawn_key=(zero_based_index,))",
+  "kept_sample_columns": [
+    "a",
+    "e",
+    "r",
+    "longitude",
+    "true_anomaly",
+    "varpi"
+  ],
+  "worker_limit": 2,
+  "openblas_num_threads": "1"
+}

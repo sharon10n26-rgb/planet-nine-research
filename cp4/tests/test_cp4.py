@@ -37,3 +37,21 @@ def test_fit_preserves_bad_geometry_as_failure():
 def test_seed_domains():
     keys=[CONFIG[f"{group}_root_seed"] for group in ("production","independent","analysis")]
     assert len(set(keys)) == 3
+
+
+def test_summarize_serializes_bootstrap_intervals(tmp_path, monkeypatch):
+    import json
+    from cp4 import analyze
+
+    group = tmp_path/"production"
+    group.mkdir()
+    state = {"state":"complete","generated":3,"insufficient":0}
+    (group/"run_state.json").write_text(json.dumps(state))
+    rows = [{"index":i,"status":"eligible"} for i in range(3)]
+    (group/"generated.jsonl").write_text("\n".join(map(json.dumps,rows)))
+    rows = [{"index":i,"status":"finite_mle","w":float(i)} for i in range(3)]
+    (group/"fits.jsonl").write_text("\n".join(map(json.dumps,rows)))
+    monkeypatch.setattr(analyze,"R",tmp_path)
+    monkeypatch.setattr(analyze,"bootstrap",lambda x,s:np.tile(statistics(x),(3,1)))
+    _,info,_=analyze.summarize("production",0)
+    assert json.loads(json.dumps(info,allow_nan=False))==info

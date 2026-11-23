@@ -8,3 +8,9 @@
 | CP3D | 原始完整巡天与条件重抽显示差别，原因未明 | `diagnostics/checkpoint-3d/` 的 D1、D2、D3 逐轮数据和 7 项测试。按规则 2 停在 D3 |
 | CP3b | 校准人工测试的二参数聚类协方差奇异。部分预设分层有名义信号 | `diagnostics/checkpoint-3b/` 首轮失败、修订及最终 6 个通过。调整人工测试构造，保留科学模型和旧日志。G2/G3 的优化起点异常和不足巡天均有记录 |
 | OI-CP3 | 批次异常的机制未确认 | 仅存档，按本轮学生决定结束进一步探索。详见 OPEN_QUESTIONS |
+
+## CP4｜2026-11-23
+
+- 两个生成批次完整，各 10,000 轮。候选不足 52 和 56，生成异常均为零。尝试拟合的巡天均得到有限 MLE。两组分别有 17 个优化起点返回状态 2，所有起点记录保留在各自的拟合 JSONL。 [分组摘要](cp4/results/summary.json)
+- 第一次写汇总 JSON 时，生产组 bootstrap 区间是 NumPy ndarray，触发 TypeError。保留完整 traceback、截断文件和首份图。修订只将区间转换为 Python 列表，并添加合成数据输出测试。用相同逐轮记录与相同分析种子重做汇总。原冻结代码在提交 `e969f299fdd1c09c38f49a8b0b72a34fd69e0070`。 [首次失败](cp4/results/analysis_attempt_01/console.log) · [复测](cp4/results/pytest-reporting.log)
+- OI-CP3 的原异常机制保持 UNRESOLVED，按学生决定封存。 [开放问题](OPEN_QUESTIONS.md)

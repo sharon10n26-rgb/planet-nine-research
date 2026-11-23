@@ -8,3 +8,7 @@
 | CP3D | 独立最优值、真值似然与同几何重抽。D3 条件重抽 KS p=0.80138，配对均值差 −0.2327 | **UNRESOLVED**，D3 触发停止，D4–D6 未运行 | [CP3D 报告](https://github.com/sharon10n26-rgb/planet-nine-research/blob/98d73696889552b387c8a3c2fd2c44435353f6aa/diagnostics/checkpoint-3d/CHECKPOINT_3D_DIAGNOSTIC.md) |
 | CP3b | 原标签校准、百万候选、独立实现与新流配对。G3 1,992 对，完整组 KS p=0.79934 | **UNRESOLVED**，诊断结束获批准，原因开放为 OI-CP3 | [CP3b 报告](https://github.com/sharon10n26-rgb/planet-nine-research/blob/ca0a90609e866e4568598e723ed08b15a1e833ba/diagnostics/checkpoint-3b/CHECKPOINT_3B_REPORT.md) |
 | CP4 | 冻结后执行两个独立的 10,000 巡天确认性组 | 有条件授权，只有远端核验后启动 | [冻结协议](PROTOCOL_CP4.md) |
+
+## CP4 实际结果｜2026-11-23
+
+冻结于 `e969f299fdd1c09c38f49a8b0b72a34fd69e0070` 后才启动。两个批次各 10,000 轮均生成完成，有限拟合数 9,948 和 9,944。主要组 KS p=0.52336，独立组 KS p=0.78273。两组两条原判据与 A1–A3 逐项通过。组间比较无预设实质差异。正式拟合均成功，一次报告序列化故障已详记且复测通过。结论为主要确认性复现通过原预设数值验收标准，原 CP3 状态保持 NEED FIX。OI-CP3 原因未决。本轮结束后等待学生批准 CP4。 [冻结协议](PROTOCOL_CP4.md) · [报告](CHECKPOINT_4_REPORT.md) · [运行哈希](cp4/results/FREEZE.json)

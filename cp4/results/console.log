@@ -1,0 +1,38 @@
+production generated 1000 insufficient 5 continue
+production generated 2000 insufficient 8 continue
+production generated 3000 insufficient 12 continue
+production generated 4000 insufficient 20 continue
+production generated 5000 insufficient 23 continue
+production generated 6000 insufficient 28 continue
+production generated 7000 insufficient 36 continue
+production generated 8000 insufficient 42 continue
+production generated 9000 insufficient 43 continue
+production generated 10000 insufficient 52 complete
+production fitted 1000
+production fitted 2000
+production fitted 3000
+production fitted 4000
+production fitted 5000
+production fitted 6000
+production fitted 7000
+production fitted 8000
+production fitted 9000
+independent generated 1000 insufficient 6 continue
+independent generated 2000 insufficient 14 continue
+independent generated 3000 insufficient 20 continue
+independent generated 4000 insufficient 31 continue
+independent generated 5000 insufficient 37 continue
+independent generated 6000 insufficient 41 continue
+independent generated 7000 insufficient 42 continue
+independent generated 8000 insufficient 46 continue
+independent generated 9000 insufficient 52 continue
+independent generated 10000 insufficient 56 complete
+independent fitted 1000
+independent fitted 2000
+independent fitted 3000
+independent fitted 4000
+independent fitted 5000
+independent fitted 6000
+independent fitted 7000
+independent fitted 8000
+independent fitted 9000

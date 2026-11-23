@@ -1,0 +1,114 @@
+{
+  "planned": 10000,
+  "stage": {
+    "state": "complete",
+    "generated": 10000,
+    "insufficient": 56,
+    "generation_errors": 0,
+    "generation_seconds": 759.3479001989999,
+    "fitted": 9944,
+    "fit_seconds": 30.783761770999263
+  },
+  "candidate_insufficiency": {
+    "n": 10000,
+    "count": 56,
+    "fraction": 0.0056,
+    "ci": [
+      0.0042328706402132285,
+      0.007265981315853871
+    ]
+  },
+  "generation_status_counts": {
+    "eligible": 9944,
+    "insufficient": 56
+  },
+  "fit_status_counts": {
+    "finite_mle": 9944
+  },
+  "start_status_counts": {
+    "0": 49703,
+    "2": 17
+  },
+  "fitted_abnormal": {
+    "n": 9944,
+    "count": 0,
+    "fraction": 0.0,
+    "ci": [
+      0.0,
+      0.0003708965522426515
+    ]
+  },
+  "distribution": {
+    "n": 9944,
+    "mean": 2.0221637314547043,
+    "mean_se": 0.02051052541466128,
+    "ks_d": 0.0065613168785211284,
+    "ks_p": 0.7827334091237483,
+    "dkw_half_width95": 0.013619202461581895,
+    "true_ks_distance_bound95": [
+      0.0,
+      0.020180519340103023
+    ],
+    "effect_mean_relative": 0.011081865727352147,
+    "effect_q95_relative": 0.03019354433754029,
+    "criteria": {
+      "original_mean": true,
+      "original_ks": true,
+      "A1": true,
+      "A2": true,
+      "A3": true
+    },
+    "estimates": [
+      {
+        "quantity": "mean",
+        "value": 2.0221637314547043,
+        "theory": 2.0,
+        "bias": 0.022163731454704294,
+        "bias_ci95": [
+          -0.018049165739430904,
+          0.06231336606492124
+        ]
+      },
+      {
+        "quantity": "q50",
+        "value": 1.3832901332243352,
+        "theory": 1.386294361119891,
+        "bias": -0.0030042278955557666,
+        "bias_ci95": [
+          -0.043176783756703196,
+          0.03394115766779442
+        ]
+      },
+      {
+        "quantity": "q90",
+        "value": 4.686682019195567,
+        "theory": 4.605170185988092,
+        "bias": 0.08151183320747535,
+        "bias_ci95": [
+          -0.03206140292971149,
+          0.1974235264533526
+        ]
+      },
+      {
+        "quantity": "q95",
+        "value": 6.172368097557885,
+        "theory": 5.991464547107979,
+        "bias": 0.18090355044990591,
+        "bias_ci95": [
+          0.0028407985983548217,
+          0.34314005529087677
+        ]
+      },
+      {
+        "quantity": "q99",
+        "value": 9.463395384374422,
+        "theory": 9.21034037197618,
+        "bias": 0.25305501239824224,
+        "bias_ci95": [
+          -0.175921105449369,
+          0.6390887490180277
+        ]
+      }
+    ]
+  }
+}
