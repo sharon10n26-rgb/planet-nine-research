@@ -1,0 +1,20 @@
+training items=500 elapsed_min=1.57 statuses={'A-training-N50-k0-a0': Counter({'valid': 500})}
+training items=1000 elapsed_min=2.75 statuses={'A-training-N50-k0-a0': Counter({'valid': 999, 'insufficient': 1})}
+training items=1500 elapsed_min=4.01 statuses={'A-training-N50-k0-a0': Counter({'valid': 1499, 'insufficient': 1})}
+training items=2000 elapsed_min=5.24 statuses={'A-training-N50-k0-a0': Counter({'valid': 1999, 'insufficient': 1})}
+training items=2500 elapsed_min=6.50 statuses={'A-training-N50-k0-a0': Counter({'valid': 2499, 'insufficient': 1})}
+training items=3000 elapsed_min=7.84 statuses={'A-training-N50-k0-a0': Counter({'valid': 2999, 'insufficient': 1})}
+training items=3500 elapsed_min=9.13 statuses={'A-training-N50-k0-a0': Counter({'valid': 3499, 'insufficient': 1})}
+training items=4000 elapsed_min=10.54 statuses={'A-training-N50-k0-a0': Counter({'valid': 3999, 'insufficient': 1})}
+training items=4500 elapsed_min=11.99 statuses={'A-training-N50-k0-a0': Counter({'valid': 4499, 'insufficient': 1})}
+training items=5000 elapsed_min=13.50 statuses={'A-training-N50-k0-a0': Counter({'valid': 4999, 'insufficient': 1})}
+training items=5500 elapsed_min=14.84 statuses={'A-training-N50-k0-a0': Counter({'valid': 4999, 'insufficient': 1}), 'A-training-N25-k0-a0': Counter({'valid': 500})}
+training items=6000 elapsed_min=16.12 statuses={'A-training-N50-k0-a0': Counter({'valid': 4999, 'insufficient': 1}), 'A-training-N25-k0-a0': Counter({'valid': 1000})}
+training items=6500 elapsed_min=17.47 statuses={'A-training-N50-k0-a0': Counter({'valid': 4999, 'insufficient': 1}), 'A-training-N25-k0-a0': Counter({'valid': 1500})}
+training items=7000 elapsed_min=18.63 statuses={'A-training-N50-k0-a0': Counter({'valid': 4999, 'insufficient': 1}), 'A-training-N25-k0-a0': Counter({'valid': 2000})}
+training items=7500 elapsed_min=19.91 statuses={'A-training-N50-k0-a0': Counter({'valid': 4999, 'insufficient': 1}), 'A-training-N25-k0-a0': Counter({'valid': 2500})}
+training items=8000 elapsed_min=21.38 statuses={'A-training-N50-k0-a0': Counter({'valid': 4999, 'insufficient': 1}), 'A-training-N25-k0-a0': Counter({'valid': 3000})}
+training items=8500 elapsed_min=22.81 statuses={'A-training-N50-k0-a0': Counter({'valid': 4999, 'insufficient': 1}), 'A-training-N25-k0-a0': Counter({'valid': 3500})}
+training items=9000 elapsed_min=24.19 statuses={'A-training-N50-k0-a0': Counter({'valid': 4999, 'insufficient': 1}), 'A-training-N25-k0-a0': Counter({'valid': 4000})}
+training items=9500 elapsed_min=25.55 statuses={'A-training-N50-k0-a0': Counter({'valid': 4999, 'insufficient': 1}), 'A-training-N25-k0-a0': Counter({'valid': 4500})}
+training items=10000 elapsed_min=26.77 statuses={'A-training-N50-k0-a0': Counter({'valid': 4999, 'insufficient': 1}), 'A-training-N25-k0-a0': Counter({'valid': 5000})}

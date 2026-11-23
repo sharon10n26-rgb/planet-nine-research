@@ -1,0 +1,51 @@
+{
+  "pass": true,
+  "parts": {
+    "training": {
+      "wall_seconds": 1.311681660998147,
+      "rows": 8,
+      "data_rows": 8,
+      "statuses": {
+        "valid": 8
+      },
+      "compressed_bytes": 47360,
+      "max_worker_mib": 97.41796875,
+      "scan_cost_measured_separately": null
+    },
+    "physical-full": {
+      "wall_seconds": 1.5823187189962482,
+      "rows": 8,
+      "data_rows": 8,
+      "statuses": {
+        "valid": 8
+      },
+      "compressed_bytes": 47479,
+      "max_worker_mib": 100.21875,
+      "scan_cost_measured_separately": null
+    },
+    "physical-onset": {
+      "wall_seconds": 1.3220643069944344,
+      "rows": 8,
+      "data_rows": 8,
+      "statuses": {
+        "valid": 8
+      },
+      "compressed_bytes": 47238,
+      "max_worker_mib": 100.21875,
+      "scan_cost_measured_separately": null
+    }
+  },
+  "a_estimate_wall_seconds": 4939.806456333847,
+  "b_projected_prior_to_own_gate": 8859.441240538388,
+  "conditional_estimate_wall_seconds": 314.96948409066204,
+  "generation_and_scan_cost_seconds": {
+    "training": 0.16396020762476837,
+    "physical-full": 0.19778983987453103,
+    "physical-onset": 0.1652580383743043
+  },
+  "scan_B199_seconds": 0.007833967999886227,
+  "reused_geometry_prepare_seconds": 0.004261567002686206,
+  "a_archive_estimate_bytes": 485039825.86875,
+  "a_free_disk_before_formal_gib": 1.8607864379882812,
+  "elapsed_benchmark": 4.733323663000192
+}

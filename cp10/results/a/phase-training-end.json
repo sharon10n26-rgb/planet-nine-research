@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "A-training-N50-k0-a0": {
+      "valid": 4999,
+      "insufficient": 1
+    },
+    "A-training-N25-k0-a0": {
+      "valid": 5000
+    }
+  },
+  "seconds": 1606.0021992539987
+}
