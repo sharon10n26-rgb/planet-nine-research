@@ -1,0 +1,33 @@
+{
+  "lrt": {
+    "exact_count": 2048,
+    "exact_ties": 2,
+    "exact_tail": 666,
+    "unresolved_exact": 0,
+    "observed_maximum": 2.694596665881118,
+    "p_exact": 0.3251953125,
+    "p_mc": 0.29,
+    "mc_ties": 3,
+    "mc_exceedances": 115,
+    "difference": 0.03519531250000002,
+    "tolerance": 0.10776891678850868,
+    "reversal_max_abs": 0.0,
+    "pass": true
+  },
+  "score": {
+    "exact_count": 2048,
+    "exact_ties": 2,
+    "exact_tail": 666,
+    "unresolved_exact": 0,
+    "observed_maximum": 2.5119338411249954,
+    "p_exact": 0.3251953125,
+    "p_mc": 0.29,
+    "mc_ties": 3,
+    "mc_exceedances": 115,
+    "difference": 0.03519531250000002,
+    "tolerance": 0.10776891678850868,
+    "reversal_max_abs": 0.0,
+    "pass": true
+  },
+  "elapsed_seconds": 20.945791594000184
+}

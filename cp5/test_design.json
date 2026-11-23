@@ -1,0 +1,16 @@
+{
+  "scope": "test-only artificial geometries and grids, never formal survey defaults",
+  "e2_n": 11,
+  "e2_grid": [200, 220, 240, 1000],
+  "e2_b": 399,
+  "e2_seed": 202611230521,
+  "e2_acceptance_rule": "abs(p_mc-p_exact) <= 4.5 sqrt(B*p_exact*(1-p_exact))/(B+1) + 1/(B+1)",
+  "e3_per_arm": 96,
+  "e3_b": 39,
+  "e3_alpha": 0.05,
+  "e3_fixed_grid": [200, 220, 240, 1000],
+  "e3_full_survey_grid": [200, 340, 420, 1000],
+  "e3_fixed_root": 202611230531,
+  "e3_full_root": 202611230532,
+  "a_default": null
+}

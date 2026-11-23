@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-8.4.2, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+rootdir: /workspace/work/checkpoint5
+collecting ... collected 9 items
+
+cp5/tests/test_scan.py::test_eq_10_to_15_against_angular_probabilities PASSED [ 11%]
+cp5/tests/test_scan.py::test_suffix_direct_sum_and_exact_threshold_boundary PASSED [ 22%]
+cp5/tests/test_scan.py::test_score_finite_differences_at_zero PASSED     [ 33%]
+cp5/tests/test_scan.py::test_local_lrt_quadratic_bound PASSED            [ 44%]
+cp5/tests/test_scan.py::test_score_rank_zero_one_and_near_singular PASSED [ 55%]
+cp5/tests/test_scan.py::test_exact_complete_and_quasi_suprema_and_rank_one_ridge PASSED [ 66%]
+cp5/tests/test_scan.py::test_none_empty_invalid_grid_and_no_eligible_thresholds PASSED [ 77%]
+cp5/tests/test_scan.py::test_failed_fit_keeps_threshold_and_blocks_entire_lrt_p PASSED [ 88%]
+cp5/tests/test_scan.py::test_common_sign_vector_and_ties_in_p PASSED     [100%]
+
+============================== 9 passed in 0.77s ===============================

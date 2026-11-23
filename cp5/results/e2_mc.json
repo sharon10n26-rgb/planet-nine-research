@@ -1,0 +1,5940 @@
+{
+  "lrt": {
+    "observed": {
+      "method": "lrt",
+      "status": "complete",
+      "maximum": 2.694596665881118,
+      "threshold": 200.0,
+      "max_threshold_ties": 1,
+      "rows": [
+        {
+          "threshold": 200.0,
+          "n": 11,
+          "status": "finite_mle",
+          "sup_log_likelihood": -6.2773206532188395,
+          "max_log_likelihood": -6.2773206532188395,
+          "beta": [
+            -0.6440651402518683,
+            0.7571171764284791
+          ],
+          "unique_beta": true,
+          "preconditioned": false,
+          "fitter_status": "finite_mle",
+          "fitter_gradient": 3.849256158793047e-12,
+          "starts": [
+            {
+              "start": [
+                0.0,
+                0.0
+              ],
+              "beta": [
+                -0.6440651407359288,
+                0.7571171770872394
+              ],
+              "log_likelihood": -6.27732065321884,
+              "gradient_norm": 1.7758838175353133e-09,
+              "iterations": 8,
+              "optimizer_status": 0,
+              "success": true,
+              "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+              "warnings": []
+            },
+            {
+              "start": [
+                1.0,
+                0.0
+              ],
+              "beta": [
+                -0.644065140279045,
+                0.7571171764485957
+              ],
+              "log_likelihood": -6.27732065321884,
+              "gradient_norm": 9.06612627268992e-11,
+              "iterations": 9,
+              "optimizer_status": 0,
+              "success": true,
+              "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+              "warnings": []
+            },
+            {
+              "start": [
+                -1.0,
+                0.0
+              ],
+              "beta": [
+                -0.6440651446413627,
+                0.7571171964837956
+              ],
+              "log_likelihood": -6.27732065321884,
+              "gradient_norm": 4.073153809021002e-08,
+              "iterations": 8,
+              "optimizer_status": 0,
+              "success": true,
+              "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+              "warnings": []
+            },
+            {
+              "start": [
+                0.0,
+                1.0
+              ],
+              "beta": [
+                -0.6440651402518683,
+                0.7571171764284791
+              ],
+              "log_likelihood": -6.2773206532188395,
+              "gradient_norm": 3.849256158793047e-12,
+              "iterations": 8,
+              "optimizer_status": 0,
+              "success": true,
+              "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+              "warnings": []
+            },
+            {
+              "start": [
+                0.0,
+                -1.0
+              ],
+              "beta": [
+                -0.6440651396742363,
+                0.7571171757147994
+              ],
+              "log_likelihood": -6.2773206532188395,
+              "gradient_norm": 2.059840014325468e-09,
+              "iterations": 9,
+              "optimizer_status": 0,
+              "success": true,
+              "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+              "warnings": []
+            }
+          ],
+          "fitter_diagnostics": {
+            "rank": 2,
+            "nonzero_rows": 11,
+            "largest_angular_gap": 1.5999999999999996,
+            "witness": [
+              -0.9161659367494549,
+              0.4007991720799754
+            ],
+            "min_unit_margin": -0.6967067093471656,
+            "max_unit_margin": 0.9991351502732794,
+            "direction_tol": 1e-12
+          },
+          "information_rank": 2,
+          "kappa": 0.9940051930099216,
+          "mu": 2.2756855704869245,
+          "null_log_likelihood": -7.6246189861593985,
+          "statistic": 2.694596665881118
+        },
+        {
+          "threshold": 220.0,
+          "n": 10,
+          "status": "finite_mle",
+          "sup_log_likelihood": -5.834052263975856,
+          "max_log_likelihood": -5.834052263975856,
+          "beta": [
+            -0.605968664934603,
+            0.6379741899189084
+          ],
+          "unique_beta": true,
+          "preconditioned": false,
+          "fitter_status": "finite_mle",
+          "fitter_gradient": 1.6504513780881515e-10,
+          "starts": [
+            {
+              "start": [
+                0.0,
+                0.0
+              ],
+              "beta": [
+                -0.605968664934603,
+                0.6379741899189084
+              ],
+              "log_likelihood": -5.834052263975856,
+              "gradient_norm": 1.6504513780881515e-10,
+              "iterations": 8,
+              "optimizer_status": 0,
+              "success": true,
+              "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+              "warnings": []
+            },
+            {
+              "start": [
+                1.0,
+                0.0
+              ],
+              "beta": [
+                -0.6059686648926461,
+                0.6379741898635266
+              ],
+              "log_likelihood": -5.834052263975857,
+              "gradient_norm": 7.282620542267865e-12,
+              "iterations": 9,
+              "optimizer_status": 0,
+              "success": true,
+              "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+              "warnings": []
+            },
+            {
+              "start": [
+                -1.0,
+                0.0
+              ],
+              "beta": [
+                -0.6059686649369544,
+                0.6379741899076921
+              ],
+              "log_likelihood": -5.834052263975856,
+              "gradient_norm": 1.6465566629866997e-10,
+              "iterations": 8,
+              "optimizer_status": 0,
+              "success": true,
+              "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+              "warnings": []
+            },
+            {
+              "start": [
+                0.0,
+                1.0
+              ],
+              "beta": [
+                -0.6059686648905201,
+                0.6379741898621136
+              ],
+              "log_likelihood": -5.834052263975857,
+              "gradient_norm": 2.492830946939255e-13,
+              "iterations": 8,
+              "optimizer_status": 0,
+              "success": true,
+              "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+              "warnings": []
+            },
+            {
+              "start": [
+                0.0,
+                -1.0
+              ],
+              "beta": [
+                -0.6059686647442292,
+                0.6379741896785504
+              ],
+              "log_likelihood": -5.834052263975856,
+              "gradient_norm": 5.438166532906591e-10,
+              "iterations": 8,
+              "optimizer_status": 0,
+              "success": true,
+              "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+              "warnings": []
+            }
+          ],
+          "fitter_diagnostics": {
+            "rank": 2,
+            "nonzero_rows": 10,
+            "largest_angular_gap": 1.5999999999999996,
+            "witness": [
+              -0.9161659367494549,
+              0.4007991720799754
+            ],
+            "min_unit_margin": -0.6967067093471656,
+            "max_unit_margin": 0.9991351502732794,
+            "direction_tol": 1e-12
+          },
+          "information_rank": 2,
+          "kappa": 0.8798915216578193,
+          "mu": 2.330471069493309,
+          "null_log_likelihood": -6.931471805599453,
+          "statistic": 2.194839083247194
+        },
+        {
+          "threshold": 240.0,
+          "n": 9,
+          "status": "below_minimum",
+          "statistic": null
+        },
+        {
+          "threshold": 1000.0,
+          "n": 0,
+          "status": "below_minimum",
+          "statistic": null
+        }
+      ]
+    },
+    "replicates": [
+      {
+        "replicate": 0,
+        "maximum": 2.5806511139573463,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 1,
+        "maximum": 2.7158791349232807,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 2,
+        "maximum": 1.0516077965679003,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 3,
+        "maximum": 5.4807139354338315,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 4,
+        "maximum": 0.8648768913456237,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 5,
+        "maximum": 1.738945950502842,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 6,
+        "maximum": 4.398684005091997,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 7,
+        "maximum": 1.6896588313857954,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 8,
+        "maximum": 2.1296804760710177,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 9,
+        "maximum": 0.4015149796388524,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 10,
+        "maximum": 15.249237972318797,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 11,
+        "maximum": 1.5168824270875874,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 12,
+        "maximum": 1.5499518496436604,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 13,
+        "maximum": 1.8259772233759275,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 14,
+        "maximum": 2.5806511139573463,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 15,
+        "maximum": 0.1964143737463715,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 16,
+        "maximum": 2.0814602184828246,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 17,
+        "maximum": 1.7157179860185305,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 18,
+        "maximum": 3.9545607605681017,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 19,
+        "maximum": 2.313074767903455,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 20,
+        "maximum": 0.9835278218108314,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 21,
+        "maximum": 0.05186460208185473,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 22,
+        "maximum": 0.13209273774801034,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 23,
+        "maximum": 3.5908846050563064,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 24,
+        "maximum": 7.256402938051145,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 25,
+        "maximum": 0.22588567151693972,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 26,
+        "maximum": 0.13200827586417674,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 27,
+        "maximum": 2.1474951390475994,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 28,
+        "maximum": 0.6490035389927229,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 29,
+        "maximum": 0.4207476414374973,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 30,
+        "maximum": 4.80363779904622,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 31,
+        "maximum": 1.84953392967509,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 32,
+        "maximum": 0.2551745629918667,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 33,
+        "maximum": 1.7883042709464725,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 34,
+        "maximum": 1.907372718078566,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 35,
+        "maximum": 0.4394653115409941,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 36,
+        "maximum": 0.3667255193220047,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 37,
+        "maximum": 1.4756052286847368,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 38,
+        "maximum": 0.29612995192035996,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 39,
+        "maximum": 0.10317178190439158,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 40,
+        "maximum": 10.509678870470951,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 41,
+        "maximum": 4.033304390646194,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 42,
+        "maximum": 2.4567933615330766,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 43,
+        "maximum": 2.694596665881118,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 44,
+        "maximum": 4.870555211713231,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 45,
+        "maximum": 0.4608905188124979,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 46,
+        "maximum": 1.57016304095354,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 47,
+        "maximum": 1.3647689892356212,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 48,
+        "maximum": 3.669459702709812,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 49,
+        "maximum": 0.9748737254001956,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 50,
+        "maximum": 1.6625908157437213,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 51,
+        "maximum": 0.38680160258293483,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 52,
+        "maximum": 0.755463639132202,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 53,
+        "maximum": 1.5289353041027223,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 54,
+        "maximum": 4.0006932162286635,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 55,
+        "maximum": 0.25701074285751346,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 56,
+        "maximum": 1.4795923836183675,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 57,
+        "maximum": 1.5168824270875874,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 58,
+        "maximum": 1.7288723828581034,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 59,
+        "maximum": 1.5941161668223387,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 60,
+        "maximum": 11.386334703482532,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 61,
+        "maximum": 3.9183107518855724,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 62,
+        "maximum": 3.583646584567143,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 63,
+        "maximum": 1.5620202714567206,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 64,
+        "maximum": 2.0967639046533257,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 65,
+        "maximum": 0.3005412708264146,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 66,
+        "maximum": 0.7708395515687556,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 67,
+        "maximum": 0.6072021022107332,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 68,
+        "maximum": 0.37304198898718255,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 69,
+        "maximum": 3.9554094101764896,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 70,
+        "maximum": 5.452120654590784,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 71,
+        "maximum": 5.1396635992250665,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 72,
+        "maximum": 0.4608905188124979,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 73,
+        "maximum": 1.1278468299972193,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 74,
+        "maximum": 0.8515808306138855,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 75,
+        "maximum": 2.4793018063983894,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 76,
+        "maximum": 1.6114847242888803,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 77,
+        "maximum": 1.0928940394120357,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 78,
+        "maximum": 2.087696339606625,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 79,
+        "maximum": 1.7355619493474101,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 80,
+        "maximum": 0.23274946263417817,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 81,
+        "maximum": 1.7185361569090372,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 82,
+        "maximum": 4.226299791345307,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 83,
+        "maximum": 1.9621728667802287,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 84,
+        "maximum": 0.2903949734909137,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 85,
+        "maximum": 6.772259173711431,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 86,
+        "maximum": 0.4025815170848279,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 87,
+        "maximum": 2.489817961344171,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 88,
+        "maximum": 4.460834364831159,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 89,
+        "maximum": 0.8558386234943249,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 90,
+        "maximum": 1.0018685469929292,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 91,
+        "maximum": 2.229674436711141,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 92,
+        "maximum": 2.063778714000849,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 93,
+        "maximum": 1.5294597590492156,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 94,
+        "maximum": 4.67723495132708,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 95,
+        "maximum": 0.4773965096186359,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 96,
+        "maximum": 6.191279549263353,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 97,
+        "maximum": 0.859529787547995,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 98,
+        "maximum": 2.5559180890461946,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 99,
+        "maximum": 1.1517264670828862,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 100,
+        "maximum": 0.17285782932059135,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 101,
+        "maximum": 0.6382693715934433,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 102,
+        "maximum": 0.5395367864055789,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 103,
+        "maximum": 0.9635676093124079,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 104,
+        "maximum": 3.0935036898114436,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 105,
+        "maximum": 2.3118658424780083,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 106,
+        "maximum": 0.13535200242222878,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 107,
+        "maximum": 0.2609625280437342,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 108,
+        "maximum": 13.862943611198906,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 109,
+        "maximum": 4.4849904564533425,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 110,
+        "maximum": 10.604277726785927,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 111,
+        "maximum": 5.710088403168681,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 112,
+        "maximum": 0.9654905951482675,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 113,
+        "maximum": 0.6490035389927229,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 114,
+        "maximum": 3.0632044805733774,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 115,
+        "maximum": 0.2149343144046032,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 116,
+        "maximum": 1.6625908157437213,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 117,
+        "maximum": 1.103010633111749,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 118,
+        "maximum": 0.44798562410817766,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 119,
+        "maximum": 0.34252861581978955,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 120,
+        "maximum": 1.1517264670828862,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 121,
+        "maximum": 0.2600665162250646,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 122,
+        "maximum": 4.67088862487172,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 123,
+        "maximum": 0.46684636857696304,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 124,
+        "maximum": 1.6253207962581229,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 125,
+        "maximum": 2.0857716477895973,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 126,
+        "maximum": 1.0491723436213665,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 127,
+        "maximum": 2.4129964781206166,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 128,
+        "maximum": 1.7504401514498262,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 129,
+        "maximum": 1.7390611874045412,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 130,
+        "maximum": 0.1911655579985858,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 131,
+        "maximum": 0.32945721355743984,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 132,
+        "maximum": 0.594418051954344,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 133,
+        "maximum": 2.7206993110372206,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 134,
+        "maximum": 2.0668320121457615,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 135,
+        "maximum": 0.17004531366130493,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 136,
+        "maximum": 1.26259698278791,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 137,
+        "maximum": 5.1396635992250665,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 138,
+        "maximum": 8.070737686433935,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 139,
+        "maximum": 0.42425134615076665,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 140,
+        "maximum": 0.4963104867814607,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 141,
+        "maximum": 1.6893099937517562,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 142,
+        "maximum": 0.5080836663533539,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 143,
+        "maximum": 2.078609827564339,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 144,
+        "maximum": 1.6105854777997006,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 145,
+        "maximum": 1.5168824270875874,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 146,
+        "maximum": 1.258492888911487,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 147,
+        "maximum": 4.06868991825897,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 148,
+        "maximum": 0.9601518374610816,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 149,
+        "maximum": 0.8569476933906905,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 150,
+        "maximum": 4.676961185801263,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 151,
+        "maximum": 0.059139533010716505,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 152,
+        "maximum": 1.4187854880648914,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 153,
+        "maximum": 0.3207797769664289,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 154,
+        "maximum": 1.7280162383103495,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 155,
+        "maximum": 1.810462287437824,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 156,
+        "maximum": 15.249237972318797,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 157,
+        "maximum": 0.03066597765077539,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 158,
+        "maximum": 2.2443986426323157,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 159,
+        "maximum": 1.5147615518343258,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 160,
+        "maximum": 0.31230336913083967,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 161,
+        "maximum": 2.063778714000849,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 162,
+        "maximum": 5.4501612608602485,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 163,
+        "maximum": 0.38680160258293483,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 164,
+        "maximum": 3.925170890829813,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 165,
+        "maximum": 0.4394653115409941,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 166,
+        "maximum": 2.006330714337043,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 167,
+        "maximum": 1.6286525612747216,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 168,
+        "maximum": 0.20006378641292422,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 169,
+        "maximum": 2.2225298209314968,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 170,
+        "maximum": 2.653751888392982,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 171,
+        "maximum": 4.551126114880823,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 172,
+        "maximum": 0.9748737254001956,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 173,
+        "maximum": 3.418044687887532,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 174,
+        "maximum": 1.810462287437824,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 175,
+        "maximum": 1.7355619493474101,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 176,
+        "maximum": 13.862943611198906,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 177,
+        "maximum": 0.31230336913083967,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 178,
+        "maximum": 11.858195366637261,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 179,
+        "maximum": 7.07055675833433,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 180,
+        "maximum": 8.322847931608404,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 181,
+        "maximum": 1.8259772233759275,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 182,
+        "maximum": 3.323756319955697,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 183,
+        "maximum": 2.2983007467204395,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 184,
+        "maximum": 3.39946965875048,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 185,
+        "maximum": 0.561089599322834,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 186,
+        "maximum": 0.3384406352491762,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 187,
+        "maximum": 1.304285597864272,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 188,
+        "maximum": 0.9939124300220428,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 189,
+        "maximum": 1.3824911119195402,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 190,
+        "maximum": 0.6651260406087154,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 191,
+        "maximum": 5.71429813525952,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 192,
+        "maximum": 3.452816290147519,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 193,
+        "maximum": 5.659415694540693,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 194,
+        "maximum": 0.9447056372496707,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 195,
+        "maximum": 3.982527269648161,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 196,
+        "maximum": 4.012255187934951,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 197,
+        "maximum": 0.7326094016288103,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 198,
+        "maximum": 2.6313736633172287,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 199,
+        "maximum": 1.3735290480990994,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 200,
+        "maximum": 0.12368192984762238,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 201,
+        "maximum": 0.6277260436064296,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 202,
+        "maximum": 1.7280162383103495,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 203,
+        "maximum": 2.136304861289485,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 204,
+        "maximum": 5.590213687419247,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 205,
+        "maximum": 1.3556568881341153,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 206,
+        "maximum": 1.0572664466186925,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 207,
+        "maximum": 6.682029191020544,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 208,
+        "maximum": 3.6433017182720953,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 209,
+        "maximum": 2.5279340926563485,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 210,
+        "maximum": 1.5620202714567206,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 211,
+        "maximum": 1.7029779109015486,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 212,
+        "maximum": 4.786671257084128,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 213,
+        "maximum": 4.4849904564533425,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 214,
+        "maximum": 1.4493202313937896,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 215,
+        "maximum": 0.7866466933749514,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 216,
+        "maximum": 1.0886049380835612,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 217,
+        "maximum": 1.4795923836183675,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 218,
+        "maximum": 3.6433017182720953,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 219,
+        "maximum": 7.355671547635083,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 220,
+        "maximum": 2.2351774689053627,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 221,
+        "maximum": 4.433787437666796,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 222,
+        "maximum": 0.561089599322834,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 223,
+        "maximum": 2.492514674606536,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 224,
+        "maximum": 3.323756319955697,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 225,
+        "maximum": 0.5793490490082913,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 226,
+        "maximum": 2.2983007467204395,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 227,
+        "maximum": 0.11597587712493862,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 228,
+        "maximum": 1.4606335172961344,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 229,
+        "maximum": 2.6416842805051353,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 230,
+        "maximum": 0.4108677244040493,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 231,
+        "maximum": 4.06868991825897,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 232,
+        "maximum": 0.6121298782503768,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 233,
+        "maximum": 1.2385080276652385,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 234,
+        "maximum": 5.590213687419247,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 235,
+        "maximum": 0.2324564165886578,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 236,
+        "maximum": 0.7847660375734442,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 237,
+        "maximum": 0.10704212822637871,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 238,
+        "maximum": 0.5144000126490855,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 239,
+        "maximum": 4.952593272763417,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 240,
+        "maximum": 3.0117288473734334,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 241,
+        "maximum": 3.404418752074246,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 242,
+        "maximum": 1.5056084783407222,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 243,
+        "maximum": 3.288754107672835,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 244,
+        "maximum": 1.639833497716367,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 245,
+        "maximum": 1.0473625016626933,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 246,
+        "maximum": 1.8882027260424596,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 247,
+        "maximum": 1.0516077965679003,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 248,
+        "maximum": 5.058188550302406,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 249,
+        "maximum": 0.477980207156822,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 250,
+        "maximum": 2.4129964781206166,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 251,
+        "maximum": 0.34752578124279054,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 252,
+        "maximum": 0.08321604111134384,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 253,
+        "maximum": 4.807161559755027,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 254,
+        "maximum": 2.694596665881118,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 255,
+        "maximum": 1.748883583920792,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 256,
+        "maximum": 0.6398047920723826,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 257,
+        "maximum": 1.4990657740010143,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 258,
+        "maximum": 1.5147615518343258,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 259,
+        "maximum": 2.2983007467204395,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 260,
+        "maximum": 1.180086769524463,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 261,
+        "maximum": 0.2609625280437342,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 262,
+        "maximum": 0.3384406352491762,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 263,
+        "maximum": 0.10939170539832688,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 264,
+        "maximum": 1.6007669470303867,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 265,
+        "maximum": 3.199247945473756,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 266,
+        "maximum": 3.9335118646980227,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 267,
+        "maximum": 1.3500674158447712,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 268,
+        "maximum": 0.8440965017373774,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 269,
+        "maximum": 13.862943611198906,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 270,
+        "maximum": 1.0907943295218328,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 271,
+        "maximum": 5.515088886964701,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 272,
+        "maximum": 5.335412728706741,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 273,
+        "maximum": 5.907410393166716,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 274,
+        "maximum": 2.8255745176387332,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 275,
+        "maximum": 3.8319280408538994,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 276,
+        "maximum": 1.418058027317528,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 277,
+        "maximum": 7.1037089496735595,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 278,
+        "maximum": 1.4600676947740379,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 279,
+        "maximum": 2.7158791349232807,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 280,
+        "maximum": 9.450379446586416,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 281,
+        "maximum": 0.23410839456039234,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 282,
+        "maximum": 0.5710477495826023,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 283,
+        "maximum": 0.5403475743427268,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 284,
+        "maximum": 1.576649479343505,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 285,
+        "maximum": 0.9635676093124079,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 286,
+        "maximum": 4.551126114880823,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 287,
+        "maximum": 0.22025639556786736,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 288,
+        "maximum": 1.4642160067380896,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 289,
+        "maximum": 0.3384406352491762,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 290,
+        "maximum": 1.7843421389210121,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 291,
+        "maximum": 0.11988935563974756,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 292,
+        "maximum": 0.7247135157275757,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 293,
+        "maximum": 3.1660012901634023,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 294,
+        "maximum": 1.0273416653630942,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 295,
+        "maximum": 0.03093840525088254,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 296,
+        "maximum": 0.8648768913456237,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 297,
+        "maximum": 2.694596665881118,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 298,
+        "maximum": 0.45250783934099026,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 299,
+        "maximum": 4.787391429310567,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 300,
+        "maximum": 0.316112650905497,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 301,
+        "maximum": 15.249237972318797,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 302,
+        "maximum": 0.6831289124381588,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 303,
+        "maximum": 0.8272266991705308,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 304,
+        "maximum": 4.84568067879515,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 305,
+        "maximum": 1.7651669345536458,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 306,
+        "maximum": 0.5761600638089028,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 307,
+        "maximum": 3.27827637439138,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 308,
+        "maximum": 0.10850360456436725,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 309,
+        "maximum": 0.7866466933749514,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 310,
+        "maximum": 2.0857716477895973,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 311,
+        "maximum": 0.5705868631688276,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 312,
+        "maximum": 5.444812859059464,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 313,
+        "maximum": 15.249237972318797,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 314,
+        "maximum": 1.9773861292045787,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 315,
+        "maximum": 0.806358925520458,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 316,
+        "maximum": 0.6876413455658437,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 317,
+        "maximum": 0.38680160258293483,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 318,
+        "maximum": 3.3356676254797666,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 319,
+        "maximum": 0.29612995192035996,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 320,
+        "maximum": 2.3295922788313597,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 321,
+        "maximum": 3.0070000072215795,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 322,
+        "maximum": 0.32224661455228976,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 323,
+        "maximum": 0.4797553938531305,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 324,
+        "maximum": 2.009890706671957,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 325,
+        "maximum": 0.24382448910141896,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 326,
+        "maximum": 0.5793490490082913,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 327,
+        "maximum": 0.16434562823096677,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 328,
+        "maximum": 1.2606746961140018,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 329,
+        "maximum": 3.119831103422289,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 330,
+        "maximum": 0.911637797832773,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 331,
+        "maximum": 0.4601808426638332,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 332,
+        "maximum": 3.529370566296226,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 333,
+        "maximum": 0.5403475743427268,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 334,
+        "maximum": 0.15133899906394177,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 335,
+        "maximum": 8.070737686433935,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 336,
+        "maximum": 0.3917272149888795,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 337,
+        "maximum": 3.1914570914384743,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 338,
+        "maximum": 2.4847179863503843,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 339,
+        "maximum": 0.46684636857696304,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 340,
+        "maximum": 3.508198120680955,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 341,
+        "maximum": 8.673520702970706,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 342,
+        "maximum": 1.3556568881341153,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 343,
+        "maximum": 2.1609926311405925,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 344,
+        "maximum": 1.3500674158447712,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 345,
+        "maximum": 1.1723747665435784,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 346,
+        "maximum": 5.930325639816077,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 347,
+        "maximum": 3.9183107518855724,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 348,
+        "maximum": 2.5862794374381437,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 349,
+        "maximum": 6.238421148539736,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 350,
+        "maximum": 0.5761600638089028,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 351,
+        "maximum": 0.4991717299534031,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 352,
+        "maximum": 0.28161070490581075,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 353,
+        "maximum": 1.0426738057683256,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 354,
+        "maximum": 0.5397692906587022,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 355,
+        "maximum": 1.5499518496436604,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 356,
+        "maximum": 2.04796105019925,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 357,
+        "maximum": 0.03093840525088254,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 358,
+        "maximum": 1.252425811857604,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 359,
+        "maximum": 2.6457088240758306,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 360,
+        "maximum": 1.5104151523142502,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 361,
+        "maximum": 0.721851766531147,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 362,
+        "maximum": 4.787391429310567,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 363,
+        "maximum": 2.0729625246015306,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 364,
+        "maximum": 0.561089599322834,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 365,
+        "maximum": 4.560480522087438,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 366,
+        "maximum": 1.3341642248008068,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 367,
+        "maximum": 13.862943611198906,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 368,
+        "maximum": 0.1964143737463715,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 369,
+        "maximum": 5.039845554449659,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 370,
+        "maximum": 1.1804897068372302,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 371,
+        "maximum": 8.673520702970706,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 372,
+        "maximum": 3.4188948149134486,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 373,
+        "maximum": 1.2434772520256114,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 374,
+        "maximum": 0.8994758896892154,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 375,
+        "maximum": 2.6416842805051353,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 376,
+        "maximum": 9.600840160269094,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 377,
+        "maximum": 1.7061571107478954,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 378,
+        "maximum": 6.120689867399378,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 379,
+        "maximum": 0.1911655579985858,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 380,
+        "maximum": 0.561089599322834,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 381,
+        "maximum": 1.7857218746236345,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 382,
+        "maximum": 0.9253512954816028,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 383,
+        "maximum": 2.528216526884048,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 384,
+        "maximum": 1.4486451987019997,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 385,
+        "maximum": 0.79256611937965,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 386,
+        "maximum": 1.0491723436213665,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 387,
+        "maximum": 1.7314530489377535,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 388,
+        "maximum": 0.3364594502605751,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 389,
+        "maximum": 3.5908846050563064,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 390,
+        "maximum": 1.2038773790728463,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 391,
+        "maximum": 2.3515771458242423,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 392,
+        "maximum": 3.12445707765529,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 393,
+        "maximum": 0.6137161272735199,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 394,
+        "maximum": 3.0935036898114436,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 395,
+        "maximum": 5.248072203597289,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 396,
+        "maximum": 8.460176586757454,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 397,
+        "maximum": 1.5147615518343258,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 398,
+        "maximum": 0.39110360058658244,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      }
+    ],
+    "b": 399,
+    "resolution": 0.0025,
+    "tie_atol": 5e-09,
+    "exceedances": 115,
+    "ties": 3,
+    "p_global": 0.29
+  },
+  "score": {
+    "observed": {
+      "method": "score",
+      "status": "complete",
+      "maximum": 2.5119338411249954,
+      "threshold": 200.0,
+      "max_threshold_ties": 1,
+      "rows": [
+        {
+          "threshold": 200.0,
+          "n": 11,
+          "status": "score",
+          "statistic": 2.5119338411249954,
+          "score_rank": 2,
+          "u": [
+            -2.575201955932452,
+            1.6491102453531234
+          ],
+          "v": [
+            [
+              4.9011779080623805,
+              0.20591698994939164
+            ],
+            [
+              0.20591698994939164,
+              2.673445393502221
+            ]
+          ],
+          "eigenvalues": [
+            2.65457167803615,
+            4.920051623528451
+          ],
+          "eigenvalue_cutoff": 4.920051623528451e-12
+        },
+        {
+          "threshold": 220.0,
+          "n": 10,
+          "status": "score",
+          "statistic": 2.0658580164475584,
+          "score_rank": 2,
+          "u": [
+            -2.473868725009497,
+            1.3215274578497644
+          ],
+          "v": [
+            [
+              4.890909484373095,
+              0.23911201220185485
+            ],
+            [
+              0.23911201220185485,
+              2.56613491083375
+            ]
+          ],
+          "eigenvalues": [
+            2.541796130297669,
+            4.915248264909176
+          ],
+          "eigenvalue_cutoff": 4.915248264909176e-12
+        },
+        {
+          "threshold": 240.0,
+          "n": 9,
+          "status": "below_minimum",
+          "statistic": null
+        },
+        {
+          "threshold": 1000.0,
+          "n": 0,
+          "status": "below_minimum",
+          "statistic": null
+        }
+      ]
+    },
+    "replicates": [
+      {
+        "replicate": 0,
+        "maximum": 2.411641331459114,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 1,
+        "maximum": 2.5322152130889934,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 2,
+        "maximum": 1.023010620776001,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 3,
+        "maximum": 4.709898632158362,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 4,
+        "maximum": 0.8457064559384839,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 5,
+        "maximum": 1.6633430930310864,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 6,
+        "maximum": 3.8745077581161262,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 7,
+        "maximum": 1.6191177549721625,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 8,
+        "maximum": 2.0181034021681508,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 9,
+        "maximum": 0.396824816116208,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 10,
+        "maximum": 8.014989456508212,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 11,
+        "maximum": 1.4602936930071138,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 12,
+        "maximum": 1.48106497561816,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 13,
+        "maximum": 1.739168349073946,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 14,
+        "maximum": 2.411641331459114,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 15,
+        "maximum": 0.19545546705736364,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 16,
+        "maximum": 1.961121679896665,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 17,
+        "maximum": 1.640227928900469,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 18,
+        "maximum": 3.497639225493045,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 19,
+        "maximum": 2.178214000042122,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 20,
+        "maximum": 0.9598044057449364,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 21,
+        "maximum": 0.05179529199218691,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 22,
+        "maximum": 0.13160574193635727,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 23,
+        "maximum": 3.2688459597667103,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 24,
+        "maximum": 5.848246433760524,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 25,
+        "maximum": 0.22433622217382584,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 26,
+        "maximum": 0.1314981000696131,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 27,
+        "maximum": 2.035857097907012,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 28,
+        "maximum": 0.6382979249464764,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 29,
+        "maximum": 0.41606204181897743,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 30,
+        "maximum": 4.210900142820011,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 31,
+        "maximum": 1.7451674445618974,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 32,
+        "maximum": 0.2534473232339488,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 33,
+        "maximum": 1.6939753926315722,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 34,
+        "maximum": 1.823911577840516,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 35,
+        "maximum": 0.4336613736610332,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 36,
+        "maximum": 0.36267117025375584,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 37,
+        "maximum": 1.4148059607860495,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 38,
+        "maximum": 0.2936925353758112,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 39,
+        "maximum": 0.10284657195930118,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 40,
+        "maximum": 7.353950638052453,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 41,
+        "maximum": 3.6194656408335146,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 42,
+        "maximum": 2.300612894966398,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 43,
+        "maximum": 2.5119338411249954,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 44,
+        "maximum": 4.261836612195228,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 45,
+        "maximum": 0.4559980746796227,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 46,
+        "maximum": 1.5043643155576651,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 47,
+        "maximum": 1.3149819460255148,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 48,
+        "maximum": 3.334177811100542,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 49,
+        "maximum": 0.9465694456564995,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 50,
+        "maximum": 1.5839011503342277,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 51,
+        "maximum": 0.3830445893449398,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 52,
+        "maximum": 0.7414576853454999,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 53,
+        "maximum": 1.4751727472279605,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 54,
+        "maximum": 3.573787077303404,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 55,
+        "maximum": 0.25536735242359115,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 56,
+        "maximum": 1.424782959156422,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 57,
+        "maximum": 1.4602936930071138,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 58,
+        "maximum": 1.6530901864810614,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 59,
+        "maximum": 1.5308568686861692,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 60,
+        "maximum": 7.705546114082778,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 61,
+        "maximum": 3.5176979982123,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 62,
+        "maximum": 3.2084297445529084,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 63,
+        "maximum": 1.5017590300222536,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 64,
+        "maximum": 1.9624919460802472,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 65,
+        "maximum": 0.29786617683581945,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 66,
+        "maximum": 0.7568091489826314,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 67,
+        "maximum": 0.597740665878256,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 68,
+        "maximum": 0.369536195244935,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 69,
+        "maximum": 3.5533375987582114,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 70,
+        "maximum": 4.58778984143624,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 71,
+        "maximum": 4.506669318502794,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 72,
+        "maximum": 0.4559980746796227,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 73,
+        "maximum": 1.095286570222311,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 74,
+        "maximum": 0.8303051317886645,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 75,
+        "maximum": 2.303929047258175,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 76,
+        "maximum": 1.5353655476148624,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 77,
+        "maximum": 1.0625160542508225,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 78,
+        "maximum": 1.9752335428037247,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 79,
+        "maximum": 1.6581869592409784,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 80,
+        "maximum": 0.23139915702414285,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 81,
+        "maximum": 1.646067098942552,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 82,
+        "maximum": 3.6897386148862727,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 83,
+        "maximum": 1.8737243978229525,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 84,
+        "maximum": 0.28847673568284904,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 85,
+        "maximum": 5.521808160772682,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 86,
+        "maximum": 0.3986035585302399,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 87,
+        "maximum": 2.3369403997987215,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 88,
+        "maximum": 3.86799234877274,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 89,
+        "maximum": 0.8344234266794743,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 90,
+        "maximum": 0.9747903980045035,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 91,
+        "maximum": 2.108049727678437,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 92,
+        "maximum": 1.9303281216721881,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 93,
+        "maximum": 1.461057347772152,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 94,
+        "maximum": 4.106810771689301,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 95,
+        "maximum": 0.4720547862567775,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 96,
+        "maximum": 5.210567068751501,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 97,
+        "maximum": 0.8409564724907229,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 98,
+        "maximum": 2.380521255307824,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 99,
+        "maximum": 1.1172339575385113,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 100,
+        "maximum": 0.17204527534107494,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 101,
+        "maximum": 0.6274164365618712,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 102,
+        "maximum": 0.5320930176610629,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 103,
+        "maximum": 0.9407286015863042,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 104,
+        "maximum": 2.8543474444239694,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 105,
+        "maximum": 2.18821140275264,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 106,
+        "maximum": 0.13487307201716603,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 107,
+        "maximum": 0.2589145969992422,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 108,
+        "maximum": 7.54860706227705,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 109,
+        "maximum": 4.007471011347797,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 110,
+        "maximum": 7.245553661286823,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 111,
+        "maximum": 4.941311287653992,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 112,
+        "maximum": 0.9420747074365398,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 113,
+        "maximum": 0.6382979249464764,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 114,
+        "maximum": 2.8008087065117504,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 115,
+        "maximum": 0.21371159694619762,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 116,
+        "maximum": 1.5839011503342277,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 117,
+        "maximum": 1.067893494783306,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 118,
+        "maximum": 0.4433180253498588,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 119,
+        "maximum": 0.3394890633823288,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 120,
+        "maximum": 1.1172339575385113,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 121,
+        "maximum": 0.25828496792841993,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 122,
+        "maximum": 4.09869383844262,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 123,
+        "maximum": 0.46135401163685413,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 124,
+        "maximum": 1.5601947178098514,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 125,
+        "maximum": 1.9665348105663636,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 126,
+        "maximum": 1.0237435895846216,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 127,
+        "maximum": 2.2665584882285845,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 128,
+        "maximum": 1.6718633986688214,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 129,
+        "maximum": 1.6629382581962058,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 130,
+        "maximum": 0.19021506395785143,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 131,
+        "maximum": 0.3266964661348605,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 132,
+        "maximum": 0.5837815638850921,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 133,
+        "maximum": 2.530304174202464,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 134,
+        "maximum": 1.9529877599586638,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 135,
+        "maximum": 0.1693240222129052,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 136,
+        "maximum": 1.2175457298233845,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 137,
+        "maximum": 4.506669318502794,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 138,
+        "maximum": 6.3119481870949015,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 139,
+        "maximum": 0.41909799845436074,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 140,
+        "maximum": 0.48980539403237483,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 141,
+        "maximum": 1.6175280203661955,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 142,
+        "maximum": 0.5014686534055974,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 143,
+        "maximum": 1.9552385914353803,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 144,
+        "maximum": 1.5345303346072834,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 145,
+        "maximum": 1.4602936930071138,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 146,
+        "maximum": 1.2177700483730096,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 147,
+        "maximum": 3.6789204739350216,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 148,
+        "maximum": 0.936873611318215,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 149,
+        "maximum": 0.8389090527887136,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 150,
+        "maximum": 4.1258734349073585,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 151,
+        "maximum": 0.05906022586151909,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 152,
+        "maximum": 1.3669901131229605,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 153,
+        "maximum": 0.31838271301378773,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 154,
+        "maximum": 1.6522418850218064,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 155,
+        "maximum": 1.7118887411695087,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 156,
+        "maximum": 8.082709333336764,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 157,
+        "maximum": 0.030644051728501213,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 158,
+        "maximum": 2.1016843843867816,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 159,
+        "maximum": 1.4574834499569245,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 160,
+        "maximum": 0.30991764770042085,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 161,
+        "maximum": 1.9303281216721881,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 162,
+        "maximum": 4.553739435214501,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 163,
+        "maximum": 0.3830445893449398,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 164,
+        "maximum": 3.524604042388582,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 165,
+        "maximum": 0.4336613736610332,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 166,
+        "maximum": 1.9133221923412151,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 167,
+        "maximum": 1.559022018923955,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 168,
+        "maximum": 0.19885233834692884,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 169,
+        "maximum": 2.109066983738657,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 170,
+        "maximum": 2.4762316500322763,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 171,
+        "maximum": 4.0089804622970515,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 172,
+        "maximum": 0.9465694456564995,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 173,
+        "maximum": 3.0984174905665722,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 174,
+        "maximum": 1.7118887411695087,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 175,
+        "maximum": 1.6581869592409784,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 176,
+        "maximum": 8.126138666948489,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 177,
+        "maximum": 0.30991764770042085,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 178,
+        "maximum": 8.179808335662816,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 179,
+        "maximum": 5.607098041920983,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 180,
+        "maximum": 6.308181551945953,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 181,
+        "maximum": 1.739168349073946,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 182,
+        "maximum": 3.031055604364369,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 183,
+        "maximum": 2.1520271149137318,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 184,
+        "maximum": 3.050404195781063,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 185,
+        "maximum": 0.5530515954260126,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 186,
+        "maximum": 0.3358378499211581,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 187,
+        "maximum": 1.263733456033854,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 188,
+        "maximum": 0.964436494594823,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 189,
+        "maximum": 1.324979426006554,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 190,
+        "maximum": 0.6541832956046842,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 191,
+        "maximum": 4.936611689049178,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 192,
+        "maximum": 3.099324856725684,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 193,
+        "maximum": 4.647807044567178,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 194,
+        "maximum": 0.9204521793855371,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 195,
+        "maximum": 3.576628027207852,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 196,
+        "maximum": 3.6297190336807934,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 197,
+        "maximum": 0.7195315846130101,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 198,
+        "maximum": 2.4555863952528614,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 199,
+        "maximum": 1.327083392691703,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 200,
+        "maximum": 0.12330649770434876,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 201,
+        "maximum": 0.6153942685705259,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 202,
+        "maximum": 1.6522418850218064,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 203,
+        "maximum": 1.9992331402802441,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 204,
+        "maximum": 4.693116356395355,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 205,
+        "maximum": 1.309886028190997,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 206,
+        "maximum": 1.0240390967430097,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 207,
+        "maximum": 5.524652015769818,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 208,
+        "maximum": 3.2988404309632537,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 209,
+        "maximum": 2.3376303426599643,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 210,
+        "maximum": 1.5017590300222536,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 211,
+        "maximum": 1.6292625761253179,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 212,
+        "maximum": 4.154533009500032,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 213,
+        "maximum": 4.007471011347797,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 214,
+        "maximum": 1.3998712102706776,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 215,
+        "maximum": 0.7714962945310839,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 216,
+        "maximum": 1.0587950862708209,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 217,
+        "maximum": 1.424782959156422,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 218,
+        "maximum": 3.2988404309632537,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 219,
+        "maximum": 5.670686443982469,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 220,
+        "maximum": 2.1060779765304725,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 221,
+        "maximum": 3.838978849033211,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 222,
+        "maximum": 0.5530515954260126,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 223,
+        "maximum": 2.3065939012521413,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 224,
+        "maximum": 3.031055604364369,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 225,
+        "maximum": 0.5699333727593701,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 226,
+        "maximum": 2.1520271149137318,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 227,
+        "maximum": 0.11564356070810289,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 228,
+        "maximum": 1.403465961684096,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 229,
+        "maximum": 2.4677371830613355,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 230,
+        "maximum": 0.4067687551765492,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 231,
+        "maximum": 3.6789204739350216,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 232,
+        "maximum": 0.6020312313042515,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 233,
+        "maximum": 1.1991713832174042,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 234,
+        "maximum": 4.693116356395355,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 235,
+        "maximum": 0.23089951979307927,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 236,
+        "maximum": 0.7705574587305342,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 237,
+        "maximum": 0.10675526153775053,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 238,
+        "maximum": 0.507941263480806,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 239,
+        "maximum": 4.179289992988519,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 240,
+        "maximum": 2.7291167444755686,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 241,
+        "maximum": 3.115893975403113,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 242,
+        "maximum": 1.4400068919509392,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 243,
+        "maximum": 3.011347227332207,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 244,
+        "maximum": 1.5734038404589135,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 245,
+        "maximum": 1.0181896595851692,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 246,
+        "maximum": 1.7963511220081814,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 247,
+        "maximum": 1.023010620776001,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 248,
+        "maximum": 4.363579984639148,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 249,
+        "maximum": 0.4711124238013352,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 250,
+        "maximum": 2.2665584882285845,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 251,
+        "maximum": 0.34405295298202765,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 252,
+        "maximum": 0.08299941176837325,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 253,
+        "maximum": 4.2072909591273575,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 254,
+        "maximum": 2.5119338411249954,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 255,
+        "maximum": 1.6684433574214133,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 256,
+        "maximum": 0.628521721930096,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 257,
+        "maximum": 1.4321304394449834,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 258,
+        "maximum": 1.4574834499569245,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 259,
+        "maximum": 2.1520271149137318,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 260,
+        "maximum": 1.1421812259663917,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 261,
+        "maximum": 0.2589145969992422,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 262,
+        "maximum": 0.3358378499211581,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 263,
+        "maximum": 0.10911772918629761,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 264,
+        "maximum": 1.535991763612247,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 265,
+        "maximum": 2.9455034745232442,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 266,
+        "maximum": 3.480235835197483,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 267,
+        "maximum": 1.3005869875161824,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 268,
+        "maximum": 0.8273511413106884,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 269,
+        "maximum": 7.749341379050717,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 270,
+        "maximum": 1.0596425154328992,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 271,
+        "maximum": 4.79654121317483,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 272,
+        "maximum": 4.625842389515591,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 273,
+        "maximum": 5.003528143659564,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 274,
+        "maximum": 2.6339220631844076,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 275,
+        "maximum": 3.487370153404801,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 276,
+        "maximum": 1.36629095701397,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 277,
+        "maximum": 5.746621606110483,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 278,
+        "maximum": 1.3979194323814306,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 279,
+        "maximum": 2.5322152130889934,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 280,
+        "maximum": 6.60272163332154,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 281,
+        "maximum": 0.2327724202737808,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 282,
+        "maximum": 0.5623120632452724,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 283,
+        "maximum": 0.5329128109795273,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 284,
+        "maximum": 1.5151379090950212,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 285,
+        "maximum": 0.9407286015863042,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 286,
+        "maximum": 4.0089804622970515,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 287,
+        "maximum": 0.21896688616324378,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 288,
+        "maximum": 1.4077054793952373,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 289,
+        "maximum": 0.3358378499211581,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 290,
+        "maximum": 1.7005491105845776,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 291,
+        "maximum": 0.1195629105289497,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 292,
+        "maximum": 0.7104439409589655,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 293,
+        "maximum": 2.884516601643088,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 294,
+        "maximum": 1.0010500930971924,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 295,
+        "maximum": 0.03091498059290243,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 296,
+        "maximum": 0.8457064559384839,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 297,
+        "maximum": 2.5119338411249954,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 298,
+        "maximum": 0.4473065653529312,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 299,
+        "maximum": 4.065260569335814,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 300,
+        "maximum": 0.3132549363230395,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 301,
+        "maximum": 8.262974554737648,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 302,
+        "maximum": 0.6685230493101746,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 303,
+        "maximum": 0.8097899244292968,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 304,
+        "maximum": 4.2266771696931205,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 305,
+        "maximum": 1.6886865428542717,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 306,
+        "maximum": 0.5676570829225287,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 307,
+        "maximum": 2.953695477066649,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 308,
+        "maximum": 0.10817393266374323,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 309,
+        "maximum": 0.7714962945310839,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 310,
+        "maximum": 1.9665348105663636,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 311,
+        "maximum": 0.562244882809624,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 312,
+        "maximum": 4.648075693052034,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 313,
+        "maximum": 8.263723211972243,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 314,
+        "maximum": 1.8574787552989989,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 315,
+        "maximum": 0.788058176726837,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 316,
+        "maximum": 0.6755457469549602,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 317,
+        "maximum": 0.3830445893449398,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 318,
+        "maximum": 3.034577526191352,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 319,
+        "maximum": 0.2936925353758112,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 320,
+        "maximum": 2.176543498939668,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 321,
+        "maximum": 2.7722002870872555,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 322,
+        "maximum": 0.3194778697942561,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 323,
+        "maximum": 0.47285887099072005,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 324,
+        "maximum": 1.9163376768680216,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 325,
+        "maximum": 0.24214603722538944,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 326,
+        "maximum": 0.5699333727593701,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 327,
+        "maximum": 0.16362864965541699,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 328,
+        "maximum": 1.2203394248624833,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 329,
+        "maximum": 2.86848994082896,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 330,
+        "maximum": 0.8906309083279518,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 331,
+        "maximum": 0.4541864799632065,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 332,
+        "maximum": 3.1930854829923723,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 333,
+        "maximum": 0.5329128109795273,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 334,
+        "maximum": 0.15070676797306423,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 335,
+        "maximum": 6.3119481870949015,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 336,
+        "maximum": 0.38763953339428864,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 337,
+        "maximum": 2.9504913808503126,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 338,
+        "maximum": 2.330256022055483,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 339,
+        "maximum": 0.46135401163685413,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 340,
+        "maximum": 3.206065660103,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 341,
+        "maximum": 6.303691084749033,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 342,
+        "maximum": 1.309886028190997,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 343,
+        "maximum": 2.049043913268555,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 344,
+        "maximum": 1.3005869875161824,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 345,
+        "maximum": 1.1372112616210555,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 346,
+        "maximum": 5.013034151610955,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 347,
+        "maximum": 3.5176979982123,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 348,
+        "maximum": 2.4178414947734104,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 349,
+        "maximum": 5.201538067712272,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 350,
+        "maximum": 0.5676570829225287,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 351,
+        "maximum": 0.49343047436992005,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 352,
+        "maximum": 0.2795208003613884,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 353,
+        "maximum": 1.0149840809993405,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 354,
+        "maximum": 0.5307504069623434,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 355,
+        "maximum": 1.48106497561816,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 356,
+        "maximum": 1.9220654469916116,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 357,
+        "maximum": 0.03091498059290243,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 358,
+        "maximum": 1.2107902498201435,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 359,
+        "maximum": 2.4572117430354945,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 360,
+        "maximum": 1.4527342528250236,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 361,
+        "maximum": 0.7084717226677006,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 362,
+        "maximum": 4.065260569335814,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 363,
+        "maximum": 1.9668145719681627,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 364,
+        "maximum": 0.5530515954260126,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 365,
+        "maximum": 3.9922098499342678,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 366,
+        "maximum": 1.284099258583376,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 367,
+        "maximum": 7.94213431209878,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 368,
+        "maximum": 0.19545546705736364,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 369,
+        "maximum": 4.3145658012928685,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 370,
+        "maximum": 1.1430456732179852,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 371,
+        "maximum": 6.303691084749033,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 372,
+        "maximum": 3.0528566431225856,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 373,
+        "maximum": 1.1953355713910843,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 374,
+        "maximum": 0.8797402240094108,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 375,
+        "maximum": 2.4677371830613355,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 376,
+        "maximum": 6.763554545637161,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 377,
+        "maximum": 1.6309720792507325,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 378,
+        "maximum": 5.208579759787554,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 379,
+        "maximum": 0.19021506395785143,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 380,
+        "maximum": 0.5530515954260126,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 381,
+        "maximum": 1.690059003985656,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 382,
+        "maximum": 0.9057507814139718,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 383,
+        "maximum": 2.3354885125966156,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 384,
+        "maximum": 1.383581476887489,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 385,
+        "maximum": 0.7740770680750747,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 386,
+        "maximum": 1.0237435895846216,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 387,
+        "maximum": 1.6523384512774557,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 388,
+        "maximum": 0.33373302544503386,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 389,
+        "maximum": 3.2688459597667103,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 390,
+        "maximum": 1.166729813973641,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 391,
+        "maximum": 2.213544236774897,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 392,
+        "maximum": 2.8775494136458093,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 393,
+        "maximum": 0.6047514380040251,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 394,
+        "maximum": 2.8543474444239694,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 395,
+        "maximum": 4.533372648801484,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 396,
+        "maximum": 6.462688141484463,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 397,
+        "maximum": 1.4574834499569245,
+        "threshold": 220.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      },
+      {
+        "replicate": 398,
+        "maximum": 0.38654099836873135,
+        "threshold": 200.0,
+        "status": "complete",
+        "max_threshold_ties": 1
+      }
+    ],
+    "b": 399,
+    "resolution": 0.0025,
+    "tie_atol": 5e-09,
+    "exceedances": 115,
+    "ties": 3,
+    "p_global": 0.29
+  }
+}

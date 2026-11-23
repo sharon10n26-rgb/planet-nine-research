@@ -1,0 +1,153 @@
+fixed 24
+fixed 48
+fixed 72
+fixed 96
+full 24
+full 48
+full 72
+full 96
+{
+  "fixed": {
+    "planned": 96,
+    "generator_counts": {
+      "fixed_geometry": 96
+    },
+    "insufficient": {
+      "k": 0,
+      "n": 96,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.037696921623814786
+      ]
+    },
+    "eligible": 96,
+    "runtime_seconds": 29.182933004000006,
+    "lrt": {
+      "eligible": 96,
+      "complete": 96,
+      "unresolved": 0,
+      "reject": {
+        "k": 3,
+        "n": 96,
+        "rate": 0.03125,
+        "ci95": [
+          0.006491454769864312,
+          0.08861809966159956
+        ]
+      },
+      "unresolved_rejection_bounds": [
+        0.03125,
+        0.03125
+      ],
+      "ties_to_observed_total": 3,
+      "flipped_stats_count_complete": 3744,
+      "observed_threshold_tie_trials": 0,
+      "observed_threshold_states": {
+        "finite_mle": 192,
+        "below_minimum": 192
+      },
+      "p_mean": 0.5114583333333333
+    },
+    "score": {
+      "eligible": 96,
+      "complete": 96,
+      "unresolved": 0,
+      "reject": {
+        "k": 3,
+        "n": 96,
+        "rate": 0.03125,
+        "ci95": [
+          0.006491454769864312,
+          0.08861809966159956
+        ]
+      },
+      "unresolved_rejection_bounds": [
+        0.03125,
+        0.03125
+      ],
+      "ties_to_observed_total": 3,
+      "flipped_stats_count_complete": 3744,
+      "observed_threshold_tie_trials": 0,
+      "observed_threshold_states": {
+        "score": 192,
+        "below_minimum": 192
+      },
+      "p_mean": 0.5106770833333334
+    }
+  },
+  "full": {
+    "planned": 96,
+    "generator_counts": {
+      "ok": 96
+    },
+    "insufficient": {
+      "k": 0,
+      "n": 96,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.037696921623814786
+      ]
+    },
+    "eligible": 96,
+    "runtime_seconds": 34.86403453699859,
+    "lrt": {
+      "eligible": 96,
+      "complete": 96,
+      "unresolved": 0,
+      "reject": {
+        "k": 12,
+        "n": 96,
+        "rate": 0.125,
+        "ci95": [
+          0.066289095743273,
+          0.20817188843720802
+        ]
+      },
+      "unresolved_rejection_bounds": [
+        0.125,
+        0.125
+      ],
+      "ties_to_observed_total": 1,
+      "flipped_stats_count_complete": 3744,
+      "observed_threshold_tie_trials": 0,
+      "observed_threshold_states": {
+        "finite_mle": 285,
+        "below_minimum": 99
+      },
+      "p_mean": 0.4934895833333333
+    },
+    "score": {
+      "eligible": 96,
+      "complete": 96,
+      "unresolved": 0,
+      "reject": {
+        "k": 9,
+        "n": 96,
+        "rate": 0.09375,
+        "ci95": [
+          0.043770383262710065,
+          0.1705185443411198
+        ]
+      },
+      "unresolved_rejection_bounds": [
+        0.09375,
+        0.09375
+      ],
+      "ties_to_observed_total": 1,
+      "flipped_stats_count_complete": 3744,
+      "observed_threshold_tie_trials": 0,
+      "observed_threshold_states": {
+        "score": 285,
+        "below_minimum": 99
+      },
+      "p_mean": 0.49270833333333336
+    }
+  },
+  "alpha": 0.05,
+  "b": 39,
+  "resolution": 0.025,
+  "total_outer": 192,
+  "elapsed_seconds": 64.06837699300013
+}

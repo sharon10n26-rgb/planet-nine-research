@@ -14,3 +14,9 @@
 - 两个生成批次完整，各 10,000 轮。候选不足 52 和 56，生成异常均为零。尝试拟合的巡天均得到有限 MLE。两组分别有 17 个优化起点返回状态 2，所有起点记录保留在各自的拟合 JSONL。 [分组摘要](cp4/results/summary.json)
 - 第一次写汇总 JSON 时，生产组 bootstrap 区间是 NumPy ndarray，触发 TypeError。保留完整 traceback、截断文件和首份图。修订只将区间转换为 Python 列表，并添加合成数据输出测试。用相同逐轮记录与相同分析种子重做汇总。原冻结代码在提交 `e969f299fdd1c09c38f49a8b0b72a34fd69e0070`。 [首次失败](cp4/results/analysis_attempt_01/console.log) · [复测](cp4/results/pytest-reporting.log)
 - OI-CP3 的原异常机制保持 UNRESOLVED，按学生决定封存。 [开放问题](OPEN_QUESTIONS.md)
+
+## CP5｜2026-11-23
+
+- 开始实现前从 CP4 两组逐轮文件查得 34 个异常起点，独立拟合确认可信有限解。替换敏感性分析不改变 CP4 判据。原错误消息存于逐条审计。 [CP4 审计](CP4_OPTIMIZER_START_AUDIT.md)
+- E3 完整组 LRT 拒绝 12/96。原批次、内层最大值、对应阈值及分离／失败状态全部保留。第一次独立信赖域复核在索引 89 有一项梯度 $1.12\times10^{-6}$，超过认证容差。保存失败后用独立得分方程求根，梯度降至 $5.94\times10^{-16}$。重放同一对象和翻转，计数不变。校准偏离的机制未定。 [首次审计](cp5/results/e3_replay_audit.json) · [修订审计](cp5/results/e3_replay_audit_02.json)
+- E4 单元测试注入无网格、无合格门槛、非零谱下溢、观测及副本拟合失败和求根异常等情况，验证状态及全局 p 可用性。注入的失败不计入统计实验。 [最终测试日志](cp5/results/pytest-run-04.log)

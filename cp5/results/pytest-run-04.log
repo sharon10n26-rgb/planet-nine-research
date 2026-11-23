@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-8.4.2, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+rootdir: /workspace/work/checkpoint5
+collecting ... collected 13 items
+
+cp5/tests/test_scan.py::test_eq_10_to_15_against_angular_probabilities PASSED [  7%]
+cp5/tests/test_scan.py::test_suffix_direct_sum_and_exact_threshold_boundary PASSED [ 15%]
+cp5/tests/test_scan.py::test_score_finite_differences_at_zero PASSED     [ 23%]
+cp5/tests/test_scan.py::test_local_lrt_quadratic_bound PASSED            [ 30%]
+cp5/tests/test_scan.py::test_score_rank_zero_one_and_near_singular PASSED [ 38%]
+cp5/tests/test_scan.py::test_exact_complete_and_quasi_suprema_and_rank_one_ridge PASSED [ 46%]
+cp5/tests/test_scan.py::test_none_empty_invalid_grid_and_no_eligible_thresholds PASSED [ 53%]
+cp5/tests/test_scan.py::test_failed_fit_keeps_threshold_and_blocks_entire_lrt_p PASSED [ 61%]
+cp5/tests/test_scan.py::test_common_sign_vector_and_ties_in_p PASSED     [ 69%]
+cp5/tests/test_scan.py::test_failed_replicate_blocks_lrt_but_preserves_other_replicates PASSED [ 76%]
+cp5/tests/test_scan.py::test_nonzero_design_with_underflow_is_not_rank_zero PASSED [ 84%]
+cp5/tests/test_scan.py::test_nested_solver_runtime_failure_is_preserved PASSED [ 92%]
+cp5/tests/test_scan.py::test_threshold_issues_keep_unsuccessful_starts_in_finite_fit PASSED [100%]
+
+============================== 13 passed in 0.81s ==============================

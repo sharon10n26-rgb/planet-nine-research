@@ -1,0 +1,4093 @@
+{
+  "groups": {
+    "production": {
+      "abnormal": 17,
+      "affected_surveys": 17,
+      "max_abs_delta_ll": 3.552713678800501e-14,
+      "max_abs_delta_w": 3.694822225952521e-13,
+      "max_kappa_failed": 2.663049058157516,
+      "original": {
+        "n": 9948,
+        "mean": 2.0367006864527073,
+        "se": 0.020566581082269112,
+        "ks_d": 0.008133196755972238,
+        "ks_p": 0.5233563627129878,
+        "q95": 6.153020226910898,
+        "pass": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "sensitivity": {
+        "n": 9948,
+        "mean": 2.0367006864527073,
+        "se": 0.020566581082269112,
+        "ks_d": 0.008133196755972238,
+        "ks_p": 0.5233563627129878,
+        "q95": 6.153020226910898,
+        "pass": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "independent": {
+      "abnormal": 17,
+      "affected_surveys": 17,
+      "max_abs_delta_ll": 9.08073616301408e-12,
+      "max_abs_delta_w": 8.185452315956354e-12,
+      "max_kappa_failed": 2.4069050360904845,
+      "original": {
+        "n": 9944,
+        "mean": 2.0221637314547043,
+        "se": 0.02051052541466128,
+        "ks_d": 0.0065613168785211284,
+        "ks_p": 0.7827334091237483,
+        "q95": 6.172368097557885,
+        "pass": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "sensitivity": {
+        "n": 9944,
+        "mean": 2.0221637314547047,
+        "se": 0.02051052541466128,
+        "ks_d": 0.0065613168785211284,
+        "ks_p": 0.7827334091237483,
+        "q95": 6.172368097557885,
+        "pass": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "group": "production",
+      "index": 97,
+      "abnormal_start": 2,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          1.0,
+          0.0
+        ],
+        "beta": [
+          0.8891674565380309,
+          -0.041803781843779565
+        ],
+        "log_likelihood": -60.33011118525121,
+        "gradient_norm": 4.704095278136277e-07,
+        "iterations": 8,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -60.33011118525122,
+          "gradient": 6.97115929970428e-11,
+          "beta": [
+            0.8891674741594561,
+            -0.04180380482796093
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -60.33011118525121,
+          "gradient": 1.1408638476639918e-07,
+          "beta": [
+            0.8891674735724254,
+            -0.04180380701303206
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -60.33011118525121,
+          "gradient": 4.333051477807901e-08,
+          "beta": [
+            0.8891674763633739,
+            -0.041803807335163784
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -60.33011118525122,
+          "gradient": 3.7756412539394394e-11,
+          "beta": [
+            0.8891674741705577,
+            -0.04180380483414408
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.8891674735724254,
+          -0.04180380701303206
+        ],
+        "kappa": 0.8901496246923619,
+        "log_likelihood": -60.33011118525121,
+        "gradient_norm": 1.1408638476639918e-07,
+        "w": 0.5277257366279287
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.8891674741643584,
+          -0.041803804829988876
+        ],
+        "likelihood": -60.330111185251226,
+        "kappa": 0.8901496251811202,
+        "mu_rad": -0.046979951738159366,
+        "gradient_norm": 1.790180836524724e-15,
+        "hessian": [
+          [
+            -21.44819072653712,
+            -23.24846733211977
+          ],
+          [
+            -23.248467332119773,
+            -37.128979127770556
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -53.823519500404785,
+          -4.753650353902893
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 6.239552075879728,
+        "grid_kappa": 0.875,
+        "grid_likelihood": -60.33150566802872,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -1.4210854715202004e-14,
+      "delta_w": -2.842170943040401e-14
+    },
+    {
+      "group": "production",
+      "index": 517,
+      "abnormal_start": 5,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          -1.0
+        ],
+        "beta": [
+          0.4784210733035744,
+          0.2288193017063744
+        ],
+        "log_likelihood": -67.0545705652127,
+        "gradient_norm": 5.288286565051067e-08,
+        "iterations": 11,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -67.05457056521271,
+          "gradient": 1.453217090890761e-09,
+          "beta": [
+            0.47842107396097155,
+            0.22881930056523597
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -67.05457056521271,
+          "gradient": 1.8498296660910976e-09,
+          "beta": [
+            0.4784210739730142,
+            0.22881930063061454
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -67.0545705652127,
+          "gradient": 1.7499747251788114e-08,
+          "beta": [
+            0.478421074583879,
+            0.22881930019859617
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -67.0545705652127,
+          "gradient": 4.084044876787965e-10,
+          "beta": [
+            0.4784210739569449,
+            0.22881930060216776
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.478421074583879,
+          0.22881930019859617
+        ],
+        "kappa": 0.5303253687589995,
+        "log_likelihood": -67.0545705652127,
+        "gradient_norm": 1.7499747251788114e-08,
+        "w": 2.9075197583334216
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.47842107399960215,
+          0.22881930059146183
+        ],
+        "likelihood": -67.0545705652127,
+        "kappa": 0.5303253684014169,
+        "mu_rad": 0.4461212359755032,
+        "gradient_norm": 6.866350197783356e-16,
+        "hessian": [
+          [
+            -4.0754570309647615,
+            -3.4271407569590853
+          ],
+          [
+            -3.4271407569590853,
+            -49.56340078729432
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -49.82015825762544,
+          -3.8186995606336454
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 0.4799655442984406,
+        "grid_kappa": 0.5,
+        "grid_likelihood": -67.0569165322611,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 0.0,
+      "delta_w": -3.694822225952521e-13
+    },
+    {
+      "group": "production",
+      "index": 932,
+      "abnormal_start": 1,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "beta": [
+          1.8686648309339127,
+          0.309378128347677
+        ],
+        "log_likelihood": -66.94577987845881,
+        "gradient_norm": 1.0486842562186626e-07,
+        "iterations": 7,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 2,
+          "log_likelihood": -66.94577987845882,
+          "gradient": 7.452752500466222e-11,
+          "beta": [
+            1.868664762379476,
+            0.30937811633441187
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -66.94577987845881,
+          "gradient": 7.360538250906366e-10,
+          "beta": [
+            1.8686647626432735,
+            0.30937811640237317
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -66.94577987845884,
+          "gradient": 1.0331303346176809e-10,
+          "beta": [
+            1.8686647623313613,
+            0.3093781163265487
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -66.94577987845882,
+          "gradient": 1.2471519378863272e-10,
+          "beta": [
+            1.8686647623467976,
+            0.3093781163273129
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          1.8686647626432735,
+          0.30937811640237317
+        ],
+        "kappa": 1.8941021128897255,
+        "log_likelihood": -66.94577987845881,
+        "gradient_norm": 7.360538250906366e-10,
+        "w": 1.9058408299826795
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          1.8686647624155226,
+          0.3093781163427886
+        ],
+        "likelihood": -66.94577987845884,
+        "kappa": 1.8941021126553008,
+        "mu_rad": 0.16407275821960515,
+        "gradient_norm": 1.3608726004012153e-15,
+        "hessian": [
+          [
+            -2.856999928824964,
+            8.471286411530217
+          ],
+          [
+            8.471286411530217,
+            -44.4877175387375
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -46.14549504461348,
+          -1.1992224229489823
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 0.17453292519943295,
+        "grid_kappa": 1.875,
+        "grid_likelihood": -66.9553840546936,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -2.842170943040401e-14,
+      "delta_w": -5.684341886080802e-14
+    },
+    {
+      "group": "production",
+      "index": 1775,
+      "abnormal_start": 4,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          1.0
+        ],
+        "beta": [
+          1.1967968856097657,
+          -0.16383117841092365
+        ],
+        "log_likelihood": -53.195938899182686,
+        "gradient_norm": 4.339660926143083e-08,
+        "iterations": 8,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -53.19593889918269,
+          "gradient": 2.618896808632573e-10,
+          "beta": [
+            1.1967968870508512,
+            -0.16383117930210842
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -53.1959388991827,
+          "gradient": 7.111766301804804e-09,
+          "beta": [
+            1.1967968874574868,
+            -0.1638311793709252
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -53.19593889918269,
+          "gradient": 9.547414898568682e-08,
+          "beta": [
+            1.196796889446851,
+            -0.1638311814727747
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -53.19593889918269,
+          "gradient": 1.3972625270030335e-08,
+          "beta": [
+            1.196796887251218,
+            -0.1638311796508611
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          1.1967968870508512,
+          -0.16383117930210842
+        ],
+        "kappa": 1.207958378490802,
+        "log_likelihood": -53.19593889918269,
+        "gradient_norm": 2.618896808632573e-10,
+        "w": 1.8625216522088834
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          1.1967968870559993,
+          -0.1638311792942044
+        ],
+        "likelihood": -53.19593889918269,
+        "kappa": 1.2079583784948305,
+        "mu_rad": -0.13604578822143365,
+        "gradient_norm": 1.4455930008329772e-12,
+        "hessian": [
+          [
+            -13.406032203839919,
+            3.89603731728338
+          ],
+          [
+            3.89603731728338,
+            -35.40231138073281
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -36.0719985472831,
+          -12.736345037289631
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 6.152285613280012,
+        "grid_kappa": 1.25,
+        "grid_likelihood": -53.207791651519976,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 0.0,
+      "delta_w": 0.0
+    },
+    {
+      "group": "production",
+      "index": 2261,
+      "abnormal_start": 1,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "beta": [
+          2.6627119416044525,
+          0.042372186522289655
+        ],
+        "log_likelihood": -60.5525974650794,
+        "gradient_norm": 6.738007088040662e-08,
+        "iterations": 10,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 2,
+          "log_likelihood": -60.552597465079415,
+          "gradient": 1.3703547441204916e-08,
+          "beta": [
+            2.6627119305292846,
+            0.0423721856089681
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -60.55259746507942,
+          "gradient": 4.305461145748635e-10,
+          "beta": [
+            2.6627119282901806,
+            0.042372185491807095
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -60.55259746507942,
+          "gradient": 3.748778496977622e-09,
+          "beta": [
+            2.6627119307068843,
+            0.04237218612274785
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -60.552597465079415,
+          "gradient": 1.794139504817488e-10,
+          "beta": [
+            2.662711928313683,
+            0.042372185503878175
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          2.6627119305292846,
+          0.0423721856089681
+        ],
+        "kappa": 2.663049047069218,
+        "log_likelihood": -60.552597465079415,
+        "gradient_norm": 1.3703547441204916e-08,
+        "w": 5.8254201557123935
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          2.662711928406841,
+          0.042372185528734944
+        ],
+        "likelihood": -60.552597465079415,
+        "kappa": 2.6630490449457667,
+        "mu_rad": 0.015911826209449913,
+        "gradient_norm": 7.2434209121084e-15,
+        "hessian": [
+          [
+            -2.1323125643900904,
+            7.524802783010234
+          ],
+          [
+            7.524802783010235,
+            -35.40472000115384
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -37.027375258148865,
+          -0.5096573073950676
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 0.0,
+        "grid_kappa": 2.5,
+        "grid_likelihood": -60.56074724573948,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 0.0,
+      "delta_w": 0.0
+    },
+    {
+      "group": "production",
+      "index": 2696,
+      "abnormal_start": 1,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "beta": [
+          0.7538256417977534,
+          0.20946363336077203
+        ],
+        "log_likelihood": -60.57758213230067,
+        "gradient_norm": 6.47231136555243e-08,
+        "iterations": 11,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 2,
+          "log_likelihood": -60.57758213230069,
+          "gradient": 6.002772765312821e-09,
+          "beta": [
+            0.7538256500534067,
+            0.2094636282683866
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -60.577582132300684,
+          "gradient": 1.0520298490282769e-08,
+          "beta": [
+            0.7538256514085784,
+            0.2094636277134135
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -60.57758213230068,
+          "gradient": 7.116857452399585e-08,
+          "beta": [
+            0.7538256472380961,
+            0.20946363090854328
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -60.57758213230068,
+          "gradient": 2.9546688751411507e-08,
+          "beta": [
+            0.7538256525658268,
+            0.20946362753146575
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.7538256472380961,
+          0.20946363090854328
+        ],
+        "kappa": 0.7823861700639428,
+        "log_likelihood": -60.57758213230068,
+        "gradient_norm": 7.116857452399585e-08,
+        "w": 0.5437901615603664
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.7538256512339055,
+          0.20946362758964965
+        ],
+        "likelihood": -60.5775821323007,
+        "kappa": 0.78238617302534,
+        "mu_rad": 0.27103011699585067,
+        "gradient_norm": 3.510833468576701e-16,
+        "hessian": [
+          [
+            -11.815710574042662,
+            -21.336036275571193
+          ],
+          [
+            -21.336036275571193,
+            -45.91798010078127
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -56.179253518879065,
+          -1.554437155944866
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 0.30543261909900765,
+        "grid_kappa": 0.75,
+        "grid_likelihood": -60.57907574835689,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -2.1316282072803006e-14,
+      "delta_w": -2.842170943040401e-14
+    },
+    {
+      "group": "production",
+      "index": 4112,
+      "abnormal_start": 5,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          -1.0
+        ],
+        "beta": [
+          0.966929123823848,
+          -0.4182113313535489
+        ],
+        "log_likelihood": -49.97346167971234,
+        "gradient_norm": 5.4292439483939236e-08,
+        "iterations": 10,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -49.97346167971236,
+          "gradient": 2.1781509753427446e-09,
+          "beta": [
+            0.9669291223185511,
+            -0.41821133206708294
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -49.97346167971234,
+          "gradient": 1.8270960043530518e-09,
+          "beta": [
+            0.9669291224454992,
+            -0.4182113321470041
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -49.973461679712344,
+          "gradient": 5.072482445271998e-10,
+          "beta": [
+            0.9669291223822404,
+            -0.4182113319857262
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -49.97346167971235,
+          "gradient": 6.916933959209374e-11,
+          "beta": [
+            0.966929122372013,
+            -0.4182113320128401
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.9669291224454992,
+          -0.4182113321470041
+        ],
+        "kappa": 1.053495441931001,
+        "log_likelihood": -49.97346167971234,
+        "gradient_norm": 1.8270960043530518e-09,
+        "w": 0.6442043010733585
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.9669291223774165,
+          -0.4182113320447444
+        ],
+        "likelihood": -49.973461679712365,
+        "kappa": 1.053495441827918,
+        "mu_rad": -0.40821864657281126,
+        "gradient_norm": 6.623888770134618e-13,
+        "hessian": [
+          [
+            -34.52252729386729,
+            -5.117955928127335
+          ],
+          [
+            -5.117955928127335,
+            -2.899319977515063
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -35.330198082113384,
+          -2.091649189268974
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 5.93411945678072,
+        "grid_kappa": 1.0,
+        "grid_likelihood": -49.9841996873423,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -2.842170943040401e-14,
+      "delta_w": -7.105427357601002e-14
+    },
+    {
+      "group": "production",
+      "index": 4351,
+      "abnormal_start": 1,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "beta": [
+          1.1310917708427333,
+          -0.33064715854954635
+        ],
+        "log_likelihood": -48.97186747880506,
+        "gradient_norm": 5.877282942480549e-08,
+        "iterations": 8,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 2,
+          "log_likelihood": -48.97186747880507,
+          "gradient": 1.7125278211974127e-09,
+          "beta": [
+            1.13109176862284,
+            -0.3306471584116783
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -48.97186747880508,
+          "gradient": 1.0888271484995066e-08,
+          "beta": [
+            1.1310917690110813,
+            -0.3306471585081167
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -48.971867478805066,
+          "gradient": 1.8289311563697183e-08,
+          "beta": [
+            1.1310917690534281,
+            -0.33064715797746913
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -48.97186747880507,
+          "gradient": 3.620285658815723e-09,
+          "beta": [
+            1.131091768389254,
+            -0.3306471583289218
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          1.1310917690534281,
+          -0.33064715797746913
+        ],
+        "kappa": 1.1784295197842725,
+        "log_likelihood": -48.971867478805066,
+        "gradient_norm": 1.8289311563697183e-08,
+        "w": 0.9314022177516819
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          1.1310917685645934,
+          -0.33064715842960163
+        ],
+        "likelihood": -48.97186747880508,
+        "kappa": 1.178429519441935,
+        "mu_rad": -0.2844013385135185,
+        "gradient_norm": 3.821910071490361e-11,
+        "hessian": [
+          [
+            -25.077074887001004,
+            -8.257778755314654
+          ],
+          [
+            -8.257778755314654,
+            -10.834080522445067
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -28.860009468410635,
+          -7.051145941035436
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 6.021385919380437,
+        "grid_kappa": 1.125,
+        "grid_likelihood": -48.99100682373429,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -1.4210854715202004e-14,
+      "delta_w": -4.263256414560601e-14
+    },
+    {
+      "group": "production",
+      "index": 4585,
+      "abnormal_start": 5,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          -1.0
+        ],
+        "beta": [
+          0.7730552312475615,
+          -0.010733099740294856
+        ],
+        "log_likelihood": -62.068098590292536,
+        "gradient_norm": 3.29892362323813e-07,
+        "iterations": 7,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -62.06809859029254,
+          "gradient": 1.3207702011658134e-11,
+          "beta": [
+            0.7730552151910915,
+            -0.010733096113096438
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -62.06809859029254,
+          "gradient": 3.0413044684615146e-10,
+          "beta": [
+            0.7730552151883389,
+            -0.010733096122656154
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -62.06809859029255,
+          "gradient": 1.4987966358043937e-09,
+          "beta": [
+            0.7730552152647536,
+            -0.010733096136589982
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -62.06809859029254,
+          "gradient": 3.595880946870933e-09,
+          "beta": [
+            0.7730552153646557,
+            -0.010733096204677873
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.7730552151910915,
+          -0.010733096113096438
+        ],
+        "kappa": 0.7731297207366419,
+        "log_likelihood": -62.06809859029254,
+        "gradient_norm": 1.3207702011658134e-11,
+        "w": 1.1129650660917605
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.773055215190496,
+          -0.010733096113068817
+        ],
+        "likelihood": -62.06809859029254,
+        "kappa": 0.773129720736046,
+        "mu_rad": -0.013883104758276149,
+        "gradient_norm": 9.42055475210265e-16,
+        "hessian": [
+          [
+            -21.93252137397416,
+            -6.149174494755791
+          ],
+          [
+            -6.149174494755791,
+            -28.338217196305525
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -32.068664440332185,
+          -18.202074129947505
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 0.0,
+        "grid_kappa": 0.75,
+        "grid_likelihood": -62.07406604138915,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 0.0,
+      "delta_w": 2.842170943040401e-14
+    },
+    {
+      "group": "production",
+      "index": 4962,
+      "abnormal_start": 3,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          -1.0,
+          0.0
+        ],
+        "beta": [
+          0.5420918229109385,
+          -2.474157437451074
+        ],
+        "log_likelihood": -47.1578525380312,
+        "gradient_norm": 3.7482055374055917e-07,
+        "iterations": 11,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -47.15785253803122,
+          "gradient": 1.619958566737158e-10,
+          "beta": [
+            0.5420918227629908,
+            -2.4741573592425956
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -47.157852538031214,
+          "gradient": 2.8987639441098913e-09,
+          "beta": [
+            0.5420918223369352,
+            -2.4741573627668347
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -47.157852538031214,
+          "gradient": 9.614322318875995e-10,
+          "beta": [
+            0.542091822773423,
+            -2.474157359406391
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -47.15785253803121,
+          "gradient": 2.5345713138084757e-09,
+          "beta": [
+            0.5420918228504555,
+            -2.4741573581341716
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.5420918228504555,
+          -2.4741573581341716
+        ],
+        "kappa": 2.532847839332397,
+        "log_likelihood": -47.15785253803121,
+        "gradient_norm": 2.5345713138084757e-09,
+        "w": 3.4592889568624514
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.5420918227741967,
+          -2.4741573591978363
+        ],
+        "likelihood": -47.15785253803124,
+        "kappa": 2.532847840355094,
+        "mu_rad": -1.3551031131484643,
+        "gradient_norm": 1.3169282117567023e-15,
+        "hessian": [
+          [
+            -32.80319593134627,
+            4.593731039478702
+          ],
+          [
+            4.593731039478702,
+            -1.1366523782347355
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -33.456126264838396,
+          -0.48372204474261293
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 4.930555136883981,
+        "grid_kappa": 2.5,
+        "grid_likelihood": -47.15865948476996,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -3.552713678800501e-14,
+      "delta_w": -1.1368683772161603e-13
+    },
+    {
+      "group": "production",
+      "index": 5988,
+      "abnormal_start": 1,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "beta": [
+          -0.06168768235800078,
+          -0.8842465153835705
+        ],
+        "log_likelihood": -59.00860641209005,
+        "gradient_norm": 6.708566418125884e-08,
+        "iterations": 12,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 2,
+          "log_likelihood": -59.00860641209007,
+          "gradient": 4.1128484969939406e-11,
+          "beta": [
+            -0.061687683938877615,
+            -0.8842465188027907
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -59.00860641209006,
+          "gradient": 5.408563487349358e-10,
+          "beta": [
+            -0.061687683996039674,
+            -0.8842465188461206
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -59.00860641209006,
+          "gradient": 1.261532441989848e-08,
+          "beta": [
+            -0.06168768192956351,
+            -0.8842465164215286
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -59.008606412090074,
+          "gradient": 9.373371468711221e-11,
+          "beta": [
+            -0.061687683994638365,
+            -0.8842465188567852
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          -0.061687683996039674,
+          -0.8842465188461206
+        ],
+        "kappa": 0.8863956658559866,
+        "log_likelihood": -59.00860641209006,
+        "gradient_norm": 5.408563487349358e-10,
+        "w": 2.127036960664057
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          -0.06168768398022855,
+          -0.8842465188446232
+        ],
+        "likelihood": -59.00860641209005,
+        "kappa": 0.8863956658533926,
+        "mu_rad": -1.640446473521938,
+        "gradient_norm": 7.771561172376096e-16,
+        "hessian": [
+          [
+            -27.237272550671594,
+            26.088628189444986
+          ],
+          [
+            26.088628189444982,
+            -26.307012355141463
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -52.86491667902036,
+          -0.679368226792695
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 4.6687557490848315,
+        "grid_kappa": 0.875,
+        "grid_likelihood": -59.01128444667127,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 7.105427357601002e-15,
+      "delta_w": 0.0
+    },
+    {
+      "group": "production",
+      "index": 6167,
+      "abnormal_start": 4,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          1.0
+        ],
+        "beta": [
+          1.2134515658679137,
+          0.011089961315229666
+        ],
+        "log_likelihood": -48.76578242160721,
+        "gradient_norm": 3.899739488038694e-07,
+        "iterations": 13,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -48.76578242160723,
+          "gradient": 3.4250645804188276e-11,
+          "beta": [
+            1.2134515618768964,
+            0.01108994177220689
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -48.76578242160722,
+          "gradient": 1.9885272718265955e-09,
+          "beta": [
+            1.2134515615775532,
+            0.011089941372177297
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -48.76578242160721,
+          "gradient": 2.6056288035243417e-11,
+          "beta": [
+            1.2134515618696748,
+            0.01108994176412168
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -48.76578242160722,
+          "gradient": 8.275527930506794e-12,
+          "beta": [
+            1.213451561872892,
+            0.011089941766897678
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          1.2134515618696748,
+          0.01108994176412168
+        ],
+        "kappa": 1.2135022372506303,
+        "log_likelihood": -48.76578242160721,
+        "gradient_norm": 2.6056288035243417e-11,
+        "w": 0.9098340117878791
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          1.2134515618722368,
+          0.011089941765870167
+        ],
+        "likelihood": -48.76578242160723,
+        "kappa": 1.213502237253208,
+        "mu_rad": 0.009138916928659029,
+        "gradient_norm": 8.95090418262362e-16,
+        "hessian": [
+          [
+            -20.615961682333786,
+            18.31169218934781
+          ],
+          [
+            18.311692189347813,
+            -17.85566623219372
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -37.59944318953801,
+          -0.8721847249894932
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 0.04363323129985824,
+        "grid_kappa": 1.25,
+        "grid_likelihood": -48.767394042785995,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -1.4210854715202004e-14,
+      "delta_w": -2.842170943040401e-14
+    },
+    {
+      "group": "production",
+      "index": 7157,
+      "abnormal_start": 3,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          -1.0,
+          0.0
+        ],
+        "beta": [
+          1.1703120598585146,
+          -0.5784560793848014
+        ],
+        "log_likelihood": -45.42419612509307,
+        "gradient_norm": 1.5408038757115745e-07,
+        "iterations": 9,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -45.42419612509308,
+          "gradient": 4.312982015385324e-11,
+          "beta": [
+            1.170312055308879,
+            -0.5784560548718851
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -45.424196125093076,
+          "gradient": 5.173397797078501e-09,
+          "beta": [
+            1.1703120555559883,
+            -0.5784560551905525
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -45.424196125093076,
+          "gradient": 4.428005896984043e-12,
+          "beta": [
+            1.1703120553069781,
+            -0.5784560548692828
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -45.424196125093076,
+          "gradient": 5.092387017599795e-07,
+          "beta": [
+            1.17031203186423,
+            -0.5784560362257375
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          1.1703120555559883,
+          -0.5784560551905525
+        ],
+        "kappa": 1.30546609115913,
+        "log_likelihood": -45.424196125093076,
+        "gradient_norm": 5.173397797078501e-09,
+        "w": 2.7361865451942293
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          1.1703120553043889,
+          -0.5784560548647453
+        ],
+        "likelihood": -45.424196125093076,
+        "kappa": 1.3054660907892124,
+        "mu_rad": -0.45905717273544744,
+        "gradient_norm": 4.9565560988486085e-11,
+        "hessian": [
+          [
+            -24.179979430351178,
+            -3.223573391226388
+          ],
+          [
+            -3.2235733912263878,
+            -6.754751605725737
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -24.757202254690398,
+          -6.177528781386517
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 5.8468529941810035,
+        "grid_kappa": 1.25,
+        "grid_likelihood": -45.44404284426161,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 0.0,
+      "delta_w": 0.0
+    },
+    {
+      "group": "production",
+      "index": 7740,
+      "abnormal_start": 1,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "beta": [
+          1.2302532987802521,
+          -0.26907713594025534
+        ],
+        "log_likelihood": -51.98815774148575,
+        "gradient_norm": 1.310526376876389e-07,
+        "iterations": 10,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 2,
+          "log_likelihood": -51.98815774148576,
+          "gradient": 3.202515317901798e-11,
+          "beta": [
+            1.2302533004310607,
+            -0.26907713306736675
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -51.988157741485765,
+          "gradient": 3.729377362975975e-09,
+          "beta": [
+            1.2302533001988059,
+            -0.26907713293662966
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -51.988157741485765,
+          "gradient": 2.23896228372225e-08,
+          "beta": [
+            1.2302533006606162,
+            -0.2690771341316934
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -51.988157741485765,
+          "gradient": 1.2652962920627244e-10,
+          "beta": [
+            1.2302533004095721,
+            -0.2690771330461363
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          1.2302533004310607,
+          -0.26907713306736675
+        ],
+        "kappa": 1.2593354147173306,
+        "log_likelihood": -51.98815774148576,
+        "gradient_norm": 3.202515317901798e-11,
+        "w": 0.32510584539511456
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          1.2302533004269043,
+          -0.26907713306170067
+        ],
+        "likelihood": -51.98815774148575,
+        "kappa": 1.2593354147120595,
+        "mu_rad": -0.2153260683531885,
+        "gradient_norm": 2.5170496906211946e-15,
+        "hessian": [
+          [
+            -24.550940621021333,
+            -19.438735235097983
+          ],
+          [
+            -19.43873523509798,
+            -19.72867286126249
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -41.72750681355833,
+          -2.552106668725493
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 6.065019150680295,
+        "grid_kappa": 1.25,
+        "grid_likelihood": -51.98966579452884,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 7.105427357601002e-15,
+      "delta_w": 4.263256414560601e-14
+    },
+    {
+      "group": "production",
+      "index": 8988,
+      "abnormal_start": 3,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          -1.0,
+          0.0
+        ],
+        "beta": [
+          -0.03381662011725848,
+          -0.3816425826955947
+        ],
+        "log_likelihood": -66.80890653346667,
+        "gradient_norm": 6.170413671541865e-07,
+        "iterations": 12,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -66.80890653346668,
+          "gradient": 7.414081119976244e-09,
+          "beta": [
+            -0.033816594908510106,
+            -0.38164255207311726
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -66.8089065334667,
+          "gradient": 2.663177263977704e-09,
+          "beta": [
+            -0.03381659525715305,
+            -0.3816425525247716
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -66.80890653346668,
+          "gradient": 1.9549745548024392e-08,
+          "beta": [
+            -0.0338165928230136,
+            -0.38164255130748653
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -66.80890653346668,
+          "gradient": 6.461035568401881e-10,
+          "beta": [
+            -0.033816596201277915,
+            -0.38164255307203965
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          -0.033816594908510106,
+          -0.38164255207311726
+        ],
+        "kappa": 0.3831378337414465,
+        "log_likelihood": -66.80890653346668,
+        "gradient_norm": 7.414081119976244e-09,
+        "w": 3.9855176725654076
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          -0.03381659604603985,
+          -0.38164255297807265
+        ],
+        "likelihood": -66.8089065334667,
+        "kappa": 0.38313783474327096,
+        "mu_rad": -1.6591735478960672,
+        "gradient_norm": 2.747506795685372e-10,
+        "hessian": [
+          [
+            -16.505627799168874,
+            23.86289020121823
+          ],
+          [
+            23.862890201218228,
+            -37.256442944527286
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -52.90192334775324,
+          -0.8601473959429153
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 4.6687557490848315,
+        "grid_kappa": 0.375,
+        "grid_likelihood": -66.80941829059341,
+        "iterations": 2
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -1.4210854715202004e-14,
+      "delta_w": -2.842170943040401e-14
+    },
+    {
+      "group": "production",
+      "index": 9583,
+      "abnormal_start": 4,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          1.0
+        ],
+        "beta": [
+          1.9052583362688063,
+          -0.7175440263227086
+        ],
+        "log_likelihood": -60.97718986785904,
+        "gradient_norm": 3.33871785212261e-07,
+        "iterations": 11,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -60.97718986785904,
+          "gradient": 3.0055721987349318e-09,
+          "beta": [
+            1.9052583392828544,
+            -0.7175440354765671
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -60.97718986785905,
+          "gradient": 1.0459312037050233e-09,
+          "beta": [
+            1.9052583387157884,
+            -0.7175440351602131
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -60.97718986785904,
+          "gradient": 1.0826653164743673e-08,
+          "beta": [
+            1.9052583354313688,
+            -0.7175440332964736
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -60.977189867859046,
+          "gradient": 1.2296877210630548e-08,
+          "beta": [
+            1.9052583392655187,
+            -0.7175440352624787
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          1.9052583392828544,
+          -0.7175440354765671
+        ],
+        "kappa": 2.0358975372682333,
+        "log_likelihood": -60.97718986785904,
+        "gradient_norm": 3.0055721987349318e-09,
+        "w": 2.0067512415999147
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          1.9052583391812088,
+          -0.7175440354771989
+        ],
+        "likelihood": -60.97718986785901,
+        "kappa": 2.0358975371733328,
+        "mu_rad": -0.36018358636493303,
+        "gradient_norm": 5.551115123125783e-16,
+        "hessian": [
+          [
+            -16.47140338999169,
+            -24.21289608226544
+          ],
+          [
+            -24.21289608226544,
+            -38.85041978605525
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -54.33429589531386,
+          -0.9875272807330724
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 5.93411945678072,
+        "grid_kappa": 2.0,
+        "grid_likelihood": -60.9835063953949,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 2.842170943040401e-14,
+      "delta_w": 7.105427357601002e-14
+    },
+    {
+      "group": "production",
+      "index": 9606,
+      "abnormal_start": 4,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          1.0
+        ],
+        "beta": [
+          0.8344912572664603,
+          0.41771067361627257
+        ],
+        "log_likelihood": -53.000972370510034,
+        "gradient_norm": 2.576481967694846e-07,
+        "iterations": 9,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -53.00097237051006,
+          "gradient": 3.340747489633085e-08,
+          "beta": [
+            0.8344912745116397,
+            0.41771065980445593
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -53.00097237051005,
+          "gradient": 4.784659349111691e-09,
+          "beta": [
+            0.8344912748836147,
+            0.4177106565343279
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -53.00097237051005,
+          "gradient": 3.788278682861927e-08,
+          "beta": [
+            0.8344912753943602,
+            0.41771065298184884
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -53.00097237051005,
+          "gradient": 2.1209713383146275e-08,
+          "beta": [
+            0.8344912775940719,
+            0.41771065194690604
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.8344912748836147,
+          0.4177106565343279
+        ],
+        "kappa": 0.9331976641843999,
+        "log_likelihood": -53.00097237051005,
+        "gradient_norm": 4.784659349111691e-09,
+        "w": 0.9404961881213723
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.8344912753222765,
+          0.41771065593119383
+        ],
+        "likelihood": -53.000972370510055,
+        "kappa": 0.9331976643066933,
+        "mu_rad": 0.4640933077147317,
+        "gradient_norm": 3.9327807390889015e-11,
+        "hessian": [
+          [
+            -23.774405945154275,
+            -9.722249258814117
+          ],
+          [
+            -9.722249258814117,
+            -9.244990045560517
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -28.646341363535996,
+          -4.373054627178794
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 0.4799655442984406,
+        "grid_kappa": 0.875,
+        "grid_likelihood": -53.05108085519813,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -7.105427357601002e-15,
+      "delta_w": -4.263256414560601e-14
+    },
+    {
+      "group": "independent",
+      "index": 263,
+      "abnormal_start": 3,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          -1.0,
+          0.0
+        ],
+        "beta": [
+          0.6407661536336609,
+          0.1853715551548659
+        ],
+        "log_likelihood": -60.600219996993324,
+        "gradient_norm": 2.478605037169063e-07,
+        "iterations": 7,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -60.60021999699333,
+          "gradient": 1.1167685378680505e-09,
+          "beta": [
+            0.6407661573276093,
+            0.18537156420629808
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -60.600219996993324,
+          "gradient": 8.908674639384236e-08,
+          "beta": [
+            0.6407661580764978,
+            0.18537156804116356
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -60.60021999699334,
+          "gradient": 3.152255655545025e-08,
+          "beta": [
+            0.6407661566524098,
+            0.18537156549039008
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -60.60021999699333,
+          "gradient": 1.0509276018666268e-07,
+          "beta": [
+            0.6407661543333432,
+            0.1853715631603277
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.6407661580764978,
+          0.18537156804116356
+        ],
+        "kappa": 0.6670411438390852,
+        "log_likelihood": -60.600219996993324,
+        "gradient_norm": 8.908674639384236e-08,
+        "w": 4.2232015628072475
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.640766157360535,
+          0.18537156421430528
+        ],
+        "likelihood": -60.60021999699332,
+        "kappa": 0.6670411420878357,
+        "mu_rad": 0.2816086014730944,
+        "gradient_norm": 1.9870437766025673e-12,
+        "hessian": [
+          [
+            -32.260837251288706,
+            -2.7544964154925196
+          ],
+          [
+            -2.7544964154925196,
+            -21.041021419073783
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -32.900594712636774,
+          -20.401263957725714
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 0.2617993877991494,
+        "grid_kappa": 0.625,
+        "grid_likelihood": -60.63106318788961,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 7.105427357601002e-15,
+      "delta_w": -4.263256414560601e-14
+    },
+    {
+      "group": "independent",
+      "index": 277,
+      "abnormal_start": 4,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          1.0
+        ],
+        "beta": [
+          0.4373436601106805,
+          0.21575952247586708
+        ],
+        "log_likelihood": -64.88933311166298,
+        "gradient_norm": 7.884622106651683e-08,
+        "iterations": 7,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -64.889333111663,
+          "gradient": 7.002572214495266e-11,
+          "beta": [
+            0.43734365828311084,
+            0.21575952460241582
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -64.889333111663,
+          "gradient": 4.270908969427044e-10,
+          "beta": [
+            0.437343658295629,
+            0.21575952460598935
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -64.889333111663,
+          "gradient": 6.111581802218619e-11,
+          "beta": [
+            0.4373436582857215,
+            0.21575952460222836
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -64.88933311166299,
+          "gradient": 3.744562692989462e-10,
+          "beta": [
+            0.4373436582764869,
+            0.21575952461118586
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.4373436582764869,
+          0.21575952461118586
+        ],
+        "kappa": 0.48766960936181525,
+        "log_likelihood": -64.88933311166299,
+        "gradient_norm": 3.744562692989462e-10,
+        "w": 10.033044021374508
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.43734365828475014,
+          0.21575952460055342
+        ],
+        "likelihood": -64.88933311166299,
+        "kappa": 0.48766960936452164,
+        "mu_rad": 0.4583061714636936,
+        "gradient_norm": 9.490238565200015e-16,
+        "hessian": [
+          [
+            -34.57987607416636,
+            -2.4573979343923136
+          ],
+          [
+            -2.4573979343923136,
+            -27.291322537098157
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -35.33100119552048,
+          -26.54019741574404
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 0.4799655442984406,
+        "grid_kappa": 0.5,
+        "grid_likelihood": -64.89332392051108,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 0.0,
+      "delta_w": 5.684341886080802e-14
+    },
+    {
+      "group": "independent",
+      "index": 1386,
+      "abnormal_start": 1,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "beta": [
+          1.07442753024677,
+          -0.511439819211766
+        ],
+        "log_likelihood": -45.210114983126346,
+        "gradient_norm": 5.090393134801675e-08,
+        "iterations": 11,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 2,
+          "log_likelihood": -45.21011498312636,
+          "gradient": 2.1211060744248075e-10,
+          "beta": [
+            1.0744275320814765,
+            -0.5114398211339457
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -45.21011498312636,
+          "gradient": 3.588862149207433e-09,
+          "beta": [
+            1.0744275319375785,
+            -0.5114398213950325
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -45.21011498312636,
+          "gradient": 2.418011153405745e-12,
+          "beta": [
+            1.0744275320725527,
+            -0.511439821216029
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -45.21011498312636,
+          "gradient": 5.832509495441975e-09,
+          "beta": [
+            1.0744275322775725,
+            -0.5114398216437933
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          1.0744275320814765,
+          -0.5114398211339457
+        ],
+        "kappa": 1.189943365180131,
+        "log_likelihood": -45.21011498312636,
+        "gradient_norm": 2.1211060744248075e-10,
+        "w": 0.4235333824171761
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          1.0744275320724457,
+          -0.511439821216184
+        ],
+        "likelihood": -45.21011498312635,
+        "kappa": 1.189943365207323,
+        "mu_rad": -0.4442732757236814,
+        "gradient_norm": 4.3708407780879165e-13,
+        "hessian": [
+          [
+            -27.28406148404806,
+            0.5141658553897979
+          ],
+          [
+            0.514165855389798,
+            -0.7751220071498607
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -27.29403046626527,
+          -0.7651530249326514
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 5.759586531581287,
+        "grid_kappa": 1.25,
+        "grid_likelihood": -45.21640698767631,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 7.105427357601002e-15,
+      "delta_w": 0.0
+    },
+    {
+      "group": "independent",
+      "index": 1430,
+      "abnormal_start": 4,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          1.0
+        ],
+        "beta": [
+          -0.3346608477590171,
+          0.9327462730747612
+        ],
+        "log_likelihood": -60.35420316636701,
+        "gradient_norm": 1.009047949954108e-08,
+        "iterations": 7,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -60.35420316636703,
+          "gradient": 4.443432800153862e-09,
+          "beta": [
+            -0.3346608501162226,
+            0.9327462745100624
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -60.35420316636703,
+          "gradient": 1.0267696433233305e-13,
+          "beta": [
+            -0.3346608507542209,
+            0.932746275098931
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -60.35420316636703,
+          "gradient": 3.5280087318970665e-08,
+          "beta": [
+            -0.3346608524311811,
+            0.9327462754504107
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -60.35420316636703,
+          "gradient": 2.24876768215836e-09,
+          "beta": [
+            -0.33466085069623974,
+            0.9327462751133354
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          -0.3346608501162226,
+          0.9327462745100624
+        ],
+        "kappa": 0.9909659414999658,
+        "log_likelihood": -60.35420316636703,
+        "gradient_norm": 4.443432800153862e-09,
+        "w": 3.976221599065056
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          -0.3346608507202098,
+          0.9327462750658916
+        ],
+        "likelihood": -60.35420316636703,
+        "kappa": 0.9909659422271133,
+        "mu_rad": 1.9152810927367214,
+        "gradient_norm": 2.992615521463882e-10,
+        "hessian": [
+          [
+            -18.396297939632944,
+            -22.617584264306267
+          ],
+          [
+            -22.61758426430627,
+            -31.555686958203694
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -48.531193526143596,
+          -1.4207913716930456
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 1.9198621771937625,
+        "grid_kappa": 1.0,
+        "grid_likelihood": -60.35430630734559,
+        "iterations": 2
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 0.0,
+      "delta_w": 5.684341886080802e-14
+    },
+    {
+      "group": "independent",
+      "index": 1757,
+      "abnormal_start": 2,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          1.0,
+          0.0
+        ],
+        "beta": [
+          0.8856191187258743,
+          0.32470677901035083
+        ],
+        "log_likelihood": -50.93586600970521,
+        "gradient_norm": 5.844748520343661e-08,
+        "iterations": 6,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -50.935866009705215,
+          "gradient": 2.655656336134552e-07,
+          "beta": [
+            0.885619109760849,
+            0.32470677472759585
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -50.93586600970522,
+          "gradient": 5.81250069073886e-10,
+          "beta": [
+            0.8856191172421124,
+            0.32470678040683837
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -50.935866009705215,
+          "gradient": 4.2848345357213846e-08,
+          "beta": [
+            0.8856191183828732,
+            0.32470678042592677
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -50.93586600970523,
+          "gradient": 1.25540344898512e-10,
+          "beta": [
+            0.8856191172373418,
+            0.32470678065746483
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.885619109760849,
+          0.32470677472759585
+        ],
+        "kappa": 0.9432686240555214,
+        "log_likelihood": -50.935866009705215,
+        "gradient_norm": 2.655656336134552e-07,
+        "w": 0.667439637777619
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.8856191172416449,
+          0.3247067806745286
+        ],
+        "likelihood": -50.935866009705194,
+        "kappa": 0.9432686331262621,
+        "mu_rad": 0.3514246592187759,
+        "gradient_norm": 1.8803304322754353e-14,
+        "hessian": [
+          [
+            -37.05153615235876,
+            1.988365098870704
+          ],
+          [
+            1.988365098870704,
+            -0.7032455966400052
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -37.15998238520008,
+          -0.5947993637986797
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 0.4799655442984406,
+        "grid_kappa": 1.0,
+        "grid_likelihood": -50.942163721644725,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 2.1316282072803006e-14,
+      "delta_w": 9.947598300641403e-14
+    },
+    {
+      "group": "independent",
+      "index": 1922,
+      "abnormal_start": 5,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          -1.0
+        ],
+        "beta": [
+          0.672359116569977,
+          -0.033026041277802544
+        ],
+        "log_likelihood": -62.53024284418414,
+        "gradient_norm": 3.208487488563008e-07,
+        "iterations": 7,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -62.53024284418415,
+          "gradient": 9.341630203051664e-09,
+          "beta": [
+            0.6723591261013848,
+            -0.03302602864327778
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -62.53024284418415,
+          "gradient": 3.791789860468119e-09,
+          "beta": [
+            0.6723591260298768,
+            -0.033026028534696626
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -62.530242844184144,
+          "gradient": 3.1640296167797514e-09,
+          "beta": [
+            0.6723591260521888,
+            -0.0330260283671014
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -62.530242844184144,
+          "gradient": 2.1751164768288917e-09,
+          "beta": [
+            0.6723591261038352,
+            -0.033026028354026814
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.6723591260521888,
+          -0.0330260283671014
+        ],
+        "kappa": 0.6731697504607347,
+        "log_likelihood": -62.530242844184144,
+        "gradient_norm": 3.1640296167797514e-09,
+        "w": 2.097898791775677
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.6723591261448705,
+          -0.03302602838158928
+        ],
+        "likelihood": -62.53024284418418,
+        "kappa": 0.6731697505540155,
+        "mu_rad": -0.04908017819107213,
+        "gradient_norm": 4.1197999836853056e-13,
+        "hessian": [
+          [
+            -24.231911990252925,
+            15.616154693283795
+          ],
+          [
+            15.616154693283795,
+            -36.36002374738559
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -47.048193425530954,
+          -13.543742312107565
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 6.19591884457987,
+        "grid_kappa": 0.625,
+        "grid_likelihood": -62.5521388590027,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -3.552713678800501e-14,
+      "delta_w": -7.105427357601002e-14
+    },
+    {
+      "group": "independent",
+      "index": 2564,
+      "abnormal_start": 4,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          1.0
+        ],
+        "beta": [
+          0.7866219739401867,
+          -0.15357546661757981
+        ],
+        "log_likelihood": -55.15260766285397,
+        "gradient_norm": 8.036834958339379e-08,
+        "iterations": 12,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -55.15260766285398,
+          "gradient": 1.721323388748106e-12,
+          "beta": [
+            0.7866219755007572,
+            -0.1535754637412781
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -55.15260766285399,
+          "gradient": 6.378526958339651e-10,
+          "beta": [
+            0.7866219755011828,
+            -0.1535754638436605
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -55.152607662853974,
+          "gradient": 1.251492341898213e-07,
+          "beta": [
+            0.7866219805079819,
+            -0.153575475657018
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -55.15260766285399,
+          "gradient": 1.2335107556142763e-09,
+          "beta": [
+            0.7866219754702347,
+            -0.1535754637443077
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.7866219805079819,
+          -0.153575475657018
+        ],
+        "kappa": 0.8014733725717775,
+        "log_likelihood": -55.152607662853974,
+        "gradient_norm": 1.251492341898213e-07,
+        "w": 2.0651889864531086
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.7866219755005971,
+          -0.15357546374064485
+        ],
+        "likelihood": -55.15260766285399,
+        "kappa": 0.8014733653738071,
+        "mu_rad": -0.1928088290934493,
+        "gradient_norm": 7.806029173159239e-13,
+        "hessian": [
+          [
+            -39.377532521487254,
+            -6.053946398211941
+          ],
+          [
+            -6.053946398211941,
+            -2.098439553159671
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -40.336020635918445,
+          -1.1399514387284775
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 6.239552075879728,
+        "grid_kappa": 0.75,
+        "grid_likelihood": -55.168261500941384,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -1.4210854715202004e-14,
+      "delta_w": -5.684341886080802e-14
+    },
+    {
+      "group": "independent",
+      "index": 3313,
+      "abnormal_start": 5,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          -1.0
+        ],
+        "beta": [
+          0.8504715640902624,
+          0.08881002519102298
+        ],
+        "log_likelihood": -63.666357205082264,
+        "gradient_norm": 2.3852787222191243e-07,
+        "iterations": 7,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -63.66635720508228,
+          "gradient": 3.0706351341634373e-12,
+          "beta": [
+            0.8504715518992039,
+            0.08881002975475291
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -63.66635720508227,
+          "gradient": 1.764234050038752e-07,
+          "beta": [
+            0.8504715532516222,
+            0.08881003546959172
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -63.666357205082264,
+          "gradient": 1.321550742577592e-10,
+          "beta": [
+            0.8504715518988192,
+            0.08881002975051834
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -63.66635720508227,
+          "gradient": 3.03618534225593e-10,
+          "beta": [
+            0.8504715518795791,
+            0.08881002974827343
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.8504715518988192,
+          0.08881002975051834
+        ],
+        "kappa": 0.8550959489867052,
+        "log_likelihood": -63.666357205082264,
+        "gradient_norm": 1.321550742577592e-10,
+        "w": 0.5837110964134951
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.8504715518989798,
+          0.08881002975475365
+        ],
+        "likelihood": -63.66635720508228,
+        "kappa": 0.8550959489873048,
+        "mu_rad": 0.10404735654561334,
+        "gradient_norm": 2.248030287623391e-15,
+        "hessian": [
+          [
+            -13.582960668082224,
+            1.7307788590180573
+          ],
+          [
+            1.7307788590180573,
+            -31.24507194277091
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -31.413079541602606,
+          -13.41495306925053
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 0.08726646259971647,
+        "grid_kappa": 0.875,
+        "grid_likelihood": -63.67231345807416,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -1.4210854715202004e-14,
+      "delta_w": -5.684341886080802e-14
+    },
+    {
+      "group": "independent",
+      "index": 4466,
+      "abnormal_start": 1,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          0.0
+        ],
+        "beta": [
+          1.1115459467961435,
+          -0.16124596181827466
+        ],
+        "log_likelihood": -57.445768880435715,
+        "gradient_norm": 7.119890674703905e-07,
+        "iterations": 6,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 2,
+          "log_likelihood": -57.44576888043572,
+          "gradient": 4.2751732306191925e-10,
+          "beta": [
+            1.111545965728618,
+            -0.1612459386812066
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -57.44576888043572,
+          "gradient": 1.6681624387264405e-09,
+          "beta": [
+            1.1115459658021278,
+            -0.16124593864962988
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -57.445768880435715,
+          "gradient": 1.3968841266625087e-08,
+          "beta": [
+            1.1115459665980034,
+            -0.161245938610732
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -57.44576888043572,
+          "gradient": 5.942774320921939e-09,
+          "beta": [
+            1.1115459661242597,
+            -0.16124593880247842
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          1.1115459665980034,
+          -0.161245938610732
+        ],
+        "kappa": 1.1231806126259238,
+        "log_likelihood": -57.445768880435715,
+        "gradient_norm": 1.3968841266625087e-08,
+        "w": 0.7097356955734
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          1.111545965702907,
+          -0.1612459386655146
+        ],
+        "likelihood": -57.4457688804357,
+        "kappa": 1.1231806117479641,
+        "mu_rad": -0.14405966248305482,
+        "gradient_norm": 3.1086244689504383e-15,
+        "hessian": [
+          [
+            -14.588038860021022,
+            -3.4907003772121805
+          ],
+          [
+            -3.490700377212181,
+            -23.765389905443556
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -24.942209346410497,
+          -13.411219419054081
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 6.152285613280012,
+        "grid_kappa": 1.125,
+        "grid_likelihood": -57.44852802950651,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 1.4210854715202004e-14,
+      "delta_w": 0.0
+    },
+    {
+      "group": "independent",
+      "index": 4677,
+      "abnormal_start": 2,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          1.0,
+          0.0
+        ],
+        "beta": [
+          1.7968378411639996,
+          -0.33664794847070006
+        ],
+        "log_likelihood": -60.94663976168366,
+        "gradient_norm": 3.6242026005932606e-07,
+        "iterations": 9,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -60.94663976168367,
+          "gradient": 6.177785341288846e-11,
+          "beta": [
+            1.7968378333197432,
+            -0.336647954359335
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -60.94663976168367,
+          "gradient": 4.5116952562982505e-10,
+          "beta": [
+            1.7968378331742123,
+            -0.3366479542939724
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -60.946639761683684,
+          "gradient": 3.122831379594608e-09,
+          "beta": [
+            1.7968378309741992,
+            -0.3366479529990305
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -60.94663976168366,
+          "gradient": 6.178911182078091e-11,
+          "beta": [
+            1.796837833296477,
+            -0.3366479543498109
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          1.796837833296477,
+          -0.3366479543498109
+        ],
+        "kappa": 1.8281023068563451,
+        "log_likelihood": -60.94663976168366,
+        "gradient_norm": 6.178911182078091e-11,
+        "w": 0.6484223086385015
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          1.7968378333587014,
+          -0.3366479543822535
+        ],
+        "likelihood": -60.946639761683656,
+        "kappa": 1.8281023069234796,
+        "mu_rad": -0.1852086247064961,
+        "gradient_norm": 1.1443916996305594e-15,
+        "hessian": [
+          [
+            -9.641609068761003,
+            -16.895295172413352
+          ],
+          [
+            -16.895295172413352,
+            -31.36625892375952
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -40.589777314217955,
+          -0.4180906783025682
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 6.1086523819801535,
+        "grid_kappa": 1.75,
+        "grid_likelihood": -60.948831335569515,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 7.105427357601002e-15,
+      "delta_w": 1.4210854715202004e-14
+    },
+    {
+      "group": "independent",
+      "index": 5117,
+      "abnormal_start": 3,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          -1.0,
+          0.0
+        ],
+        "beta": [
+          0.9041428120525988,
+          0.1661561959438497
+        ],
+        "log_likelihood": -60.28975986472638,
+        "gradient_norm": 5.370885098444494e-07,
+        "iterations": 7,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -60.28975986472637,
+          "gradient": 4.257129070737023e-09,
+          "beta": [
+            0.9041427746504906,
+            0.16615621210445167
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -60.28975986472638,
+          "gradient": 6.668779397306322e-09,
+          "beta": [
+            0.9041427743158235,
+            0.16615621249701287
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -60.28975986472638,
+          "gradient": 4.964682101044108e-09,
+          "beta": [
+            0.9041427746020805,
+            0.1661562123736716
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -60.28975986472636,
+          "gradient": 3.6141546822585523e-10,
+          "beta": [
+            0.9041427744948932,
+            0.16615621226775693
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.9041427744948932,
+          0.16615621226775693
+        ],
+        "kappa": 0.9192834402655643,
+        "log_likelihood": -60.28975986472636,
+        "gradient_norm": 3.6141546822585523e-10,
+        "w": 0.8192328394339654
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.9041427744850727,
+          0.16615621226001287
+        ],
+        "likelihood": -60.28975986472635,
+        "kappa": 0.9192834402545058,
+        "mu_rad": 0.18174423573873325,
+        "gradient_norm": 1.1573808788121514e-14,
+        "hessian": [
+          [
+            -14.523439712503293,
+            -6.028417508206037
+          ],
+          [
+            -6.0284175082060365,
+            -32.10610778396677
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -33.974481613887846,
+          -12.655065882582221
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 0.2181661564992912,
+        "grid_kappa": 0.875,
+        "grid_likelihood": -60.30957406681321,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 1.4210854715202004e-14,
+      "delta_w": -1.1368683772161603e-13
+    },
+    {
+      "group": "independent",
+      "index": 5609,
+      "abnormal_start": 4,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          1.0
+        ],
+        "beta": [
+          0.869063691705953,
+          -2.244531165414318
+        ],
+        "log_likelihood": -47.23036180806601,
+        "gradient_norm": 7.823852118507858e-08,
+        "iterations": 10,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -47.23036180806603,
+          "gradient": 3.6604560560842844e-11,
+          "beta": [
+            0.869063689186657,
+            -2.244531172057337
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -47.23036180806602,
+          "gradient": 7.511613432623295e-10,
+          "beta": [
+            0.8690636892213159,
+            -2.2445311716302236
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -47.23036180806603,
+          "gradient": 1.565418458225507e-08,
+          "beta": [
+            0.8690636886102504,
+            -2.2445311761919173
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -47.230361808066014,
+          "gradient": 3.0274066678472404e-09,
+          "beta": [
+            0.8690636892993345,
+            -2.2445311712615656
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.8690636892993345,
+          -2.2445311712615656
+        ],
+        "kappa": 2.4069050406743067,
+        "log_likelihood": -47.230361808066014,
+        "gradient_norm": 3.0274066678472404e-09,
+        "w": 1.5953888474759168
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.8690636891876664,
+          -2.2445311720605403
+        ],
+        "likelihood": -47.230361808066014,
+        "kappa": 2.406905041379061,
+        "mu_rad": -1.2013801748887136,
+        "gradient_norm": 3.331709745381532e-15,
+        "hessian": [
+          [
+            -33.40214161369061,
+            0.8843685307714085
+          ],
+          [
+            0.8843685307714084,
+            -0.3193799147988082
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -33.425765687414355,
+          -0.29575584107507014
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 5.061454830783555,
+        "grid_kappa": 2.5,
+        "grid_likelihood": -47.2341172352867,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 0.0,
+      "delta_w": 0.0
+    },
+    {
+      "group": "independent",
+      "index": 6560,
+      "abnormal_start": 2,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          1.0,
+          0.0
+        ],
+        "beta": [
+          0.29072919685422677,
+          1.3842732188393803
+        ],
+        "log_likelihood": -39.45843333286903,
+        "gradient_norm": 3.1327204644547804e-07,
+        "iterations": 11,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -39.458433332869035,
+          "gradient": 5.884787998815252e-09,
+          "beta": [
+            0.29072916985586533,
+            1.384273233629927
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -39.458433332869035,
+          "gradient": 2.9862291412645023e-10,
+          "beta": [
+            0.2907291679631208,
+            1.3842732361343593
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -39.45843333286903,
+          "gradient": 1.7134007181470505e-07,
+          "beta": [
+            0.2907291832937121,
+            1.3842732272336844
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -39.45843333286903,
+          "gradient": 2.8740026161029975e-11,
+          "beta": [
+            0.2907291679031119,
+            1.3842732362186934
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.2907291832937121,
+          1.3842732272336844
+        ],
+        "kappa": 1.4144736921040943,
+        "log_likelihood": -39.45843333286903,
+        "gradient_norm": 1.7134007181470505e-07,
+        "w": 5.706484416749504
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.29072916789456316,
+          1.3842732362301886
+        ],
+        "likelihood": -39.45843333286909,
+        "kappa": 1.414473697743392,
+        "mu_rad": 1.3637821387285192,
+        "gradient_norm": 8.543849666522859e-15,
+        "hessian": [
+          [
+            -17.017794656397317,
+            -14.27370262333308
+          ],
+          [
+            -14.27370262333308,
+            -12.514055783876719
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -29.216167520434578,
+          -0.31568291983945773
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 1.4398966328953218,
+        "grid_kappa": 1.5,
+        "grid_likelihood": -39.4619499232458,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -6.394884621840902e-14,
+      "delta_w": -1.7053025658242404e-13
+    },
+    {
+      "group": "independent",
+      "index": 6926,
+      "abnormal_start": 3,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          -1.0,
+          0.0
+        ],
+        "beta": [
+          0.8174763915976738,
+          -0.07899224254496409
+        ],
+        "log_likelihood": -55.382482157645015,
+        "gradient_norm": 6.137167481275389e-08,
+        "iterations": 9,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -55.38248215764503,
+          "gradient": 7.714689578153443e-11,
+          "beta": [
+            0.8174763895708708,
+            -0.07899224528294392
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -55.38248215764503,
+          "gradient": 1.0962285648329817e-10,
+          "beta": [
+            0.8174763895706305,
+            -0.0789922452804897
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -55.38248215764503,
+          "gradient": 4.647058468163354e-13,
+          "beta": [
+            0.817476389572809,
+            -0.07899224528458412
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -55.38248215764502,
+          "gradient": 3.889600367449995e-09,
+          "beta": [
+            0.8174763896839551,
+            -0.0789922450193042
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.8174763896839551,
+          -0.0789922450193042
+        ],
+        "kappa": 0.8212840084062902,
+        "log_likelihood": -55.38248215764502,
+        "gradient_norm": 3.889600367449995e-09,
+        "w": 0.9948935187945409
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.8174763895721402,
+          -0.07899224528516531
+        ],
+        "likelihood": -55.38248215764505,
+        "kappa": 0.8212840083205646,
+        "mu_rad": -0.09633031369227504,
+        "gradient_norm": 1.976338036097811e-11,
+        "hessian": [
+          [
+            -33.24686809120879,
+            4.395345533492571
+          ],
+          [
+            4.395345533492572,
+            -12.979420128680275
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -34.15902225915673,
+          -12.067265960732337
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 6.19591884457987,
+        "grid_kappa": 0.875,
+        "grid_likelihood": -55.429912484195164,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -2.842170943040401e-14,
+      "delta_w": 5.684341886080802e-14
+    },
+    {
+      "group": "independent",
+      "index": 7006,
+      "abnormal_start": 5,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          0.0,
+          -1.0
+        ],
+        "beta": [
+          0.4514609532799162,
+          -0.38788628641622935
+        ],
+        "log_likelihood": -59.456322320009484,
+        "gradient_norm": 1.0561980751854031e-07,
+        "iterations": 10,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -59.456322320009505,
+          "gradient": 8.645018797721463e-09,
+          "beta": [
+            0.45146095344070447,
+            -0.38788628363991046
+          ],
+          "status": 0
+        },
+        {
+          "start": 2,
+          "log_likelihood": -59.456322320009505,
+          "gradient": 6.11863641833352e-10,
+          "beta": [
+            0.4514609530942991,
+            -0.38788628406635406
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -59.4563223200095,
+          "gradient": 7.216074854375292e-11,
+          "beta": [
+            0.45146095315956497,
+            -0.387886284033422
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -59.4563223200095,
+          "gradient": 5.045296244005893e-09,
+          "beta": [
+            0.45146095338403774,
+            -0.3878862839970074
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          0.45146095315956497,
+          -0.387886284033422
+        ],
+        "kappa": 0.5952081665845987,
+        "log_likelihood": -59.4563223200095,
+        "gradient_norm": 7.216074854375292e-11,
+        "w": 1.002648662875984
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          0.4514609531776037,
+          -0.38788628402223757
+        ],
+        "likelihood": -59.45632232000952,
+        "kappa": 0.5952081665909923,
+        "mu_rad": -0.7097995229834859,
+        "gradient_norm": 9.316782328975518e-15,
+        "hessian": [
+          [
+            -18.322228917146028,
+            23.3139428579509
+          ],
+          [
+            23.3139428579509,
+            -35.96031112111678
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -52.067469439466365,
+          -2.215070598796439
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 5.672320068981571,
+        "grid_kappa": 0.625,
+        "grid_likelihood": -59.4638777416588,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -2.1316282072803006e-14,
+      "delta_w": -5.684341886080802e-14
+    },
+    {
+      "group": "independent",
+      "index": 7817,
+      "abnormal_start": 2,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          1.0,
+          0.0
+        ],
+        "beta": [
+          1.335726731502252,
+          1.2049765469960174
+        ],
+        "log_likelihood": -48.81012574152449,
+        "gradient_norm": 3.5584926456933106e-07,
+        "iterations": 7,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -48.8101257415245,
+          "gradient": 8.387870035684271e-10,
+          "beta": [
+            1.3357267407529418,
+            1.2049765392613438
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -48.8101257415245,
+          "gradient": 7.580756342311897e-09,
+          "beta": [
+            1.3357267405971378,
+            1.204976538143945
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -48.8101257415245,
+          "gradient": 1.6691949595279329e-09,
+          "beta": [
+            1.3357267404232316,
+            1.2049765385261395
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -48.810125741524494,
+          "gradient": 2.3406844850351015e-07,
+          "beta": [
+            1.3357267191547422,
+            1.204976498412541
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          1.3357267191547422,
+          1.204976498412541
+        ],
+        "kappa": 1.7989258545005238,
+        "log_likelihood": -48.810125741524494,
+        "gradient_norm": 2.3406844850351015e-07,
+        "w": 1.7330805883287894
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          1.3357267406363915,
+          1.2049765389973752
+        ],
+        "likelihood": -48.81012574152451,
+        "kappa": 1.7989258976359228,
+        "mu_rad": 0.7339813130848544,
+        "gradient_norm": 9.572648061896878e-12,
+        "hessian": [
+          [
+            -28.503499975394572,
+            9.371838929110284
+          ],
+          [
+            9.371838929110284,
+            -4.1876796111177335
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -31.696359966447204,
+          -0.9948196200651003
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 0.74176493209759,
+        "grid_kappa": 1.875,
+        "grid_likelihood": -48.82194299908494,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": -1.4210854715202004e-14,
+      "delta_w": -4.263256414560601e-14
+    },
+    {
+      "group": "independent",
+      "index": 9080,
+      "abnormal_start": 2,
+      "category": "\u666e\u901a\u672a\u6536\u655b\uff08\u4f18\u5316\u5668\u5f02\u5e38\u8fd4\u56de\uff09",
+      "raw": {
+        "start": [
+          1.0,
+          0.0
+        ],
+        "beta": [
+          1.7360272226739928,
+          -0.12391012324820727
+        ],
+        "log_likelihood": -65.73955766830018,
+        "gradient_norm": 8.288069896156295e-09,
+        "iterations": 7,
+        "optimizer_status": 2,
+        "success": false,
+        "message": "ABNORMAL: ",
+        "warnings": []
+      },
+      "remaining": [
+        {
+          "start": 1,
+          "log_likelihood": -65.7395576683002,
+          "gradient": 2.3338496505114356e-10,
+          "beta": [
+            1.7360272202471678,
+            -0.12391012328698914
+          ],
+          "status": 0
+        },
+        {
+          "start": 3,
+          "log_likelihood": -65.7395576683002,
+          "gradient": 3.1175027487501806e-09,
+          "beta": [
+            1.736027221121218,
+            -0.12391012341216166
+          ],
+          "status": 0
+        },
+        {
+          "start": 4,
+          "log_likelihood": -65.7395576683002,
+          "gradient": 1.4302548784265899e-08,
+          "beta": [
+            1.7360272188580952,
+            -0.12391012276028647
+          ],
+          "status": 0
+        },
+        {
+          "start": 5,
+          "log_likelihood": -65.7395576683002,
+          "gradient": 3.244663349654147e-09,
+          "beta": [
+            1.7360272200275881,
+            -0.12391012336513431
+          ],
+          "status": 0
+        }
+      ],
+      "cp4_fit": {
+        "status": "finite_mle",
+        "beta": [
+          1.7360272202471678,
+          -0.12391012328698914
+        ],
+        "kappa": 1.7404436871361582,
+        "log_likelihood": -65.7395576683002,
+        "gradient_norm": 2.3338496505114356e-10,
+        "w": 1.442717370032625
+      },
+      "independent": {
+        "status": "stationary",
+        "beta": [
+          1.7360272201887077,
+          -0.12391012327789964
+        ],
+        "likelihood": -65.73955766829111,
+        "kappa": 1.7404436870771993,
+        "mu_rad": -0.07125484160808608,
+        "gradient_norm": 2.532306526238824e-15,
+        "hessian": [
+          [
+            -2.273434625115015,
+            -2.0350610521388006
+          ],
+          [
+            -2.0350610521388006,
+            -32.645965439877436
+          ]
+        ],
+        "hessian_eigenvalues": [
+          -32.78171460334674,
+          -2.1376854616457104
+        ],
+        "grid_at_outer_boundary": false,
+        "grid_mu_rad": 6.19591884457987,
+        "grid_kappa": 1.75,
+        "grid_likelihood": -65.75254164365238,
+        "iterations": 3
+      },
+      "separation": {
+        "status": "overlap",
+        "max_min_margin": -0.0,
+        "max_nonnegative_margin_sum": -0.0,
+        "weak_witness": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "credible": true,
+      "delta_log_likelihood": 9.08073616301408e-12,
+      "delta_w": 8.185452315956354e-12
+    }
+  ],
+  "serious": []
+}

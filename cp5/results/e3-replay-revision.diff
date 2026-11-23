@@ -1,0 +1,81 @@
+--- replay_e3.attempt01.py
++++ replay_e3.py
+@@ -6,7 +6,7 @@
+ from time import perf_counter
+ 
+ import numpy as np
+-from scipy.optimize import minimize
++from scipy.optimize import minimize, root
+ from scipy.special import expit
+ from scipy.stats import binomtest
+ 
+@@ -15,7 +15,7 @@
+ from survey_2d import SurveyConfig, generate_survey
+ 
+ 
+-def exact_lrt(x,signs,lp):
++def exact_lrt(x,signs,lp,polishes):
+     """Independent direct logistic expression and Newton trust region, no bound."""
+     z=2*signs[:,None]*x
+     outcome=lp(2*x,signs>0)["status"]
+@@ -36,10 +36,18 @@
+ 
+     result=minimize(objective,[0.,0.],jac=gradient,hess=hessian,method="trust-exact",
+                     options={"gtol":1e-9,"maxiter":200})
+-    if (not np.isfinite(result.fun) or np.linalg.norm(gradient(result.x))>1e-6 or
+-            np.linalg.eigvalsh(hessian(result.x))[0]<=0):
++    beta=result.x
++    if np.linalg.norm(gradient(beta))>1e-6:
++        solved=root(gradient,beta,jac=hessian,method="hybr",options={"xtol":1e-10})
++        polishes.append({"before_gradient":float(np.linalg.norm(gradient(beta))),
++                         "after_gradient":float(np.linalg.norm(gradient(solved.x))),
++                         "before_status":str(result.message),"root_message":str(solved.message)})
++        beta=solved.x
++    value=objective(beta)
++    if (not np.isfinite(value) or np.linalg.norm(gradient(beta))>1e-6 or
++            np.linalg.eigvalsh(hessian(beta))[0]<=0):
+         raise RuntimeError("independent LRT optimum not certified numerically")
+-    return 2*(len(x)*np.log(2.)-result.fun)
++    return 2*(len(x)*np.log(2.)-value)
+ 
+ 
+ def check(lp):
+@@ -48,6 +56,7 @@
+         data=[json.loads(line) for line in inp]
+     largest_score=largest_lrt=0.
+     failures=[]
++    polishes=[]
+     counts={"surveys_replayed":0,"score_maxima_replayed":0,"lrt_maxima_replayed":0,
+             "lrt_rejecting_surveys_replayed":0}
+     for row in data:
+@@ -96,7 +105,7 @@
+             continue
+         counts["lrt_rejecting_surveys_replayed"]+=1
+         try:
+-            brute=[max(exact_lrt(xi,sv[mask],lp) for mask,xi in cohorts) for sv in vectors]
++            brute=[max(exact_lrt(xi,sv[mask],lp,polishes) for mask,xi in cohorts) for sv in vectors]
+             comparisons=np.r_[rec["observed"]["maximum"],[v["maximum"] for v in rec["replicates"]]]
+             difference=float(np.max(abs(brute-comparisons)))
+             largest_lrt=max(largest_lrt,difference)
+@@ -109,7 +118,7 @@
+             failures.append({"index":row["index"],"method":"lrt","error":repr(error)})
+     summary=json.loads((RESULTS/"e3_summary.json").read_text())
+     return {**counts,"max_score_difference":largest_score,"max_lrt_difference":largest_lrt,
+-            "failures":failures,
++            "failures":failures,"trust_region_polishes":polishes,
+             "descriptive_one_sided_binomial_tail":{m:float(binomtest(
+                 summary["full"][m]["reject"]["k"],summary["full"][m]["reject"]["n"],C["e3_alpha"],
+                 alternative="greater").pvalue) for m in ("score","lrt")},
+@@ -119,10 +128,11 @@
+ if __name__=="__main__":
+     args=ArgumentParser(description=__doc__)
+     args.add_argument("--d1-source",type=Path,default=FROZEN.parents[1]/"diagnostics/checkpoint-3d")
++    args.add_argument("--output",default="e3_replay_audit.json")
+     parsed=args.parse_args()
+     sys.path.insert(0,str(parsed.d1_source))
+     from independent import separation_lp
+ 
+     result=check(separation_lp)
+     print(json.dumps(result,indent=2,allow_nan=False))
+-    json_output(RESULTS/"e3_replay_audit.json",result)
++    json_output(RESULTS/parsed.output,result)
