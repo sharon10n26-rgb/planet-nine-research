@@ -1,0 +1,3 @@
+PASS all 64 trial keys, complete joint vectors, maxima, winners and add-one tails
+PASS 304 distinct logged initial stream states across D and E
+Maximum E state-vector error across rows and diagnostics: 1.1501910535116622e-13

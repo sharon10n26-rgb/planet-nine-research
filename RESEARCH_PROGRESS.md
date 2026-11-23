@@ -32,3 +32,7 @@ CP5E 获学生限定批准，原 CP5 未批准。CP6 先核查原文及粗网格
 ## CP7｜2026-11-23｜核心验证完成
 
 CP6 已受学生正式限定批准。基线 `f5ce2d7796e8b4ad88bf494fac7a27e50cb00326`，开发前协议 `ae562bc9a46b84b0a08d10c31f33a2a59bc7df1c`。CP7 复核论文、独立完成三维镜像和条件 Score 推导，明确联合反射的合成零假设条件和真实开放项。首轮八项确定性测试通过，无新正式三维 FPR、LRT、Power 或真实分析。旧 CP3、CP5、CP5D 状态不变。 [报告](CHECKPOINT_7_REPORT.md) · [提交记录](https://github.com/sharon10n26-rgb/planet-nine-research/commits/method/checkpoint-7)
+
+## CP8｜2026-11-23｜Stage 1 完成
+
+CP7 获限定批准。CP8 从 `25d71c1413f2b5746a467ae0dc4c94a08a9b1175` 分支，先提交协议，六项确定性检查通过，再在 `332345cc670d36e316957619677961e9362c9f26` 验证远端冻结并启用 RNG。D 全通过，主掩码与入样反射一致。64 轮冒烟全部有效、存完整符号和逐门槛读数，四次原样回放。正式三维 FPR 等未执行。保留旧 CP3、CP5 与 LRT 状态，等待“批准检查点 8”。 [报告](CHECKPOINT_8_REPORT.md) · [分支提交](https://github.com/sharon10n26-rgb/planet-nine-research/commits/method/checkpoint-8)

@@ -1,0 +1,38 @@
+{
+  "freeze": {
+    "commit": "332345cc670d36e316957619677961e9362c9f26",
+    "remote_ref": "332345cc670d36e316957619677961e9362c9f26",
+    "remote_protocol_git_blob": "f5d47db5acbdc0ce5864d4fee2a2356a150937d8",
+    "protocol_sha256": "2e7922f7a6a64bb93ab263442b6c40adeb481129ff3ed405d0ac2f027bd9533e",
+    "verified_at": "2026-11-23T21:16:48+08:00"
+  },
+  "config": {
+    "baseline": "25d71c1413f2b5746a467ae0dc4c94a08a9b1175",
+    "root": 304980307681160912684109363194001147832,
+    "stages": {
+      "diagnostics": 0,
+      "vmf": 1,
+      "smoke": 2
+    },
+    "diagnostic_surveys": 12,
+    "population_size": 131072,
+    "nonzero_probe_size": 16384,
+    "smoke_groups": [
+      25,
+      50
+    ],
+    "smoke_per_group": 32,
+    "B": 99,
+    "thresholds_au": [
+      200,
+      275,
+      350,
+      425
+    ],
+    "min_count": 10,
+    "physical_tolerance": 5e-12,
+    "z_limit": 6,
+    "stage_limit_seconds": 180,
+    "memory_limit_mib": 768
+  }
+}

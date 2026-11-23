@@ -93,3 +93,18 @@
 > 本轮独立授权执行 **Checkpoint 7：3D Mathematical Foundation & Core Validation**。
 >
 > **本轮仅建立并验证三维数学模型、核心计算和测试，不运行正式三维零假设 FPR、Power 或真实数据分析。完成后必须停止，等待我批准 CP7。**
+
+## 2026-11-23｜CP7 的正式限定批准与 CP8 Stage 1 授权
+
+> 我正式批准 **Checkpoint 7（CP7）在其限定范围内完成**，认可：
+>
+> 1. 三维镜像轨道几何与条件似然、梯度、Hessian、Score 的数学推导与确定性验证完成。
+> 2. CP7 首轮 8/8 项确定性测试通过；共面三维 Score 与冻结二维代码最大绝对差 \(1.67\times10^{-16}\)。
+> 3. 三维联合符号翻转检验的数学有效性成立于 CP7 明确列出的联合反射不变性及选择机制假设下。
+> 4. 上述批准不代表三维大样本零假设校准通过，也不证明真实 TNO 数据满足选择对称性。
+>
+> 授权执行 **Checkpoint 8（CP8）：3D Synthetic Survey Generator & End-to-End Preflight**。
+>
+> 本轮属于 Stage 1。允许确定性测试、小规模生成器诊断和预先限定的端到端冒烟测试；**禁止正式三维 FPR、Power、LRT 大规模模拟或真实 TNO 统计分析。**
+
+[完整学生提示](cp8/results/user-prompt.md)
