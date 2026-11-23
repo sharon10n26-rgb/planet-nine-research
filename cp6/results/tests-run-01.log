@@ -1,0 +1,14 @@
+test_archived_dense_cp5_paths (test_cp6.DensityTests.test_archived_dense_cp5_paths) ... ok
+test_exact_and_paired_intervals_and_scientific_stop (test_cp6.DensityTests.test_exact_and_paired_intervals_and_scientific_stop) ... ok
+test_exhaustive_small_fixture_against_scalar_and_direct_score (test_cp6.DensityTests.test_exhaustive_small_fixture_against_scalar_and_direct_score) ... CP5 exact values compared on 8 archived surveys, 3 sample sizes, 40 vectors each
+threshold 200 vectors 4096 max absolute manual discrepancy 8.881784197001252e-15
+threshold 210 vectors 4096 max absolute manual discrepancy 4.440892098500626e-15
+ok
+test_p_methods_same_data_and_neff (test_cp6.DensityTests.test_p_methods_same_data_and_neff) ... ok
+test_rank_deficient_and_tied_thresholds (test_cp6.DensityTests.test_rank_deficient_and_tied_thresholds) ... ok
+test_sign_column_order_and_packed_roundtrip (test_cp6.DensityTests.test_sign_column_order_and_packed_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.984s
+
+OK
