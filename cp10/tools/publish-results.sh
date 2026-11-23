@@ -32,7 +32,7 @@ git diff --cached --check
 git -c user.name=sharon10n26-rgb -c user.email=sharon10n26-rgb@users.noreply.github.com -c gc.auto=0 \
     commit -m "Deliver CP10-$part audited results, simulation records, and paper figures"
 commit=$(git rev-parse HEAD)
-git -c credential.helper= -c 'credential.helper=!gh auth git-credential' -c gc.auto=0 push origin "HEAD:refs/heads/$branch"
+git -c http.version=HTTP/1.1 -c credential.helper= -c 'credential.helper=!gh auth git-credential' -c gc.auto=0 push origin "HEAD:refs/heads/$branch"
 remote=$(gh api "repos/$owner_repo/git/ref/heads/$branch" --jq '.object.sha')
 [ "$remote" = "$commit" ]
 tree_file=$(mktemp -p /tmp cp10-github-tree.XXXXXXXX)

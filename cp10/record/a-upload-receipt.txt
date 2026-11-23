@@ -1,0 +1,4 @@
+A local commit existed while initial GitHub ref remained on the calibration commit.
+Re-uploaded the identical local commit over HTTP/1.1. No data or history rewritten.
+To https://github.com/sharon10n26-rgb/planet-nine-research.git
+   39b3bcd..ed7810d  HEAD -> simulation/checkpoint-10-power

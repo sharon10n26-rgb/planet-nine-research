@@ -6,4 +6,6 @@ A 的 92,973 条记录经场景 ID、根、子流、行号和分片哈希校验�
 
 生产扫描仍使用 CP7 的信息谱和近并列容差。训练拒绝与验证使用不同流，CP9 数据只在归档验证和固定几何阶段读取。失败不替换，完整来源及技术修订均保留。
 
+B 51,000 条正式与基准记录、30 个独立全向量重放，最大差 0。
+
 [初测](cp10/results/a/tests-run-01.log) · [修订记录](cp10/results/a/revisions.md) · [图 3D 渲染修订与复测](cp10/record/plot-test/README.md) · [CP9 哈希验证](cp10/results/a/cp9-input-verification.txt) · [A 归档索引](cp10/results/a/archive-index.json) · [审计代码](cp10/tools/audit_archive.py)

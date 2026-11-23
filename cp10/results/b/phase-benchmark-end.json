@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "B-benchmark-N25-k0-a0": {
+      "valid": 400
+    },
+    "B-benchmark-N50-k0-a0": {
+      "valid": 400
+    },
+    "B-benchmark-N100-k0-a0": {
+      "valid": 400
+    },
+    "B-benchmark-N25-k2-a0": {
+      "valid": 400
+    },
+    "B-benchmark-N50-k2-a0": {
+      "valid": 400
+    },
+    "B-benchmark-N100-k2-a0": {
+      "valid": 400
+    },
+    "B-benchmark-N25-k2-a250": {
+      "valid": 400
+    },
+    "B-benchmark-N50-k2-a250": {
+      "valid": 400
+    },
+    "B-benchmark-N100-k2-a250": {
+      "valid": 400
+    },
+    "B-benchmark-N25-k4-a0": {
+      "valid": 400
+    },
+    "B-benchmark-N50-k4-a0": {
+      "valid": 400
+    },
+    "B-benchmark-N100-k4-a0": {
+      "valid": 400
+    },
+    "B-benchmark-N25-k4-a250": {
+      "valid": 400
+    },
+    "B-benchmark-N50-k4-a250": {
+      "valid": 400
+    },
+    "B-benchmark-N100-k4-a250": {
+      "valid": 399,
+      "insufficient": 1
+    }
+  },
+  "seconds": 810.4571427550036
+}
