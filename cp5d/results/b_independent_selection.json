@@ -1,0 +1,19 @@
+{
+  "rule": "first six original LRT-rejecting and first six original LRT-nonrejecting trial coordinates, sorted ascending; all B+1 vectors",
+  "rejecting": [
+    5,
+    14,
+    30,
+    39,
+    47,
+    50
+  ],
+  "nonrejecting": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+  ]
+}

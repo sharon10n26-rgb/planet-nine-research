@@ -1,0 +1,51 @@
+{
+  "paths": {
+    "score_used_lrt_fitter": false,
+    "score_filled_lrt_cache": false,
+    "lrt_accessed_score_cache": false,
+    "lrt_fitter_calls": 2,
+    "start_rules": "fit_2d",
+    "fixture_values": {
+      "lrt": 2.694596665881118,
+      "score": 2.5119338411249954
+    }
+  },
+  "numeric_pair_tie_tolerance": 5e-09,
+  "count": 2048,
+  "score_lrt_difference_range": [
+    9.298479694871964e-06,
+    7.2342485158105845
+  ],
+  "distinct_statistics": 2048,
+  "different_argmax_threshold": 4,
+  "spearman_descriptive": 0.9999563804933115,
+  "ordering": {
+    "pairs": 2096128,
+    "strict_inversions": 4164,
+    "score_tied_only": 0,
+    "lrt_tied_only": 364,
+    "tied_in_both": 1024,
+    "rank_relation_differs": 4528
+  },
+  "exact_tails": {
+    "lrt_count": 666,
+    "score_count": 666,
+    "symmetric_difference_count": 4,
+    "lrt_only": [
+      486,
+      1561
+    ],
+    "score_only": [
+      555,
+      1492
+    ]
+  },
+  "mc_tails": {
+    "lrt_count": 115,
+    "score_count": 115,
+    "symmetric_difference_count": 0,
+    "lrt_only": [],
+    "score_only": []
+  },
+  "mc_count": 399
+}

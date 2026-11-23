@@ -1,0 +1,33 @@
+{
+  "input_commit": "9513372e7575145834e1ba3f8fc1c9091fa2fd5e",
+  "configuration_sha256": "3959606c8526c699deb7f38a0519d25cd18421e03a37f600644d96966ca7a92c",
+  "dependency_lock": "cp4/frozen/requirements.txt",
+  "environment": {
+    "platform": "Linux 6.18.57 x86_64",
+    "cpu_quota": 2,
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "pytest": "8.4.2"
+  },
+  "inputs": {
+    "stored_cp5_design": "cp5/test_design.json",
+    "diagnostic_design": "cp5d/config.json",
+    "frozen_full_trials": "cp5/results/e3_full.jsonl",
+    "frozen_fixed_trials": "cp5/results/e3_fixed.jsonl",
+    "frozen_threshold_issues": "cp5/results/e3_threshold_issue_rows.jsonl",
+    "frozen_exact_enumeration": "cp5/results/e2_exact.jsonl",
+    "output_creation": "new diagnostic directory, no changes to frozen artifacts"
+  },
+  "ordered_stages": [
+    {"stage": "B", "module": "cp5d.path_audit", "workers": 2, "log": "b-run.log", "summary": "b_summary.json", "record": "96 of 96 and no discrepancy", "exit": 0},
+    {"stage": "C", "module": "cp5d.labels_audit", "log": "c-run.log", "summary": "c_summary.json", "record": "96 pairs, prespecified label flag false", "exit": 0},
+    {"stage": "D", "module": "cp5d.method_audit", "log": "d-run.log", "summary": "d_summary.json", "record": "2048 vectors and distinct paths", "exit": 0},
+    {"stage": "E", "module": "cp5d.cost", "workers": 1, "blas_threads": 1, "log": "e-run.log", "summary": "e_cost.json", "record": "6 stored trials per arm", "exit": 0},
+    {"stage": "tests", "command": "python -m pytest -v -s cp5d/tests", "log": "pytest-01.log", "record": "5 passed", "exit": 0},
+    {"stage": "C/D supplemental source recheck", "module": "cp5d.source_recheck", "log": "source-recheck.log", "summary": "source_recheck.json", "record": "6291456 candidate mask entries and 4096 method scans match exactly, Matplotlib fell back to temporary cache, warning retained", "exit": 0}
+  ],
+  "new_failures": [],
+  "formal_fpr_or_power_runs": 0
+}

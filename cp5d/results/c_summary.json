@@ -1,0 +1,255 @@
+{
+  "trials": 96,
+  "branch_error_max": 4.202478575093642e-12,
+  "geometry_columns": [
+    "a",
+    "e",
+    "r",
+    "longitude",
+    "true_anomaly",
+    "varpi"
+  ],
+  "label_probes": {
+    "bootstrap_conditioning": "fixed recorded candidates and selected subset",
+    "fair_sign_rate": [
+      {
+        "scope": "candidates",
+        "n": 26998,
+        "positive": 13464,
+        "rate": 0.49870360767464256,
+        "cluster_se": 0.0032563787873224758,
+        "cluster_ci95": [
+          0.49232110525149053,
+          0.5050861100977946
+        ]
+      },
+      {
+        "scope": "selected",
+        "n": 9600,
+        "positive": 4798,
+        "rate": 0.4997916666666667,
+        "cluster_se": 0.005521050558454056,
+        "cluster_ci95": [
+          0.48897040757209675,
+          0.5106129257612366
+        ]
+      }
+    ],
+    "features": [
+      {
+        "feature": "all candidates",
+        "observed_standardized": -0.4260222125077996,
+        "reference_q025_q975": [
+          -1.8988418614633353,
+          1.8142460221225003
+        ],
+        "tail_uncorrected": 0.6575
+      },
+      {
+        "feature": "selected",
+        "observed_standardized": -0.040824829046386304,
+        "reference_q025_q975": [
+          -1.8993751713831226,
+          1.9595917942265426
+        ],
+        "tail_uncorrected": 0.979
+      },
+      {
+        "feature": "nonselected",
+        "observed_standardized": -0.5003734666842635,
+        "reference_q025_q975": [
+          -1.9560053697657573,
+          1.971168202089523
+        ],
+        "tail_uncorrected": 0.611
+      },
+      {
+        "feature": "overlap degree",
+        "observed_standardized": -0.03125109764202921,
+        "reference_q025_q975": [
+          -1.8737017284013782,
+          1.9146590683405482
+        ],
+        "tail_uncorrected": 0.9715
+      },
+      {
+        "feature": "wrap window",
+        "observed_standardized": -1.5447745231235395,
+        "reference_q025_q975": [
+          -1.9309681539044243,
+          1.9309681539044243
+        ],
+        "tail_uncorrected": 0.1265
+      },
+      {
+        "feature": "sin lambda",
+        "observed_standardized": 0.6255731169855943,
+        "reference_q025_q975": [
+          -1.926357159770278,
+          1.8333423506615985
+        ],
+        "tail_uncorrected": 0.536
+      },
+      {
+        "feature": "cos lambda",
+        "observed_standardized": -1.3668695433003744,
+        "reference_q025_q975": [
+          -1.9459368571216211,
+          1.936181757737169
+        ],
+        "tail_uncorrected": 0.1875
+      },
+      {
+        "feature": "a centered",
+        "observed_standardized": -0.26702133677750334,
+        "reference_q025_q975": [
+          -2.040270471419034,
+          1.9563571710912246
+        ],
+        "tail_uncorrected": 0.781
+      },
+      {
+        "feature": "sin phi",
+        "observed_standardized": -1.4168301138920143,
+        "reference_q025_q975": [
+          -1.8471699921063083,
+          1.8380647184637215
+        ],
+        "tail_uncorrected": 0.15
+      },
+      {
+        "feature": "adjacent candidate pair products",
+        "observed_standardized": -0.017227302100915658,
+        "reference_q025_q975": [
+          -1.9475465025085152,
+          1.8950032311007226
+        ],
+        "tail_uncorrected": 0.9945
+      },
+      {
+        "feature": "adjacent selected pair products",
+        "observed_standardized": 0.5773502691896257,
+        "reference_q025_q975": [
+          -1.9341234017852462,
+          1.9066992639987377
+        ],
+        "tail_uncorrected": 0.578
+      }
+    ],
+    "candidate_pairs": 13478,
+    "selected_pairs": 4800,
+    "replicates": 1999,
+    "max_abs_Z": 1.5447745231235395,
+    "omnibus_p": 0.6895,
+    "flag": false
+  },
+  "methods": {
+    "lrt": {
+      "pairs": 96,
+      "unresolved_pairs": 0,
+      "original_reject": {
+        "k": 12,
+        "n": 96,
+        "rate": 0.125,
+        "ci95": [
+          0.066289095743273,
+          0.20817188843720802
+        ]
+      },
+      "redraw_reject": {
+        "k": 8,
+        "n": 96,
+        "rate": 0.08333333333333333,
+        "ci95": [
+          0.036665514721272406,
+          0.15761080190770302
+        ]
+      },
+      "paired_reject_cells": {
+        "both": 0,
+        "original_only": 12,
+        "redraw_only": 8,
+        "neither": 76
+      },
+      "paired_reject_difference": -0.041666666666666664,
+      "paired_reject_difference_ci95": [
+        -0.13541666666666666,
+        0.052083333333333336
+      ],
+      "exact_mcnemar_p": 0.5034446716308594,
+      "mean_p": [
+        0.4934895833333333,
+        0.4997395833333333
+      ],
+      "mean_p_difference": 0.006249999999999996,
+      "mean_p_difference_ci95": [
+        -0.08437499999999999,
+        0.09635416666666667
+      ],
+      "mean_maximum": [
+        3.9480334570207365,
+        3.9322268014068147
+      ],
+      "mean_maximum_difference": -0.015806655613921805,
+      "mean_maximum_difference_ci95": [
+        -0.980946424704217,
+        0.9738817135117938
+      ],
+      "p_value_ecdf_distance_descriptive": 0.052083333333333336
+    },
+    "score": {
+      "pairs": 96,
+      "unresolved_pairs": 0,
+      "original_reject": {
+        "k": 9,
+        "n": 96,
+        "rate": 0.09375,
+        "ci95": [
+          0.043770383262710065,
+          0.1705185443411198
+        ]
+      },
+      "redraw_reject": {
+        "k": 4,
+        "n": 96,
+        "rate": 0.041666666666666664,
+        "ci95": [
+          0.011467689166144768,
+          0.1032574444498188
+        ]
+      },
+      "paired_reject_cells": {
+        "both": 0,
+        "original_only": 9,
+        "redraw_only": 4,
+        "neither": 83
+      },
+      "paired_reject_difference": -0.052083333333333336,
+      "paired_reject_difference_ci95": [
+        -0.125,
+        0.020833333333333332
+      ],
+      "exact_mcnemar_p": 0.266845703125,
+      "mean_p": [
+        0.49270833333333336,
+        0.5020833333333333
+      ],
+      "mean_p_difference": 0.009374999999999986,
+      "mean_p_difference_ci95": [
+        -0.07917968749999998,
+        0.09791666666666667
+      ],
+      "mean_maximum": [
+        3.527167451062372,
+        3.346674916614853
+      ],
+      "mean_maximum_difference": -0.18049253444751878,
+      "mean_maximum_difference_ci95": [
+        -0.8792447897333169,
+        0.5214952435823349
+      ],
+      "p_value_ecdf_distance_descriptive": 0.0625
+    }
+  },
+  "elapsed_seconds": 34.36918266400062
+}

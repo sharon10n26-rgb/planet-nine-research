@@ -1,0 +1,14 @@
+{
+  "trials": 96,
+  "vectors_including_observed": 3840,
+  "method_scans": 7680,
+  "identity_pairs": 192,
+  "identity_max_abs": 0.0,
+  "direct_max_abs": 0.0,
+  "history_max_abs": 0.0,
+  "independent_certified": 12,
+  "independent_threshold_count": 1440,
+  "independent_max_abs": 1.2079226507921703e-13,
+  "independent_not_certified": [],
+  "elapsed_seconds": 76.95744135900168
+}

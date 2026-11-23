@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-8.4.2, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+rootdir: /workspace/work/checkpoint5d
+collecting ... collected 5 items
+
+cp5d/tests/test_diagnostic.py::test_identity_runs_through_real_ensemble_and_is_exact lrt identity abs deviation 0.0 exact records True threshold count 3
+score identity abs deviation 0.0 exact records True threshold count 3
+PASSED
+cp5d/tests/test_diagnostic.py::test_difference_exact_discrete_and_strict_absolute_tolerance status difference ('$.status', 'discrete', 'finite_mle', 'complete') near abs error 5e-13 far abs error 1.5e-12
+PASSED
+cp5d/tests/test_diagnostic.py::test_same_absolute_reference_for_different_observed_labels lrt common absolute reference deviation 0.0 observed p 1.0 0.75
+score common absolute reference deviation 0.0 observed p 1.0 0.75
+PASSED
+cp5d/tests/test_diagnostic.py::test_order_and_tail_with_known_inversions_and_different_members pair ordering {'pairs': 6, 'strict_inversions': 1, 'score_tied_only': 1, 'lrt_tied_only': 1, 'tied_in_both': 0, 'rank_relation_differs': 3} upper tail {'lrt_count': 2, 'score_count': 2, 'symmetric_difference_count': 2, 'lrt_only': [2], 'score_only': [1]}
+PASSED
+cp5d/tests/test_diagnostic.py::test_exact_discrete_monte_carlo_rank_is_conservative lrt exact P(p<=0.5) 0.25 theoretic upper bound 0.5 mean p 0.875
+score exact P(p<=0.5) 0.25 theoretic upper bound 0.5 mean p 0.875
+PASSED
+
+============================== 5 passed in 1.80s ===============================

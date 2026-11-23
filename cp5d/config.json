@@ -1,0 +1,33 @@
+{
+  "frozen_commit": "9513372e7575145834e1ba3f8fc1c9091fa2fd5e",
+  "identity_abs_tol": 1e-12,
+  "identity_relative_tol": 0.0,
+  "independent_max_abs_tol": 1e-07,
+  "independent_rule": "first six original LRT-rejecting and first six original LRT-nonrejecting trial coordinates, sorted ascending; all B+1 vectors",
+  "conditional_root": 202611230591,
+  "label_test_root": 202611230592,
+  "bootstrap_root": 202611230593,
+  "reference": "conditional observation signs are independent; reuse the original absolute reference sign matrix",
+  "label_test_reps": 1999,
+  "label_omnibus_review_threshold": 0.01,
+  "bootstrap_reps": 9999,
+  "alpha": 0.05,
+  "e2_pair_tie_abs": 5e-09,
+  "timing_first_n_per_group": 6,
+  "timing_projected_outer": 10000,
+  "timing_projected_b": 199,
+  "label_features": [
+    "all candidates",
+    "selected",
+    "nonselected",
+    "overlap degree",
+    "wrap window",
+    "sin lambda",
+    "cos lambda",
+    "a centered",
+    "sin phi",
+    "adjacent candidate pair products",
+    "adjacent selected pair products"
+  ],
+  "branch_reconstruction_abs_tol": 2e-08
+}

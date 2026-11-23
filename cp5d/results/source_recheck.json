@@ -1,0 +1,21 @@
+{
+  "candidate_masks": {
+    "trials": 96,
+    "objects_compared": 6291456,
+    "different_detection_decisions": 0,
+    "overlapping_surveys": 14,
+    "wrapping_surveys": 13,
+    "double_hit_candidates_counted_once": 1071
+  },
+  "exact_enumeration": {
+    "vectors": 2048,
+    "method_scans": 4096,
+    "maximum_abs_error": 0.0,
+    "compared_fields": [
+      "maximum",
+      "threshold",
+      "status",
+      "max_threshold_ties"
+    ]
+  }
+}

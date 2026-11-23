@@ -1,0 +1,4 @@
+mkdir -p failed for path /home/agent/.config/matplotlib: [Errno 30] Read-only file system: '/home/agent/.config/matplotlib'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-cvvgzx1n because there was an issue with the default path (/home/agent/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Candidate masks {'trials': 96, 'objects_compared': 6291456, 'different_detection_decisions': 0, 'overlapping_surveys': 14, 'wrapping_surveys': 13, 'double_hit_candidates_counted_once': 1071}
+Exact enumeration {'vectors': 2048, 'method_scans': 4096, 'maximum_abs_error': 0.0, 'compared_fields': ['maximum', 'threshold', 'status', 'max_threshold_ties']}
