@@ -1,0 +1,35 @@
+{
+  "baseline_commit": "c1b03a76e582692d0cf89c71460610f61432d09c",
+  "production_commit": "9513372e7575145834e1ba3f8fc1c9091fa2fd5e",
+  "score": {
+    "trials": 10000,
+    "flips": 199,
+    "alpha": 0.05,
+    "grid_au": [200, 340, 420, 1000],
+    "n_min": 10,
+    "tie_atol": 5e-9,
+    "insufficient_limit": 0.01,
+    "survey_root": 178509364772264538452375449905433504358,
+    "flip_root": 317311992867569089205830603745678685240,
+    "survey": {
+      "population_size": 65536,
+      "sample_size": 100,
+      "a_range": [200.0, 500.0],
+      "q_range": [30.0, 80.0],
+      "mu": 0.0,
+      "kappa": 0.0,
+      "window_width_deg": 20.0,
+      "distance_limit_au": 100.0
+    }
+  },
+  "archive_audit": {
+    "sample": 2000,
+    "seed": 57877440236566038540598542892279588017,
+    "workers": 2,
+    "polar_directions": 36,
+    "grid_kappa": [0.0, 0.125, 0.25, 0.5, 1.0, 2.0, 4.0, 8.0, 16.0],
+    "separation_margin_atol": 1e-9,
+    "gradient_atol": 1e-7,
+    "lrt_atol": 1e-7
+  }
+}

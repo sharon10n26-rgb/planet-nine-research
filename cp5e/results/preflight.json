@@ -1,0 +1,24 @@
+{
+  "classification": "report transcription error",
+  "grid_au": [
+    200,
+    340,
+    420,
+    1000
+  ],
+  "trials": 96,
+  "method_scans_including_observations": 7680,
+  "exact_archive_match": true,
+  "observed_score_threshold_states": {
+    "200.0: score": 96,
+    "340.0: score": 96,
+    "420.0: score": 93,
+    "1000.0: below_minimum": 96,
+    "420.0: below_minimum": 3
+  },
+  "flip_maximizing_threshold_counts_both_methods": {
+    "420.0": 2606,
+    "340.0": 2285,
+    "200.0": 2597
+  }
+}

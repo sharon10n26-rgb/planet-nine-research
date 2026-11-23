@@ -1,0 +1,5 @@
+overlap finite_mle absolute error 0.0 PASS
+complete complete absolute error 0.0 PASS
+quasi quasi_complete absolute error 0.0 PASS
+configuration and confidence-interval check PASS
+3.12.14 2.3.5 1.17.0 3.10.8

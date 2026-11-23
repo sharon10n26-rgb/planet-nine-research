@@ -1,0 +1,27 @@
+{
+  "new_roots": {
+    "survey": 178509364772264538452375449905433504358,
+    "flip": 317311992867569089205830603745678685240,
+    "archive-audit": 57877440236566038540598542892279588017
+  },
+  "archived_roots_checked": {
+    "cp4/config.json": {
+      "production_root_seed": 8608865280329875050,
+      "independent_root_seed": 1905127436949814427,
+      "analysis_root_seed": 1059083522374698273
+    },
+    "cp5/test_design.json": {
+      "e2_seed": 202611230521,
+      "e3_fixed_root": 202611230531,
+      "e3_full_root": 202611230532
+    },
+    "cp5d/config.json": {
+      "conditional_root": 202611230591,
+      "label_test_root": 202611230592,
+      "bootstrap_root": 202611230593
+    }
+  },
+  "root_overlap": false,
+  "new_initial_signatures_distinct": 20001,
+  "outcomes_generated": 0
+}
