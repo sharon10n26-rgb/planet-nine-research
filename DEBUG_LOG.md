@@ -52,3 +52,11 @@
 ## 2026-11-23｜CP8
 
 六项确定性测试首轮通过，预设的速度破坏、候选不足与入向专选反例由断言检出。D 与 E 无实际失败或替代轮、无调整种子或门控。整个母体的主发现掩码反射差异 0，专选反例有 1,242 个差异。归档复核 64 个全向量、上尾、最优门槛及 304 个记录的不同流。 [原始测试](cp8/results/tests-run-01.log) · [运行](cp8/results/stage1-run.log) · [归档核验](cp8/results/archive-verification.log)
+
+## 2026-11-23｜CP9 冻结前审查
+
+- 首轮新测试 4/4，留存旧档案文件未关闭的 ResourceWarning。用上下文管理修订并加入 NPZ 分片结构与失败行测试后 5/5，旧 CP7/CP8 的确定性回归分别 8/8 和 6/6。 [首轮](cp9/results/tests-run-01.log) · [复测](cp9/results/tests-run-02.log) · [CP7](cp9/results/cp7-regression.log) · [CP8](cp9/results/cp8-regression.log)
+- 旧轮初步预算超限，留存真实失败，没有启正式随机流。分层审计保留全母体的选择输入不变量和逐入样物理反算，原轨道和发现函数未变。八个既有索引的回放通过同一资源上限。 [初步失败](cp9/results/budget-preliminary-01.log) · [预算](cp9/results/budget.json)
+- 直接角差在近拱点放大。协议预先给余弦、半径、切向支号和传播包络的检测，且不改变 CP7 候选和 Score 容差。首分片只读验证档案、汇总、绘图链，未供中期统计判读。 [协议](PROTOCOL_CP9.md) · [只读核验](cp9/results/archive-reader-check.log)
+
+- 正式执行无不可认证状态或资源中止，N50 仅三轮候选不足，未替代。交付复核全部翻转因子、成员、门槛大小、Score 界、谱和 p。两组合格谱最小特征值比约 0.00152、0.00177，均远离临界区。 [执行](cp9/results/formal-run.log) · [独立读出](cp9/results/analysis.log) · [最后核验](cp9/results/delivery-audit.log)

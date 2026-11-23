@@ -36,3 +36,7 @@ CP6 已受学生正式限定批准。基线 `f5ce2d7796e8b4ad88bf494fac7a27e50cb
 ## CP8｜2026-11-23｜Stage 1 完成
 
 CP7 获限定批准。CP8 从 `25d71c1413f2b5746a467ae0dc4c94a08a9b1175` 分支，先提交协议，六项确定性检查通过，再在 `332345cc670d36e316957619677961e9362c9f26` 验证远端冻结并启用 RNG。D 全通过，主掩码与入样反射一致。64 轮冒烟全部有效、存完整符号和逐门槛读数，四次原样回放。正式三维 FPR 等未执行。保留旧 CP3、CP5 与 LRT 状态，等待“批准检查点 8”。 [报告](CHECKPOINT_8_REPORT.md) · [分支提交](https://github.com/sharon10n26-rgb/planet-nine-research/commits/method/checkpoint-8)
+
+## CP9｜2026-11-23｜正式三维合成批次完成
+
+学生限定批准 CP8，授权冻结设计的 CP9。两组各 5,000 个指定编号已完成。N=50 有效 4,997、候选不足 3，主要 Global Score 为 221/4,997（4.42%，精确 95% 区间 [3.87%,5.03%]），按协议与 5% 相容。N=25 有效 5,000、248 拒绝（辅助 4.96%，[4.37%,5.60%]）。同批四种扫描、两种 200 AU 单门槛、配对差、零点 Fig. 2 及 100 原始分片交付。冻结提交 `ce8ba9565b480716797c07288314b20c85d48036`，未开展其他实验。 [报告](CHECKPOINT_9_REPORT.md) · [交付分支](https://github.com/sharon10n26-rgb/planet-nine-research/commits/simulation/checkpoint-9-3d-fpr)

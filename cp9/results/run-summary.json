@@ -1,0 +1,22 @@
+{
+  "groups": [
+    {
+      "N": 50,
+      "status": "complete",
+      "counts": {
+        "valid": 4997,
+        "insufficient": 3
+      },
+      "seconds": 710.0748512339997
+    },
+    {
+      "N": 25,
+      "status": "complete",
+      "counts": {
+        "valid": 5000
+      },
+      "seconds": 759.2551635220007
+    }
+  ],
+  "seconds": 1469.3489233550026
+}

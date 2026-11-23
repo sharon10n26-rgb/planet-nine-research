@@ -1,0 +1,41 @@
+N=50 attempted=250 status={'valid': 250} stop=None
+N=50 attempted=500 status={'valid': 500} stop=None
+N=50 attempted=750 status={'valid': 750} stop=None
+N=50 attempted=1000 status={'valid': 1000} stop=None
+N=50 attempted=1250 status={'valid': 1250} stop=None
+N=50 attempted=1500 status={'valid': 1500} stop=None
+N=50 attempted=1750 status={'valid': 1750} stop=None
+N=50 attempted=2000 status={'valid': 2000} stop=None
+N=50 attempted=2250 status={'valid': 2250} stop=None
+N=50 attempted=2500 status={'valid': 2500} stop=None
+N=50 attempted=2750 status={'valid': 2750} stop=None
+N=50 attempted=3000 status={'valid': 2999, 'insufficient': 1} stop=None
+N=50 attempted=3250 status={'valid': 3249, 'insufficient': 1} stop=None
+N=50 attempted=3500 status={'valid': 3499, 'insufficient': 1} stop=None
+N=50 attempted=3750 status={'valid': 3749, 'insufficient': 1} stop=None
+N=50 attempted=4000 status={'valid': 3999, 'insufficient': 1} stop=None
+N=50 attempted=4250 status={'valid': 4248, 'insufficient': 2} stop=None
+N=50 attempted=4500 status={'valid': 4497, 'insufficient': 3} stop=None
+N=50 attempted=4750 status={'valid': 4747, 'insufficient': 3} stop=None
+N=50 attempted=5000 status={'valid': 4997, 'insufficient': 3} stop=None
+N=25 attempted=250 status={'valid': 250} stop=None
+N=25 attempted=500 status={'valid': 500} stop=None
+N=25 attempted=750 status={'valid': 750} stop=None
+N=25 attempted=1000 status={'valid': 1000} stop=None
+N=25 attempted=1250 status={'valid': 1250} stop=None
+N=25 attempted=1500 status={'valid': 1500} stop=None
+N=25 attempted=1750 status={'valid': 1750} stop=None
+N=25 attempted=2000 status={'valid': 2000} stop=None
+N=25 attempted=2250 status={'valid': 2250} stop=None
+N=25 attempted=2500 status={'valid': 2500} stop=None
+N=25 attempted=2750 status={'valid': 2750} stop=None
+N=25 attempted=3000 status={'valid': 3000} stop=None
+N=25 attempted=3250 status={'valid': 3250} stop=None
+N=25 attempted=3500 status={'valid': 3500} stop=None
+N=25 attempted=3750 status={'valid': 3750} stop=None
+N=25 attempted=4000 status={'valid': 4000} stop=None
+N=25 attempted=4250 status={'valid': 4250} stop=None
+N=25 attempted=4500 status={'valid': 4500} stop=None
+N=25 attempted=4750 status={'valid': 4750} stop=None
+N=25 attempted=5000 status={'valid': 5000} stop=None
+Finished permitted formal groups
