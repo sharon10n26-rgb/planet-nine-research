@@ -1,0 +1,9 @@
+G2 deterministic {'a': 0.0, 'q': 0.0, 'M': 0.0, 'varpi': 0.0, 'e': 0.0, 'kepler_rad': 7.530087664520124e-14, 'nu_rad': 3.335040577034931e-13, 'lambda_rad': 3.3306690738754696e-13, 'radius_au': 1.000444171950221e-11}
+g2 production 250
+g2 production 500
+g2 production 750
+g2 production 1000
+g2 independent 250
+g2 independent 500
+g2 independent 750
+g2 independent 1000

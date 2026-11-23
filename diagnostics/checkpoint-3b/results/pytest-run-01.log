@@ -1,0 +1,45 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-8.4.2, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+rootdir: /workspace/work/checkpoint3b
+collecting ... collected 6 items
+
+tests/test_audit.py::test_cartesian_sign_wrap_probability_and_mirrors PASSED [ 16%]
+tests/test_audit.py::test_calibration_identity_with_exact_binary_frequencies FAILED [ 33%]
+tests/test_audit.py::test_independent_kepler_geometry PASSED             [ 50%]
+tests/test_audit.py::test_independent_window_union_and_selection PASSED  [ 66%]
+tests/test_audit.py::test_common_input_comparison_uses_production_entry_points PASSED [ 83%]
+tests/test_audit.py::test_frozen_inputs_match_checkpoint_archive PASSED  [100%]
+
+=================================== FAILURES ===================================
+___________ test_calibration_identity_with_exact_binary_frequencies ____________
+
+    def test_calibration_identity_with_exact_binary_frequencies():
+        p=np.tile(np.r_[np.repeat(.25,4),np.repeat(.75,4)],20)
+        y=np.tile([1,0,0,0,0,1,1,1],20)
+        group=np.repeat(np.arange(20),8)
+        # Permuting labels across groups below gives nonzero clustered variance.
+        y[0],y[9]=y[9],y[0]
+        y[4],y[13]=y[13],y[4]
+>       result=summarize(p,y,np.column_stack((p,1-p)),group)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_audit.py:41: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+calibrate.py:49: in summarize
+    wald = float(error @ np.linalg.solve(cov, error))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../venv/lib/python3.12/site-packages/numpy/linalg/_linalg.py:471: in solve
+    r = gufunc(a, b, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+err = 'invalid value', flag = 8
+
+    def _raise_linalgerror_singular(err, flag):
+>       raise LinAlgError("Singular matrix")
+E       numpy.linalg.LinAlgError: Singular matrix
+
+../venv/lib/python3.12/site-packages/numpy/linalg/_linalg.py:163: LinAlgError
+=========================== short test summary info ============================
+FAILED tests/test_audit.py::test_calibration_identity_with_exact_binary_frequencies - numpy.linalg.LinAlgError: Singular matrix
+========================= 1 failed, 5 passed in 2.20s ==========================

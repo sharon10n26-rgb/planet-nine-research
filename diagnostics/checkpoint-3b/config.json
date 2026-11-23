@@ -1,0 +1,12 @@
+{
+  "seeds": {"g1_stream": 202611230401, "g1_reference": 202611230402, "g2_shared": 202611230411, "g2_full_production": 202611230412, "g2_full_independent": 202611230413, "g3_production": 202611230421, "g3_labels": 202611230422, "bootstrap": 202611230431, "swaps": 202611230432},
+  "population": 65536, "draw": 100, "mu": 0, "kappa": 1,
+  "g1_candidate_target": 1000000, "g1_reference_replicates": 249,
+  "bins": {"probability": [0,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1], "centre_deg": [0,90,180,270,360], "phi_deg": [0,30,60,90,120,150,180], "a": [200,300,400,500], "overlap_positive_cut_deg": 10, "g3_candidates": [100,200,300,400], "g3_min_phi_deg": [0,2,5,10]},
+  "g2_shared_count": 200, "g2_shared_population": 4096, "g2_shared_draw": 8, "g2_full_n_per_group": 1000,
+  "g3_n": 2000, "ks_threshold": 0.01, "mean_se_threshold": 3,
+  "bootstrap_replicates": 3999, "quantiles": [0.05,0.25,0.5,0.75,0.9,0.95,0.99],
+  "tolerances": {"kepler_rad": 2e-12, "orbit_angle_rad": 2e-11, "radius_au": 2e-10, "selected_branch_rad": 2e-8, "probability": 1e-9},
+  "g2_comparison": "B minus A mean, median and quantile differences with independent survey bootstrap; two-sample KS distance and p-value; theory KS separately",
+  "g3_comparison": "conditional minus complete, paired percentile interval and pairwise swapped KS; original minus new complete also compared as independent groups"
+}

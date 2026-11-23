@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-8.4.2, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+rootdir: /workspace/work/checkpoint3b
+collecting ... collected 6 items
+
+tests/test_audit.py::test_cartesian_sign_wrap_probability_and_mirrors PASSED [ 16%]
+tests/test_audit.py::test_calibration_identity_with_exact_binary_frequencies PASSED [ 33%]
+tests/test_audit.py::test_independent_kepler_geometry PASSED             [ 50%]
+tests/test_audit.py::test_independent_window_union_and_selection PASSED  [ 66%]
+tests/test_audit.py::test_common_input_comparison_uses_production_entry_points PASSED [ 83%]
+tests/test_audit.py::test_frozen_inputs_match_checkpoint_archive PASSED  [100%]
+
+============================== 6 passed in 1.82s ===============================

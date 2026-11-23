@@ -1,0 +1,11 @@
+--- old-test-audit.py
++++ tests/test_audit.py
+@@ -37,7 +37,7 @@
+     group=np.repeat(np.arange(20),8)
+     # Permuting labels across groups below gives nonzero clustered variance.
+     y[0],y[9]=y[9],y[0]
+-    y[4],y[13]=y[13],y[4]
++    y[4],y[21]=y[21],y[4]
+     result=summarize(p,y,np.column_stack((p,1-p)),group)
+     assert_allclose(result["coefficients"],[0,1],rtol=0,atol=2e-13)
+     assert_allclose(result["score_total"],0,rtol=0,atol=1e-14)
