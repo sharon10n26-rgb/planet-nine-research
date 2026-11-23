@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-8.4.2, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+rootdir: /workspace/work/checkpoint3d
+collecting ... collected 7 items
+
+tests/test_diagnostics.py::test_polar_likelihood_and_conditional_branch_odds PASSED [ 14%]
+tests/test_diagnostics.py::test_independent_polar_optimum_and_curvature PASSED [ 28%]
+tests/test_diagnostics.py::test_derivatives_match_finite_differences PASSED [ 42%]
+tests/test_diagnostics.py::test_independent_separation_checks PASSED     [ 57%]
+tests/test_diagnostics.py::test_paired_swap_uses_preserved_pairs PASSED  [ 71%]
+tests/test_diagnostics.py::test_saved_diagnostics_and_gate PASSED        [ 85%]
+tests/test_diagnostics.py::test_frozen_sources_and_data_match_original_archive PASSED [100%]
+
+============================== 7 passed in 1.77s ===============================

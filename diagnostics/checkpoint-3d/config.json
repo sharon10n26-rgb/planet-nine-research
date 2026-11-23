@@ -1,0 +1,21 @@
+{
+  "d1_seed": 202611230311,
+  "d1_trials": 200,
+  "independent_tolerances": {"likelihood": 1e-8, "beta_l2": 2e-5, "gradient_l2": 1.1e-6, "hessian_max": 1e-8},
+  "d3_seed": 202611230313,
+  "d3_bootstrap_seed": 202611230331,
+  "d3_permutation_seed": 202611230332,
+  "d4_seed": 202611230314,
+  "d4_initial_trials_per_group": 300,
+  "d4_planned_extension_total": 600,
+  "d4_population_by_n": {"50": 32768, "100": 65536, "200": 131072, "400": 262144, "800": 524288},
+  "d5_seed": 202611230315,
+  "d5_strict_pairs": 100,
+  "d5_independent_trials": 300,
+  "bootstrap_replicates": 3999,
+  "paired_swap_replicates": 3999,
+  "quantiles": [0.05, 0.25, 0.5, 0.75, 0.9, 0.95, 0.99],
+  "theory_ks_p_threshold": 0.01,
+  "theory_mean_se_threshold": 3,
+  "frozen_zip_sha256": "c390b1324dfd04d0ca9aaf157c9817965e10f8c53580fda8ca6503ffb95c9315"
+}

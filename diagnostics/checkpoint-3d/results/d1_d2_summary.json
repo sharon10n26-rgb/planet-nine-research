@@ -1,0 +1,37 @@
+{
+  "d1": {
+    "checked": 200,
+    "maxima": {
+      "likelihood": 1.8118839761882555e-12,
+      "beta_l2": 4.141554633487263e-08,
+      "gradient_l2": 5.684118874454747e-07,
+      "hessian_max": 2.1316282072803006e-14
+    },
+    "max_gradient_independent": 4.4607666701908496e-10,
+    "largest_hessian_eigenvalue": -0.2972686236664207,
+    "max_abs_kappa_difference": 2.0401413003412472e-08,
+    "max_abs_mu_difference_rad": 6.99758808446607e-08,
+    "separated_count": 0,
+    "grid_outer_count": 0,
+    "flagged_trials": []
+  },
+  "d2": {
+    "checked": 997,
+    "no_original_likelihood": [
+      119,
+      288,
+      383
+    ],
+    "max_absolute": 1.1368683772161603e-12,
+    "max_error_trial": 997,
+    "mean_signed_error": -3.128668615834343e-15,
+    "sd_signed_error": 8.21531283385996e-14,
+    "absolute_error_quantiles_50_90_95_99": [
+      7.105427357601002e-15,
+      3.836930773104525e-14,
+      7.105427357601002e-14,
+      3.564082362572652e-13
+    ],
+    "flagged_trials": []
+  }
+}
