@@ -1,0 +1,31 @@
+{
+  "elapsed_seconds": 0.9754353610005637,
+  "projected_with_margin_seconds": 3414.0237635019726,
+  "time_cap_seconds": 3300,
+  "disk_free_gib": 2.5431594848632812,
+  "largest_worker_rss_mib": 138.484375,
+  "archived_ids": [
+    [
+      2,
+      50,
+      0
+    ],
+    [
+      2,
+      50,
+      31
+    ],
+    [
+      2,
+      25,
+      0
+    ],
+    [
+      2,
+      25,
+      31
+    ]
+  ],
+  "archive_only": true,
+  "passed": false
+}

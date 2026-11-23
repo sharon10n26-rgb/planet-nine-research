@@ -1,0 +1,83 @@
+{
+  "baseline": "661d86847f4e41cdf7bc1a34a902221eb3741ed8",
+  "root": 202611230901,
+  "namespace": 9,
+  "group_order": [
+    50,
+    25
+  ],
+  "outer_per_group": 5000,
+  "population": 131072,
+  "B": 199,
+  "grid": [
+    200,
+    210,
+    220,
+    230,
+    240,
+    250,
+    260,
+    270,
+    280,
+    290,
+    300,
+    310,
+    320,
+    330,
+    340,
+    350,
+    360,
+    370,
+    380,
+    390,
+    400,
+    410,
+    420,
+    430,
+    440
+  ],
+  "min_count": 10,
+  "alpha": 0.05,
+  "physical_tolerance": 5e-12,
+  "workers": 2,
+  "shard_rows": 100,
+  "shortage_limit": 50,
+  "time_cap_seconds": 3300,
+  "worker_rss_cap_mib": 768,
+  "disk_start_min_gib": 1.5,
+  "disk_floor_gib": 0.7,
+  "benchmark_archived_pairs": [
+    [
+      50,
+      0
+    ],
+    [
+      50,
+      10
+    ],
+    [
+      50,
+      20
+    ],
+    [
+      50,
+      31
+    ],
+    [
+      25,
+      0
+    ],
+    [
+      25,
+      10
+    ],
+    [
+      25,
+      20
+    ],
+    [
+      25,
+      31
+    ]
+  ]
+}

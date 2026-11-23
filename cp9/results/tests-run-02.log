@@ -1,0 +1,10 @@
+test_apse_conditioning_and_inconsistent_direction (test_cp9.CP9.test_apse_conditioning_and_inconsistent_direction) ... ok
+test_archived_mirror_and_reference_scans (test_cp9.CP9.test_archived_mirror_and_reference_scans) ... ok
+test_joint_ties_winners_and_methods (test_cp9.CP9.test_joint_ties_winners_and_methods) ... ok
+test_rank_zero_one_and_guard (test_cp9.CP9.test_rank_zero_one_and_guard) ... ok
+test_shard_preserves_status_and_orbit_shape (test_cp9.CP9.test_shard_preserves_status_and_orbit_shape) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.098s
+
+OK

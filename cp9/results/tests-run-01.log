@@ -1,0 +1,12 @@
+test_apse_conditioning_and_inconsistent_direction (test_cp9.CP9.test_apse_conditioning_and_inconsistent_direction) ... ok
+test_archived_mirror_and_reference_scans (test_cp9.CP9.test_archived_mirror_and_reference_scans) ... /workspace/work/cp9-git/cp9/tests/test_cp9.py:16: ResourceWarning: unclosed file <_io.TextIOWrapper name='cp8/results/smoke.jsonl' mode='r' encoding='UTF-8'>
+  r=json.loads(Path("cp8/results/smoke.jsonl").open().readline())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_joint_ties_winners_and_methods (test_cp9.CP9.test_joint_ties_winners_and_methods) ... ok
+test_rank_zero_one_and_guard (test_cp9.CP9.test_rank_zero_one_and_guard) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.156s
+
+OK
