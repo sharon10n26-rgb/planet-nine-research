@@ -1,0 +1,160 @@
+{
+  "gate": "passed",
+  "observations": {
+    "vectors": 96,
+    "thresholds": 285,
+    "states": {
+      "finite_mle": 285
+    },
+    "starts": 1425,
+    "nonconvergent_starts": 0,
+    "numeric_start_errors": 0,
+    "warning_starts": 0,
+    "grid_outer_boundary_hits": 0,
+    "trust_region_unsuccessful_status": 146,
+    "root_polishes": 18,
+    "threshold_abs_error": {
+      "min": 0.0,
+      "median": 7.105427357601002e-15,
+      "p90": 5.684341886080802e-14,
+      "p95": 5.684341886080802e-14,
+      "p99": 1.6953549675236141e-13,
+      "max": 2.5011104298755527e-12
+    },
+    "maximum_abs_error": {
+      "min": 0.0,
+      "median": 1.4210854715202004e-14,
+      "p90": 5.684341886080802e-14,
+      "p95": 8.526512829121202e-14,
+      "p99": 1.6466827901240295e-13,
+      "max": 2.5579538487363607e-13
+    },
+    "argmax_changes": 0,
+    "production_finite_kappa": {
+      "min": 0.021736199742665618,
+      "median": 0.5623686440901632,
+      "p90": 2.38674185223336,
+      "p95": 4.454762727352933,
+      "p99": 11.471406106757188,
+      "max": 28.577161049372567
+    },
+    "independent_finite_kappa": {
+      "min": 0.021736199731161854,
+      "median": 0.5623686400541216,
+      "p90": 2.38674184457578,
+      "p95": 4.454762725515554,
+      "p99": 11.471406024564276,
+      "max": 28.577160895502665
+    },
+    "largest_kappa_case": {
+      "trial": 47,
+      "replica": -1,
+      "threshold": 420.0,
+      "kappa": 28.577161049372567
+    },
+    "without_finite_mle": []
+  },
+  "flips": {
+    "vectors": 2000,
+    "thresholds": 5936,
+    "states": {
+      "finite_mle": 5929,
+      "complete": 7
+    },
+    "starts": 29645,
+    "nonconvergent_starts": 11,
+    "numeric_start_errors": 0,
+    "warning_starts": 0,
+    "grid_outer_boundary_hits": 19,
+    "trust_region_unsuccessful_status": 3110,
+    "root_polishes": 421,
+    "threshold_abs_error": {
+      "min": 0.0,
+      "median": 7.105427357601002e-15,
+      "p90": 5.684341886080802e-14,
+      "p95": 7.105427357601002e-14,
+      "p99": 1.9895196601282805e-13,
+      "max": 4.206412995699793e-12
+    },
+    "maximum_abs_error": {
+      "min": 0.0,
+      "median": 8.881784197001252e-15,
+      "p90": 5.684341886080802e-14,
+      "p95": 8.526512829121202e-14,
+      "p99": 2.5607960196793985e-13,
+      "max": 4.206412995699793e-12
+    },
+    "argmax_changes": 0,
+    "production_finite_kappa": {
+      "min": 0.0033502321173612373,
+      "median": 0.6201619216079521,
+      "p90": 2.5296269743641995,
+      "p95": 3.8979726804918506,
+      "p99": 7.6080828646581375,
+      "max": 231.33544190707016
+    },
+    "independent_finite_kappa": {
+      "min": 0.00335023202185746,
+      "median": 0.6201619213471531,
+      "p90": 2.529626967985953,
+      "p95": 3.89797267182228,
+      "p99": 7.608082864658035,
+      "max": 231.33544166668264
+    },
+    "largest_kappa_case": {
+      "trial": 21,
+      "replica": 32,
+      "threshold": 420.0,
+      "kappa": 231.33544190707016
+    },
+    "without_finite_mle": [
+      {
+        "trial": 9,
+        "replica": 35,
+        "threshold": 420.0,
+        "state": "complete"
+      },
+      {
+        "trial": 21,
+        "replica": 9,
+        "threshold": 420.0,
+        "state": "complete"
+      },
+      {
+        "trial": 28,
+        "replica": 22,
+        "threshold": 420.0,
+        "state": "complete"
+      },
+      {
+        "trial": 40,
+        "replica": 37,
+        "threshold": 420.0,
+        "state": "complete"
+      },
+      {
+        "trial": 82,
+        "replica": 0,
+        "threshold": 420.0,
+        "state": "complete"
+      },
+      {
+        "trial": 82,
+        "replica": 36,
+        "threshold": 420.0,
+        "state": "complete"
+      },
+      {
+        "trial": 85,
+        "replica": 28,
+        "threshold": 420.0,
+        "state": "complete"
+      }
+    ]
+  },
+  "tail_trials_changed": 0,
+  "within_audit_tol_of_tie_cut": 1,
+  "wall_seconds": 36.38751761800086,
+  "summed_production_worker_seconds": 33.019196380048015,
+  "summed_independent_worker_seconds": 34.193556042002456
+}

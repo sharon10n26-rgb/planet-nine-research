@@ -20,3 +20,7 @@
 ## CP5D｜2026-11-23｜UNRESOLVED
 
 学生未批准 CP5，独立授权异常诊断。基线 `9513372e7575145834e1ba3f8fc1c9091fa2fd5e`。先核对补齐指令，再顺序执行全部 96 轮路径检查、同几何公平重抽、E2 各法独立性审计、存档输入速度测量。原 CP5 保持 12/96 LRT 与 9/96 Score 的完整巡天结果。CP5D 的重抽分别为 8/96 和 4/96，配对差区间均覆盖零。独立优化最大差 \(1.21\times10^{-13}\)，路径比较最大差 0。新增测试 5/5，无新失败。10,000 轮仅做成本外推及未执行草案。旧批异常原因、正式门槛和未来校准协议开放。完成后停止等待“批准检查点 5D”。 [报告](CHECKPOINT_5D_DIAGNOSTIC.md) · [本次提交所在分支](https://github.com/sharon10n26-rgb/planet-nine-research/commits/diagnostic/checkpoint-5d)
+
+## CP5E｜2026-11-23｜独立完整巡天 Score 校准完成
+
+学生批准 CP5D 诊断结束、结果维持 UNRESOLVED，原 CP5 未获批准。A 重放 96 轮确认网格为 \([200,340,420,1000]\) AU，旧报告笔误另存勘误。B 协议与三个独立根在 `5bb0b442bbf86d84aa7673f173c2adfbbe202bed` 冻结并核验远端。C 复核已有 96 个观测及 2,000 个翻转，最大 LRT 差 \(4.21\times10^{-12}\)，上尾未变；记录 11 个未收敛起点、7 个完全分离门槛。D–E 一次独立 Score 完整巡天，10,000 有效、520 拒绝、5.20%，95% 精确区间 [4.77%, 5.65%]，按固定标准与名义 5% 相容。无候选不足、无效 p 或替代批次。F 仅估 LRT 三种预算。原异常和正式网格仍开放。完成后等待“批准检查点 5E”。 [报告](CHECKPOINT_5E_REPORT.md) · [提交分支](https://github.com/sharon10n26-rgb/planet-nine-research/commits/validation/checkpoint-5e)

@@ -77,3 +77,10 @@ CP4 两个独立批次都达到预先冻结的原判据和实用指标，未显�
 | CP5 原交付剩余项 | 逐条保留 E3 条件验证、E4 原测试证据和 G 状态格式的历史判定 |
 
 CP5D 未批准下一轮，原 CP5 未批准。 [合规矩阵](CP5_INSTRUCTION_COMPLIANCE.md) · [随机化条件](MATH_VALIDITY_CP5.md)
+
+## CP5E｜2026-11-23
+
+- OI-CP5-E3 保持 `UNRESOLVED`。按学生决定停止针对最初 96 轮超拒绝的归因，保留旧 CP5 和 CP5D 的全部证据。网格勘误仅涉 CP5D 报告文字。 [原诊断](CHECKPOINT_5D_DIAGNOSTIC.md) · [勘误](CP5E_PREFLIGHT_AUDIT.md)
+- 本轮 `[200,340,420,1000]` AU 仅用于方法校准。正式半长轴范围、步长、真实观测对象和选择机制的联合翻转条件仍待学生决定和论证。 [随机化条件](MATH_VALIDITY_CP5.md)
+- LRT 确认性校准尚未运行。未来设计、资源、根种子和次要诊断须另行批准并冻结。存档数值一致性只覆盖审计样本，不能回答 LRT 的大样本拒绝率。 [LRT 存档审计](CP5E_LRT_NUMERICAL_AUDIT.md) · [预算](CP5E_LRT_BUDGET.md)
+- 原 CP5 的 E4 历史证据缺项保持。CP5D 工作获批准但结果仍为 UNRESOLVED，原 CP5 未批准。下一步先等待“批准检查点 5E”。 [原指令核查](CP5E_PREFLIGHT_AUDIT.md)

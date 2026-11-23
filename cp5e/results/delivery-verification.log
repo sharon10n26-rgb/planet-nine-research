@@ -1,0 +1,5 @@
+PASS Score archive SHA-256, compressed and uncompressed
+PASS 10,000 Score surveys, 1,990,000 reference maxima, 520 rejections, 78 ties
+PASS 96 archived observations and all 2,000 locked archived flips
+PASS historical log prefixes and new report links
+PASS protocol and configuration match remote freeze receipt
