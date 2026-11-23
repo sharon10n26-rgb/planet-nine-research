@@ -1,0 +1,4 @@
+Siraj, Chyba & Tremaine (2026), Measuring Apsidal Clustering.
+arXiv:2604.25990v1 [astro-ph.EP], versioned PDF inspected, pp. 2–5, §§2–4.
+https://arxiv.org/pdf/2604.25990v1
+SHA-256 6f1aa8abd13838e4a2058534f0dc6d3b0202faa627091a72181882d142f33146

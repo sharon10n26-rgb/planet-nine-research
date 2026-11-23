@@ -28,3 +28,7 @@
 ## CP6｜2026-11-23｜完成
 
 CP5E 获学生限定批准，原 CP5 未批准。CP6 先核查原文及粗网格，再实现密集 Score 批量层及同巡天配对。6 项确定性检查通过，协议、源码、依赖与六根在 `abea44a2e36fb852239daf507ac5b51a6d092b1d` 冻结并核验。三组共 15,000 有效，无候选不足和数值异常。唯一主要终点 268/5,000，5.36%，95% 精确区间 [4.75%,6.02%]，与名义 5% 相容；其他 14 项 Global 经调整无超拒绝。名义 5% 时 naive 为 12.16%–22.02%，两种传统多重校正低于 1%。附全部配对差、单门槛、K 与 \(N_{\rm eff}\) 结果。G 只做旧数据计时与预算。等待明确回复“批准检查点 6”。 [主报告](CHECKPOINT_6_REPORT.md) · [分支提交记录](https://github.com/sharon10n26-rgb/planet-nine-research/commits/method/checkpoint-6)
+
+## CP7｜2026-11-23｜核心验证完成
+
+CP6 已受学生正式限定批准。基线 `f5ce2d7796e8b4ad88bf494fac7a27e50cb00326`，开发前协议 `ae562bc9a46b84b0a08d10c31f33a2a59bc7df1c`。CP7 复核论文、独立完成三维镜像和条件 Score 推导，明确联合反射的合成零假设条件和真实开放项。首轮八项确定性测试通过，无新正式三维 FPR、LRT、Power 或真实分析。旧 CP3、CP5、CP5D 状态不变。 [报告](CHECKPOINT_7_REPORT.md) · [提交记录](https://github.com/sharon10n26-rgb/planet-nine-research/commits/method/checkpoint-7)

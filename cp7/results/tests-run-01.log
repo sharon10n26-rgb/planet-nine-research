@@ -1,0 +1,101 @@
+test_E1_apsides_roundoff_and_invalid_inputs (test_cp7.Checkpoint7.test_E1_apsides_roundoff_and_invalid_inputs) ... ok
+test_E1_orbital_state_radius_mirror_and_directed_pole (test_cp7.Checkpoint7.test_E1_orbital_state_radius_mirror_and_directed_pole) ... ok
+test_E2_coplanar_against_frozen_2d_with_apsides_and_null_space (test_cp7.Checkpoint7.test_E2_coplanar_against_frozen_2d_with_apsides_and_null_space) ... E2 angle: max_abs=4.4408920985006262e-16 relative_norm=7.419471630797184e-17
+E2 plus: max_abs=5.5511151231257827e-16 relative_norm=3.004362107452237e-16
+E2 minus: max_abs=3.0531133177191805e-16 relative_norm=1.9246312009589744e-16
+E2 half difference: max_abs=0 relative_norm=0.0
+E2 likelihood difference: max_abs=0 relative_norm=None
+E2 gradient: max_abs=0 relative_norm=0.0
+E2 information: max_abs=0 relative_norm=0.0
+E2 likelihood difference: max_abs=8.8817841970012523e-16 relative_norm=9.019199525940485e-16
+E2 gradient: max_abs=4.4408920985006262e-16 relative_norm=1.9519679832116578e-16
+E2 information: max_abs=0 relative_norm=0.0
+E2 likelihood difference: max_abs=8.8817841970012523e-16 relative_norm=1.7577830676251948e-16
+E2 gradient: max_abs=0 relative_norm=0.0
+E2 information: max_abs=0 relative_norm=0.0
+E2 Q: max_abs=1.6653345369377348e-16 relative_norm=3.3895850994526534e-16
+E2 pseudoinverse: max_abs=1.6653345369377348e-16 relative_norm=4.552529606561079e-16
+ok
+test_E3_proper_rotations_change_pole_and_preserve_likelihood_score (test_cp7.Checkpoint7.test_E3_proper_rotations_change_pole_and_preserve_likelihood_score) ... E3 rot0 plus: max_abs=0 relative_norm=0.0
+E3 rot0 minus: max_abs=0 relative_norm=0.0
+E3 rot0 midpoint: max_abs=0 relative_norm=0.0
+E3 rot0 half_difference: max_abs=0 relative_norm=0.0
+E3 rot0 logl: max_abs=0 relative_norm=0.0
+E3 rot0 grad: max_abs=0 relative_norm=0.0
+E3 rot0 hessian: max_abs=0 relative_norm=0.0
+E3 rot0 U: max_abs=0 relative_norm=0.0
+E3 rot0 V: max_abs=0 relative_norm=0.0
+E3 rot0 Vplus: max_abs=1.3322676295501878e-15 relative_norm=5.710526428928856e-16
+E3 rot0 Q: max_abs=8.8817841970012523e-16 relative_norm=2.4868433136581547e-16
+E3 rot0 probability: max_abs=0 relative_norm=0.0
+E3 rot0 probability: max_abs=0 relative_norm=0.0
+E3 rot0 probability: max_abs=0 relative_norm=0.0
+E3 rot0 probability: max_abs=0 relative_norm=0.0
+E3 rot1 plus: max_abs=0 relative_norm=0.0
+E3 rot1 minus: max_abs=0 relative_norm=0.0
+E3 rot1 midpoint: max_abs=0 relative_norm=0.0
+E3 rot1 half_difference: max_abs=0 relative_norm=0.0
+E3 rot1 logl: max_abs=0 relative_norm=0.0
+E3 rot1 grad: max_abs=0 relative_norm=0.0
+E3 rot1 hessian: max_abs=0 relative_norm=0.0
+E3 rot1 U: max_abs=0 relative_norm=0.0
+E3 rot1 V: max_abs=0 relative_norm=0.0
+E3 rot1 Vplus: max_abs=1.3322676295501878e-15 relative_norm=5.710526428928856e-16
+E3 rot1 Q: max_abs=8.8817841970012523e-16 relative_norm=2.4868433136581547e-16
+E3 rot1 probability: max_abs=0 relative_norm=0.0
+E3 rot1 probability: max_abs=0 relative_norm=0.0
+E3 rot1 probability: max_abs=0 relative_norm=0.0
+E3 rot1 probability: max_abs=0 relative_norm=0.0
+E3 rot2 plus: max_abs=1.1102230246251565e-16 relative_norm=9.646060876762512e-17
+E3 rot2 minus: max_abs=1.1102230246251565e-16 relative_norm=8.993834424997158e-17
+E3 rot2 midpoint: max_abs=1.3877787807814457e-17 relative_norm=1.9564544748386194e-17
+E3 rot2 half_difference: max_abs=1.1102230246251565e-16 relative_norm=7.329645690708689e-17
+E3 rot2 logl: max_abs=8.8817841970012523e-16 relative_norm=1.6957305609586336e-16
+E3 rot2 grad: max_abs=2.2204460492503131e-16 relative_norm=1.2270550018246064e-16
+E3 rot2 hessian: max_abs=5.5511151231257827e-17 relative_norm=1.0258991773406199e-16
+E3 rot2 U: max_abs=3.3306690738754696e-16 relative_norm=1.7929946601386935e-16
+E3 rot2 V: max_abs=1.6653345369377348e-16 relative_norm=1.5471666617420608e-16
+E3 rot2 Vplus: max_abs=1.4432899320127035e-15 relative_norm=1.1115242712958788e-15
+E3 rot2 Q: max_abs=1.3322676295501878e-15 relative_norm=3.730264970487232e-16
+E3 rot2 probability: max_abs=0 relative_norm=0.0
+E3 rot2 probability: max_abs=1.3877787807814457e-17 relative_norm=1.4448559790327338e-17
+E3 rot2 probability: max_abs=0 relative_norm=0.0
+E3 rot2 probability: max_abs=0 relative_norm=0.0
+ok
+test_E4_probability_normalizer_finite_differences_and_extreme_parameter (test_cp7.Checkpoint7.test_E4_probability_normalizer_finite_differences_and_extreme_parameter) ... E4 mixed log probability: max_abs=0 relative_norm=0.0
+E4 mixed grad theta=[0. 0. 0.]: max_abs=3.7854386292224262e-11 relative_norm=2.1235620361718874e-11
+E4 mixed Hessian theta=[0. 0. 0.]: max_abs=5.3260299059942895e-08 relative_norm=3.9383171212376956e-08
+E4 mixed log probability: max_abs=0 relative_norm=0.0
+E4 mixed grad theta=[ 1.7 -0.3  0.9]: max_abs=4.1719960819364132e-11 relative_norm=2.5051882993393733e-11
+E4 mixed Hessian theta=[ 1.7 -0.3  0.9]: max_abs=1.4384682056611808e-08 relative_norm=2.8180844939798125e-08
+E4 ill_conditioned log probability: max_abs=0 relative_norm=0.0
+E4 ill_conditioned grad theta=[0. 0. 0.]: max_abs=2.8214798607293506e-11 relative_norm=3.427575567235179e-11
+E4 ill_conditioned Hessian theta=[0. 0. 0.]: max_abs=1.2061290521891976e-08 relative_norm=1.3179183686355549e-08
+E4 ill_conditioned log probability: max_abs=4.4408920985006262e-16 relative_norm=1.43184628244117e-16
+E4 ill_conditioned grad theta=[ 1.7 -0.3  0.9]: max_abs=5.8445714044684125e-11 relative_norm=5.996838250523015e-11
+E4 ill_conditioned Hessian theta=[ 1.7 -0.3  0.9]: max_abs=8.057547407069876e-09 relative_norm=1.0373994022594705e-08
+ok
+test_E5_analytic_ranks_pseudoinverse_and_ambiguous_cutoff (test_cp7.Checkpoint7.test_E5_analytic_ranks_pseudoinverse_and_ambiguous_cutoff) ... E5 rank0 analytical MP: max_abs=0 relative_norm=None
+E5 rank0 against Hermitian eigensolver: max_abs=0 relative_norm=None
+E5 rank0 Penrose: max_abs=0 relative_norm=None
+E5 rank1 analytical MP: max_abs=0 relative_norm=0.0
+E5 rank1 against Hermitian eigensolver: max_abs=0 relative_norm=0.0
+E5 rank1 Penrose: max_abs=0 relative_norm=0.0
+E5 rank2 analytical MP: max_abs=0 relative_norm=0.0
+E5 rank2 against Hermitian eigensolver: max_abs=0 relative_norm=0.0
+E5 rank2 Penrose: max_abs=0 relative_norm=0.0
+E5 rank3 analytical MP: max_abs=0 relative_norm=0.0
+E5 rank3 against Hermitian eigensolver: max_abs=0 relative_norm=0.0
+E5 rank3 Penrose: max_abs=0 relative_norm=0.0
+E5 independent full-rank solve: max_abs=0 relative_norm=0.0
+ok
+test_E6_common_complete_flip_group_independent_enumeration_and_ties (test_cp7.Checkpoint7.test_E6_common_complete_flip_group_independent_enumeration_and_ties) ... E6 entire joint group: max_abs=1.7763568394002505e-15 relative_norm=2.6872609180323756e-16
+ok
+test_E7_fair_marginals_jointly_invalid_and_exact_anti_conservatism (test_cp7.Checkpoint7.test_E7_fair_marginals_jointly_invalid_and_exact_anti_conservatism) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.071s
+
+OK
+E6 joint counts Counter({2.333333: 16, 5.0: 8, 4.0: 8}) independent per-threshold counts Counter({np.float64(4.0): 384, np.float64(2.333333): 384, np.float64(5.0): 256})
+E7 both true-support exact group p-values [0.03125, 0.03125] true rejection at .05 = 1
