@@ -1,0 +1,21 @@
+\FloatBarrier
+\startlongtable
+\begin{deluxetable*}{>{\raggedright\arraybackslash}p{0.18\textwidth}>{\raggedright\arraybackslash}p{0.492\textwidth}>{\raggedright\arraybackslash}p{0.233\textwidth}}
+\tablecaption{\textbf{Claim-to-evidence provenance.} Paths are relative to the pinned revisions. Empirical intervals come from the indicated CSVs. R denotes result archives; F denotes separately versioned presentation code. Verification statuses describe the archived checks and earlier evidence audit, not new simulation.\label{tab:B3}}
+\tabletypesize{\small}
+\tablewidth{0pt}
+\tablehead{\colhead{\parbox[t]{0.18\textwidth}{\raggedright \textbf{Claim / asset}}} & \colhead{\parbox[t]{0.492\textwidth}{\raggedright \textbf{Source and filter}}} & \colhead{\parbox[t]{0.233\textwidth}{\raggedright \textbf{Verification}}}}
+\startdata
+Proposition~\ref{prop:rank}; Figure~\ref{fig:1}A/B & R7 \nolinkurl{CP7_MATH_DERIVATION.md}, \nolinkurl{CP7_VALIDITY_REVIEW.md}; R9 \nolinkurl{PROTOCOL_CP9.md} & Analytic proof and fixture; F1, no empirical data \\
+\S3.1 & R4/R7/R8 sources in \ref{sec:B.2} & Archived tests/logs \\
+Figure~\ref{fig:2}; \S3.2 & R9 \nolinkurl{cp9/results/fpr.csv}, \nolinkurl{paired.csv}, \nolinkurl{p-values.csv}; $N=50$ (4,997), auxiliary $N=25$ (5,000) & F2; per-survey recount and interval audit \\
+Figure~\ref{fig:3}A/B; \S4.1 & R10 \nolinkurl{cp10/results/a/power.csv}, \nolinkurl{paired.csv}, \nolinkurl{calibration.csv}, \nolinkurl{thresholds.json}; \nolinkurl{A-conditional-N50-k2-a250}, nominal/matched, $n=4$,997 & F3ab; summary and interval audit \\
+\S4.2 physical-forward & R10 \nolinkurl{cp10/results/a/power.csv}, \nolinkurl{physical-minus-conditional.csv}; physical N50, $\kappa =1$, onset 250 AU, $n=1$,999 & Separate ensemble; summary check \\
+Figure~\ref{fig:3}C & R10 \nolinkurl{cp10/results/b/scaling.csv}, \nolinkurl{scaling-paired.csv}; \texttt{B-scaling-N\char123 25,50,100\char125-k2-a250}, $n=3$,000 each & F3cd; rates/intervals checked; paired intervals archived \\
+Figure~\ref{fig:3}D & R10 \nolinkurl{cp10/results/a/onset-distribution.csv}, \nolinkurl{onset.csv}, \nolinkurl{power.csv}; \nolinkurl{A-conditional-N50-k2-a250}, all/rejected & F3cd; cohort counts and median recalculated \\
+Figure~\ref{fig:4}A & R11 \nolinkurl{cp11/results/fpr.csv}, \nolinkurl{failure-boundaries.csv}; P0 N50 S1/S2, $n=3$,000 each & F4; pointwise and simultaneous intervals checked separately \\
+Figure~\ref{fig:4}B & R11 \nolinkurl{CP11_SELECTION_MODEL_DERIVATION.md}, \nolinkurl{PROTOCOL_CP11.md} & F4; analytic schematic, not empirical P2 \\
+Figure~\ref{fig:4}C & R11 \nolinkurl{cp11/results/fpr.csv}, \nolinkurl{source-cohorts.txt}; P3 N50, $n=2$,997 per dose & F4; rates and pointwise intervals checked \\
+\S5.3; Table~\ref{tab:3} & R12 \nolinkurl{CP12_TNO_SOURCE_REGISTER.csv}, \nolinkurl{cp12/tno-field-receipts.json}, \nolinkurl{CP12_REAL_TNO_DATA_FEASIBILITY.md} & Field audit only; no real significance calculation \\
+\enddata
+\end{deluxetable*}

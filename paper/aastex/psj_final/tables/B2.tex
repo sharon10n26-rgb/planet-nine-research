@@ -1,0 +1,14 @@
+\begin{deluxetable*}{>{\raggedright\arraybackslash}p{0.199\textwidth}>{\raggedright\arraybackslash}p{0.322\textwidth}>{\raggedright\arraybackslash}p{0.38\textwidth}}[!t]
+\tablecaption{\textbf{Independent numerical verification.} Errors refer to the stated test fixtures or ensembles. Agreement does not establish validity for an arbitrary physical or observational population.\label{tab:B2}}
+\tabletypesize{\small}
+\tablewidth{0pt}
+\tablehead{\colhead{\parbox[t]{0.199\textwidth}{\raggedright \textbf{Check}}} & \colhead{\parbox[t]{0.322\textwidth}{\raggedright \textbf{Independent reference and observed result}}} & \colhead{\parbox[t]{0.38\textwidth}{\raggedright \textbf{Error addressed / scope}}}}
+\startdata
+CP4 planar reproduction & Two generators, 9,948 and 9,944 finite fits of 10,000 each; likelihood-ratio W means $2.03670 \pm  0.02057$ and $2.02216 \pm  0.02051$ (MC SE), KS distances 0.00813 and 0.00656 to $\chi ^{2}_{2}$ & Generator, likelihood and optimizer discrepancies; not 3D calibration \\
+CP7 E1--E3 geometry & Kepler identities, directed pole and inbound/outbound labels, apsis/invalid inputs; frozen planar Score difference $1.67 \times  10^{-16}$; proper-rotation Score $difference \le  1.33 \times  10^{-15}$ & Handedness, degeneracy, coplanar reduction and coordinate dependence; not footprint symmetry \\
+CP7 E4 derivatives & Independent normalizer and finite differences: gradient and Hessian $discrepancies \le  5.84 \times  10^{-11}$ and $5.33 \times  10^{-8}$; tolerances $2 \times  10^{-8}$ and $2 \times  10^{-6}$ & Probability normalization and derivative errors; not model identification \\
+CP7 E5 rank & Analytic ranks 0--3, Hermitian eigensolver, Penrose identities, direct full-rank solve; ambiguous cutoff rejected & Null-space and certification errors; truncated inverse is not exact for discarded positive modes \\
+CP7 E6--E7 scan & 32 shared-vector enumerations, $discrepancy \le  1.78 \times  10^{-15}$; distinct reference frequencies under independent threshold flips; add-one and tie checks; fair-marginal counterexample $p=0.03125$ & Scan coupling, tail counting and misuse of marginal fairness; toy fixtures only \\
+CP8 physical preflight & $12 \times  131$,072 null objects and 16,384 alternative probe objects; physical $error \le  1.14 \times  10^{-13}$ (tolerance $5 \times  10^{-12}$); all 12 reflection masks/selected indices unchanged; inbound-only mask differs at 1,242 positions; 32/32 valid smoke trials at each $N=25$/50, $B=99$ & State propagation, selection and integration of the scan; smoke results are not confirmatory FPR \\
+\enddata
+\end{deluxetable*}

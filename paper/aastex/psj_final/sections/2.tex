@@ -1,0 +1,147 @@
+\section{Statistical Model and Conditional Global Calibration}\label{sec:2}
+
+\subsection{Mirror Geometry and Conditional Likelihood}\label{sec:2.1}
+
+Following \hyperlink{cite.sct26}{SCT26} (\S\S2--3), we work in a right-handed heliocentric inertial frame. For a TNO discovered with instantaneous heliocentric position \textbf{r} and velocity \textbf{v}, define the unit radial vector $u = \hat{r}$ = \textbf{r}/|\textbf{r}|, the directed unit orbital pole $\hat{J}$ = (\textbf{r} $\times$ \textbf{v})/|\textbf{r} $\times$ \textbf{v}|, and the in-plane transverse unit vector $t = \hat{J} \times  u$. The triad (u, t, $\hat{J}$) is right-handed and orthonormal, avoiding ascending-node coordinate singularities for low-inclination, prograde, or retrograde orbits.
+
+For a bound Keplerian orbit with semimajor axis a, eccentricity $e >  0$, and semi-latus rectum $p = a$(1 $-$ $e^{2}$), the heliocentric distance r and radial velocity $v_{r}$ satisfy
+
+\[
+\begin{aligned}r &= \frac{p}{1+e\cos\nu},\\ v_r &= \sqrt{\mu_\odot/p}\cdot e\sin\nu,\end{aligned}
+\]
+
+where $\nu$ is the true anomaly measured from perihelion around $\hat{J}$. Conditioning on the discovery geometry $G_i=(\hat r_i,r_i,a_i,e_i,\hat J_i)$ fixes |$\nu _{i}$| = $\phi _{i}$ $\in$ [0, $\pi$] via (\hyperlink{cite.sct26}{SCT26}, Eq.~6)
+
+\[
+\cos\phi_i = \frac{p_i/r_i-1}{e_i},
+\]
+
+leaving two admissible Keplerian states, $\nu _{i} = \pm \phi _{i}$. Rotating $u_{i}$ by $-$$\nu _{i}$ within the orbital plane gives the two mirror perihelion unit vectors (\hyperlink{cite.sct26}{SCT26}, Eq.~19):
+
+\[
+\begin{gathered}\hat e_{i,\pm}=u_i\cos\phi_i\pm t_i\sin\phi_i,\\ \text{with }\nu(\hat e_{i,\pm})=\mp\phi_i.\end{gathered}
+\]
+
+For $0 <  \phi _{i} <  \pi$, the positive branch $\hat{e}_{i,+}$ is the inbound solution ($\nu _{i} = - \phi _{i}$, $v_{r} <  0$) and $\hat{e}_{i,-}$ is the outbound solution ($\nu _{i} = +\phi _{i}$, $v_{r} >  0$). Both branches have identical tangential speed and equal steady-state Keplerian phase-space weight because dt/d$\nu$ $\propto$ $(1 + e \cos  \nu )^{-2}$ is even in $\nu$ (\hyperlink{cite.sct26}{SCT26}, Eq.~8). Decomposing the mirror pair into orthogonal midpoint and half-difference vectors,
+
+\[
+\begin{gathered} m_i=u_i\cos\phi_i,\quad x_i=(\hat e_{i,+}-\hat e_{i,-})/2=t_i\sin\phi_i,\\m_i\cdot x_i=0,\end{gathered}
+\]
+
+expresses the observed perihelion direction as $\hat e_{i,s_i}=m_i+s_i x_i$ with binary branch sign $s_i\in\{-1,+1\}$. At exact perihelion ($\phi _{i} = 0$) or aphelion ($\phi _{i} = \pi$), the branches coalesce ($x_{i} = 0$); such degenerate objects carry no directional information, are assigned $s_{i} = 0$, and are excluded from the active sign-flip group. Half-angle endpoint formulas and numerical policies for near-circular orbits are detailed in Appendix~\ref{sec:A}.
+
+Under \hyperlink{cite.sct26}{SCT26}'s separable steady-state population model $F(E,J,\hat e,\hat J)=g(E,J,\hat J)\,f(\hat e\mid\hat J)$ with an in-plane von Mises--Fisher weight f($\hat{e}$ | $\hat{J}$) $\propto$ $\exp(\kappa\hat k\cdot\hat e)\,\delta(\hat e\cdot\hat J)$ (\hyperlink{cite.sct26}{SCT26}, Eqs. 17 and 22), any sky-position and distance selection factor $w(\mathbf r_i)$ and orientation-free factor g($E_{i}$, $J_{i}$, $\hat{J}_{i}$) common to both branches cancel upon conditioning on $G_{i}$. Defining the unconstrained natural parameter $\theta=\kappa\hat k\in\mathbb{R}^3$ and writing $z_{i} = \theta ^{\mathsf{T}}$ $x_{i}$, the midpoint term exp($\theta  \cdot  m_{i}$) likewise cancels between numerator and normalizer $Z_i=2\exp(\theta\cdot m_i)\cosh(z_i)$, yielding the conditional branch probability
+
+\[
+P_\theta(s_i\mid G_i)=\frac{\exp(s_i z_i)}{2\cosh(z_i)}.
+\]
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/figure1.pdf}
+\caption{Mirror-orbit geometry and synchronized randomization. (A) The observed direction u and directed pole $\hat{J}$ define $t = \hat{J} \times  u$. At $\phi  = 40{}^\circ$, $\hat{e}$$\pm$ = $m \pm  x$ are the inbound (+) and outbound ($-$) unit perihelion directions. The half-difference x is translated parallel to u for legibility. (B) Each replicate applies one uniformly drawn sign flip to the entire observed vector. Sorting objects by decreasing semimajor axis makes every eligible cut a prefix of the same transformed vector. Higher cuts retain no more objects. The replicate statistic $T_{b}$ is the largest Score across cuts with at least ten objects.\label{fig:1}}
+\end{figure*}
+
+\subsection{Natural-Parameter Score Statistic}\label{sec:2.2}
+
+In polar coordinates ($\kappa$, $\hat{k}$), the null hypothesis $\kappa  = 0$ lies on a parameter boundary where the clustering direction $\hat{k}$ is unidentifiable (\hyperlink{cite.davies}{Davies 1987}). Parameterizing by $\theta=\kappa\hat k\in\mathbb{R}^3$ places $H_0:\theta=0$ in the interior of $\mathbb{R} ^{3}$, where the conditional log-likelihood is smooth and concave. For n objects with non-degenerate mirror branches ($x_{i} \ne  0$),
+
+\[
+\ell(\theta)=\sum_i[s_i z_i-\ln(2\cosh z_i)],
+\]
+
+with exact score vector and Hessian
+
+\[
+\begin{aligned}\nabla\ell(\theta)&=\sum_i(s_i-\tanh z_i)x_i,\\\nabla^2\ell(\theta)&=-\sum_i\operatorname{sech}^2(z_i)x_i x_i^{\mathsf T}.\end{aligned}
+\]
+
+Evaluating at $\theta  = 0$ yields the null Score vector and Fisher information matrix:
+
+\[
+\begin{aligned}U&=\nabla\ell(0)=X^{\mathsf T}s=\sum_i s_i x_i,\\V&=-\nabla^2\ell(0)=X^{\mathsf T}X=\sum_i x_i x_i^{\mathsf T},\end{aligned}
+\]
+
+where the rows of the $n \times  3$ matrix X are $x_{i}^{\mathsf{T}}$. Under independent fair signs, $\operatorname{Cov}(U\mid G)=V$, so observed and expected information coincide at the null. Because real or synthetic TNO samples can be nearly coplanar or concentrated along restricted sky arcs, V may be rank-deficient; we therefore define the 3D conditional Score statistic using the Moore--Penrose pseudoinverse $V^{+}$:
+
+\[
+Q(G,s)=U^{\mathsf T}V^+ U.
+\]
+
+Three properties motivate Q for scan-aware inference:
+
+\begin{itemize}
+
+\item \textbf{Geometric invariance and 2D reduction:} Q is strictly invariant under proper 3D rotations $R \in  SO$(3). For strictly coplanar ecliptic orbits ($\hat{J} = +\hat{z}$), $x_{iz} = 0$, V has rank at most 2, and Q reduces identically to the 2D planar Score statistic.
+
+\item \textbf{Rank and local asymptotics:} Displacements in ker(X) leave the conditional likelihood unchanged, so $r_{\mathrm{eff}}=\operatorname{rank}(V)\in\{0,1,2,3\}$ counts the locally identifiable 3D clustering directions (with $Q = 0$ when $r_{\mathrm{eff}} = 0$). At a single fixed threshold with $r_{\mathrm{eff}} \ge  1$, Q converges asymptotically to $\chi ^{2}_{r_{\mathrm{eff}}}$ only under conditional central-limit conditions (including vanishing single-object leverage $\max_i x_i^{\mathsf T}V^+x_i\to0$). Finite-sample rank alone does not ensure $\chi ^{2}$ calibration, and a scanned maximum over multiple thresholds in general does not inherit a single-threshold $\chi ^{2}$ null distribution.
+
+\item \textbf{Sign-invariant information and relation to LRT:} Crucially, V and $V^{+}$ depend only on the fixed geometries X and are completely invariant to sign flips $s \to  g \cdot  s$. Rank certification therefore remains identical across every randomization draw, and nested $a_{\mathrm{min}}$ scans can be evaluated by suffix accumulation of U and V without iterative nonlinear optimization (numerical singular-value thresholds and guard-band rules are documented in Appendix~\ref{sec:A}). We adopt Q as our calibrated test statistic while noting that formal 3D large-sample likelihood-ratio test (LRT) calibration and size-matched LRT power remain open in this study (Section~\ref{sec:6.2}; 2D diagnostic budgets are archived in Appendix~\ref{sec:B}).
+
+\end{itemize}
+
+Physically, $V=\sum_i x_i x_i^{\mathsf T}$ shows that a TNO sample's sensitivity to 3D apsidal clustering depends not only on sample size N, but on the spatial orientation and magnitude of the mirror half-difference vectors fixed at discovery.
+
+\subsection{Null Symmetry and Selection Assumptions}\label{sec:2.3}
+
+Validating a finite-sample randomization test requires distinguishing the minimal group-level condition that guarantees Type I error control from the stronger physical assumptions used to justify it. Let C = (G, Z, $I_{\mathrm{sel}}$) denote the conditioning set of all candidate discovery geometries G, exogenous survey variables Z (pointing windows, distance cutoffs, exogenous down-sampling indices), and sample-inclusion indicators $I_{\mathrm{sel}}$. Let $G_{\mathrm{flip}}=\{-1,+1\}^d$ be the finite group of coordinate-wise sign flips acting on the d selected non-degenerate objects (holding $s_{i} = 0$ fixed).
+
+\textbf{Minimal group-level condition:} Under $H_{0}$, exact $G_{\mathrm{flip}}$ randomization control for any pre-specified scan statistic is guaranteed if the conditional distribution of the entire sign vector S = ($s_{1}$, ..., $s_{d}$) is invariant under every coordinate flip $g \in  G_{\mathrm{flip}}$:
+
+\[
+\begin{gathered}P(S=s\mid C,H_0)=P(S=g\cdot s\mid C,H_0)\\\text{for all }g\in G_{\mathrm{flip}}.\end{gathered}
+\]
+
+Because $G_{\mathrm{flip}}$ acts transitively on \{$-$1, +1\}\textasciicircum{}d, this invariance is equivalent to uniform weight $2^{-d}$ across all 2\textasciicircum{}d sign configurations (conditional i.i.d. Rademacher signs). In a steady-state synthetic null population (proof in Appendix~\ref{sec:A}), this condition holds whenever (1) conditional on arbitrary (possibly correlated) orbital parameters ($a_{i}$, $e_{i}$, $\hat{J}_{i}$), the unselected joint law of in-plane perihelion angles and mean anomalies ($\omega _{i}$, $M_{i}$) is invariant under each per-object Keplerian reflection ($\omega _{i}$, $M_{i}$) $\mapsto$ ($\omega _{i}$ + 2$\nu$\_i($M_{i}$), $-$$M_{i}$) (mod 2$\pi$), and (2) the joint discovery, tracking, and stability-filtering weight w(s, G, Z) is invariant under $G_{\mathrm{flip}}$.
+
+Two distinctions are critical for interpreting astronomical catalogs. First, \textbf{marginal fairness is not sufficient}: per-object symmetry P($s_{i} = +1$ | C, $H_{0}$) = 1/2 does not imply joint $G_{\mathrm{flip}}$ invariance if shared scheduling, follow-up, or systematic errors induce cross-object sign dependence (demonstrated in Section~\ref{sec:5.2}). Second, \textbf{phase-space separability (A1)} governs alternative-model interpretation and power rather than automatically invalidating null group invariance unless its violation breaks reflection symmetry under $H_{0}$. Table~\ref{tab:2} summarizes the hierarchy of mathematical and observational assumptions.
+
+\input{tables/2}
+
+\subsection{Full-Scan Randomization and Finite-Sample Validity}\label{sec:2.4}
+
+To detect clustering without knowing the physical onset semimajor axis $a_{\mathrm{onset}}$ a priori, we fix a candidate grid of lower cutoffs $A=\{a_{\min}^{(1)},\ldots,a_{\min}^{(M)}\}$ before inspecting any branch signs. In our frozen 3D experiments (Sections 3--5), A spans 200 to 440 AU in 10 AU increments ($M = 25$). At each $a_{\mathrm{min}} \in  A$, the nested subsample includes all selected objects with $a_{i} \ge  a_{\mathrm{min}}$, and $a_{\mathrm{min}}$ is eligible if at least $n_{\mathrm{min}} = 10$ objects qualify. Because $a_{i}$ is reflection-invariant, both the eligible threshold set $A_{\mathrm{elig}}(G)\subseteq A$ (with count $K=\lvert A_{\mathrm{elig}}(G)\rvert$) and the membership of every nested subset remain fixed across all sign flips. The scan statistic is
+
+\[
+T_{\max}(G,S)=\max_{a_{\min}\in A_{\mathrm{elig}}(G)} Q_{a_{\min}}(G,S).
+\]
+
+To calibrate $T_{\mathrm{max}}$ for the full look-elsewhere search, we apply synchronized full-scan randomization (\hyperlink{cite.rw05}{Romano \& Wolf 2005}; \hyperlink{cite.hemerik}{Hemerik \& Goeman 2018}; Figure~\ref{fig:1}B). For each replicate $b = 1$, ..., B, we draw one complete flip vector $g^{(b)}$ uniformly and independently from $G_{\mathrm{flip}}$ (allowing the identity element), form $S^{(b)}=g^{(b)}\cdot S$ (holding $s_{i} = 0$ fixed), evaluate $Q_{a_{\mathrm{min}}}$(G, $S^{(b)}$) across every threshold $a_{\mathrm{min}} \in  A_{\mathrm{elig}}$(G) using the exact same deterministic algorithm as on the observed data, and record $T_b=T_{\max}(G,S^{(b)})$. Synchronizing $S^{(b)}$ across all thresholds preserves the dependence structure induced by overlapping nested samples; flipping thresholds independently distorts the null distribution of $T_{\mathrm{max}}$ (verified by exact enumeration on a 5-object, 2-threshold test case in Appendix~\ref{sec:A}).
+
+\refstepcounter{proposition}\label{prop:rank}\textbf{Proposition \theproposition} \textbf{(Conditional Finite-Sample Type I Error Control):} Conditional on C = (G, Z, $I_{\mathrm{sel}}$), suppose that under $H_{0}$: (i) S satisfies joint $G_{\mathrm{flip}}$ invariance (Section~\ref{sec:2.3}); (ii) $A_{\mathrm{elig}}$(G) is flip-invariant, and the same prespecified statistic S' $\mapsto$ $T_{\mathrm{max}}$(G, S') and deterministic evaluation rule are applied identically to the observed and all transformed sign vectors; and (iii) $g^{(1)}$, ..., $g^{(B)}$ are drawn i.i.d. uniformly from $G_{\mathrm{flip}}$, independent of S. With $T_{0} = T_{\mathrm{max}}$(G, S), define the upper-tail Monte Carlo p-value including the observed statistic and ties (\hyperlink{cite.phipson}{Phipson \& Smyth 2010}; \hyperlink{cite.hemerik}{Hemerik \& Goeman 2018}, Theorem 2):
+
+\[
+p_{\mathrm{MC}}=\frac{1+\sum_{b=1}^B 1(T_b\ge T_0)}{B+1}.
+\]
+
+Then for every $\alpha$ $\in$ (0, 1),
+
+\[
+\Pr(p_{\mathrm{MC}}\le\alpha\mid C,H_0)\le\frac{\lfloor(B+1)\alpha\rfloor}{B+1}\le\alpha,
+\]
+
+and the same bound holds unconditionally over C.
+
+\emph{Proof sketch (full proof in Appendix~\ref{sec:A}):} Under joint $G_{\mathrm{flip}}$ invariance, (S, $g^{(1)} \cdot  S$, ..., $g^{(B)} \cdot  S$) are exchangeable on the group orbit, so ($T_{0}$, $T_{1}$, ..., $T_{B}$) are exchangeable. Breaking ties randomly would make the upper-tail rank of $T_{0}$ discrete uniform on \{1, ..., B + 1\}, yielding exact rejection probability $\lfloor(B+1)\alpha\rfloor/(B+1)$; counting all ties in the upper tail can only increase $p_{\mathrm{MC}}$, guaranteeing super-uniformity.
+
+Three practical constraints govern how Proposition~\ref{prop:rank} operates in our experiments. First, our large-scale 3D simulations use $B = 199$, yielding p-value steps of 0.005 so that (B + 1)$\alpha  = 10$ is exact at $\alpha  = 0.05$; however, $p_{\mathrm{MC}} \ge  0.005$ ($\approx$ $2.58\sigma$ one-sided) cannot resolve extreme discovery tails: resolving a one-sided $3\sigma$ tail ($p \approx  1.35 \times  10^{-3}$) requires at least $B \gtrsim  10^{3}$--$10^{4}$ draws, whereas a one-sided $5\sigma$ tail ($p \approx  2.87 \times  10^{-7}$) requires $B >  3.5 \times  10^{6}$ draws (or exact enumeration where computationally feasible). Second, exact ties---as well as our conservative floating-point tie rule (Appendix~\ref{sec:A})---can only raise $p_{\mathrm{MC}}$ and may therefore introduce conservatism relative to $\alpha$; any trial triggering a numerical rank-certification error is retained in the planned denominator rather than selectively discarding flips. Third, Proposition~\ref{prop:rank} controls the global intersection null ($\theta  = 0$ across all $a_{\mathrm{min}} \in  A$), not strong family-wise error over arbitrary localized alternatives.
+
+\subsection{Defined Baselines and Test Scope}\label{sec:2.5}
+
+To separate scan-induced distortion, local asymptotic error, and multiplicity conservatism in Sections 3 and 4, we evaluate the following benchmark and calibration procedures on identical synthetic data streams:
+
+\begin{itemize}
+
+\item \textbf{Global Score (Primary method):} Synchronized full-scan conditional randomization (Section~\ref{sec:2.4}, $B = 199$) of $T_{\mathrm{max}}$, rejecting at nominal $p_{\mathrm{MC}} \le  0.05$.
+
+\item \textbf{uncalibrated maxScore (Scan-distortion diagnostic):} Evaluates $Q_{a_{\mathrm{min}}}$ across $A_{\mathrm{elig}}$(G), picks $a^*=\operatorname*{arg\,max} Q_{a_{\min}}$, and naively applies the single-threshold asymptotic $\chi^2_{\operatorname{rank}(V_{a^*})}$ upper-tail p-value. (Internal Checkpoint 9 logs called this "naive maxScore"; we use "uncalibrated maxScore" here to avoid confusion with the unconditional naïve directional estimators in \hyperlink{cite.sct26}{SCT26} Appendices A--B.)
+
+\item \textbf{Bonferroni and Šidák:} Adjust the per-threshold local asymptotic $\chi ^{2}_{rank}$ p-values by the realized eligible threshold count $K=\lvert A_{\mathrm{elig}}(G)\rvert$. Given valid local p-values, Bonferroni controls Type I error under arbitrary dependence (though conservatively for nested scans), whereas Šidák assumes independence and serves purely as a descriptive benchmark; in finite samples, both inherit any local $\chi ^{2}$ approximation error.
+
+\item \textbf{Fixed 200 AU (Asymptotic and Conditional Randomization):} Single-threshold tests at $a_{\mathrm{min}} = 200$ AU using either local asymptotic $\chi ^{2}_{3}$ or single-threshold conditional randomization ($B = 199$), providing a diagnostic for local asymptotic approximation error.
+
+\item \textbf{Oracle 250 AU (Oracle benchmark in Section~\ref{sec:4}):} An idealized single-threshold reference benchmark fixed at the true injected onset $a_{\mathrm{onset}} = 250$ AU, unavailable in real observations where the physical onset is unknown.
+
+\end{itemize}
+
+Because nominal Bonferroni is severely conservative under nested scanning while uncalibrated maxScore is anti-conservative, raw nominal power comparisons conflate statistical efficiency with unequal Type I error rates. Section~\ref{sec:4.1} therefore reports both nominal power and \textbf{approximately size-targeted} power using empirical critical thresholds trained on an independent synthetic null ensemble. Unlike Global Score---which calibrates directly from the observed dataset under joint mirror symmetry---simulation-trained thresholds depend on the assumed synthetic generator and cannot be transferred directly to real TNO catalogs.

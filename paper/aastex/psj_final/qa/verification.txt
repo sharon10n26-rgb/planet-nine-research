@@ -1,0 +1,4 @@
+Word source verified: 10 section files, 8 tables, 281 source cells, 44 hyperlinks, 5 images.
+29 pages checked. All 5 figure numbers, 8 table numbers, 23 Appendix A equations, 24 bibliography entries and 44 DOCX hyperlinks verified.
+Clean rebuild PDF byte-identical.
+6b192c3352779ba7b8d9b8d7dd461f7b0395f4e6de708f49be7c07fde6f195a9  planet_nine_psj_twocol.pdf

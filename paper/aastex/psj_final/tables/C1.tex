@@ -1,0 +1,17 @@
+\begin{deluxetable*}{>{\raggedright\arraybackslash}p{0.146\textwidth}>{\raggedright\arraybackslash}p{0.178\textwidth}>{\raggedright\arraybackslash}p{0.211\textwidth}>{\raggedright\arraybackslash}p{0.182\textwidth}>{\raggedright\arraybackslash}p{0.168\textwidth}}[!t]
+\tablecaption{\textbf{Historical anomalies, investigation, and disposition. Classifications apply to individual issues; sources in \ref{sec:C.2}--\ref{sec:C.4} link to fixed Git commits (repository permissions apply).}\label{tab:C1}}
+\tabletypesize{\small}
+\tablewidth{0pt}
+\tablehead{\colhead{\parbox[t]{0.146\textwidth}{\raggedright \textbf{Checkpoint / issue}}} & \colhead{\parbox[t]{0.178\textwidth}{\raggedright \textbf{Original evidence}}} & \colhead{\parbox[t]{0.211\textwidth}{\raggedright \textbf{Follow-up investigation}}} & \colhead{\parbox[t]{0.182\textwidth}{\raggedright \textbf{Current status}}} & \colhead{\parbox[t]{0.168\textwidth}{\raggedright \textbf{Relevance to formal results}}}}
+\startdata
+CP3 / parameter recovery & 997 finite fits; KS $p = 0.001890$ & CP3D independent fitting and paired resampling; CP3b generator and new-stream checks & UNRESOLVED & Exploratory only; excluded \\
+CP4 / benchmark & Two new batches of 10,000 surveys & Both meet frozen acceptance criteria & SEPARATELY VERIFIED & Planar implementation support \\
+CP4 / JSON reporting & ndarray serialization TypeError & List conversion; saved-data summary; regression test & RESOLVED & Reporting only; fitted data unchanged \\
+CP4 / abnormal starts & 17 per group & 34 finite optima independently checked & SEPARATELY VERIFIED (exit cause open) & Acceptance unchanged \\
+CP5 / replay certification & One independent audit failure, survey 89 & Score-equation root polishing; original tolerance met & RESOLVED & Audit procedure only \\
+CP5 E3 / null calibration & Full-survey LRT 12/96; Score 9/96 & CP5D matched-path and fair-label diagnostics; CP5E archived LRT audit & UNRESOLVED & Exploratory only; excluded \\
+CP5D / grid transcription & Wrong grid printed in report & Source and CP5E preflight confirm actual grid & RESOLVED & No change to executed scan \\
+CP5E / planar Score & New frozen Score-only batch & 520/10,000; exact interval contains 5\% & SEPARATELY VERIFIED & Not LRT or 3D calibration \\
+CP5--CP6 / early design & Planar test grids and LRT budget & Later three-dimensional protocol and new cohorts & SUPERSEDED & No 3D LRT comparison established \\
+\enddata
+\end{deluxetable*}

@@ -1,0 +1,1049 @@
+
+$ pdflatex -no-shell-escape -halt-on-error -file-line-error -interaction=nonstopmode -jobname=planet_nine_psj_twocol main.tex
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+entering extended mode
+(./main.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(./aastex702.cls
+Document Class: aastex702 2025/05/09 Version 7.0.2/AAS markup document class
+ltxfront[2022/06/05 4.2f frontmatter package (AO,DPC,MD)]
+ltxgrid[2022/06/05 4.2f page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+(/usr/share/texlive/texmf-dist/tex/latex/textcase/textcase.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/latexsym.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/epsfig.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def))))
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/rotating.sty)
+(./vendor/ulem.sty) (/usr/share/texlive/texmf-dist/tex/latex/lineno/lineno.sty)
+) (/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/share/texmf/tex/latex/lm/lmodern.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/xurl/xurl.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty)
+(/usr/share/texmf/tex/latex/lm/t1lmr.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file planet_nine_psj_twocol.aux.
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+
+Package epstopdf Warning: Shell escape feature is not enabled.
+
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(./sections/abstract.tex (/usr/share/texmf/tex/latex/lm/ot1lmr.fd)
+(/usr/share/texmf/tex/latex/lm/omllmm.fd)
+(/usr/share/texmf/tex/latex/lm/omslmsy.fd)
+(/usr/share/texmf/tex/latex/lm/omxlmex.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/base/ulasy.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)) (./sections/1.tex
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/en
+c/dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share
+/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm
+-mathsy.enc}]
+
+LaTeX Warning: Reference `tab:1' on page 2 undefined on input line 11.
+
+(./tables/1.tex) (/usr/share/texmf/tex/latex/lm/ts1lmr.fd)) (./sections/2.tex
+[2{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}{/usr/share/texmf/fonts/enc/d
+vips/lm/lm-mathex.enc}] [3]
+
+LaTeX Warning: Reference `sec:A' on page 4 undefined on input line 31.
+
+(/usr/share/texmf/tex/latex/lm/ot1lmss.fd)
+
+LaTeX Warning: Reference `sec:A' on page 4 undefined on input line 79.
+
+
+LaTeX Warning: Reference `sec:6.2' on page 4 undefined on input line 79.
+
+
+LaTeX Warning: Reference `sec:B' on page 4 undefined on input line 79.
+
+[4]
+
+LaTeX Warning: Reference `sec:A' on page 5 undefined on input line 95.
+
+
+LaTeX Warning: Reference `sec:5.2' on page 5 undefined on input line 97.
+
+
+LaTeX Warning: Reference `tab:2' on page 5 undefined on input line 97.
+
+(./tables/2.tex
+
+LaTeX Warning: Reference `sec:5.2' on page 5 undefined on input line 13.
+
+
+LaTeX Warning: Reference `sec:A' on page 5 undefined on input line 13.
+
+
+LaTeX Warning: Reference `sec:5.3' on page 5 undefined on input line 13.
+
+
+LaTeX Warning: Reference `sec:5.2' on page 5 undefined on input line 13.
+
+
+LaTeX Warning: Reference `sec:A' on page 5 undefined on input line 13.
+
+
+LaTeX Warning: Reference `sec:5.3' on page 5 undefined on input line 13.
+
+) [5 <./figures/figure1.pdf>]
+
+LaTeX Warning: Reference `fig:1' on page 6 undefined on input line 109.
+
+
+LaTeX Warning: Reference `sec:A' on page 6 undefined on input line 109.
+
+
+LaTeX Warning: Reference `sec:2.3' on page 6 undefined on input line 111.
+
+[6]
+
+LaTeX Warning: Reference `sec:A' on page 7 undefined on input line 125.
+
+
+LaTeX Warning: Reference `prop:rank' on page 7 undefined on input line 127.
+
+
+LaTeX Warning: Reference `sec:A' on page 7 undefined on input line 127.
+
+
+LaTeX Warning: Reference `prop:rank' on page 7 undefined on input line 127.
+
+
+LaTeX Warning: Reference `sec:2.4' on page 7 undefined on input line 135.
+
+
+LaTeX Warning: Reference `sec:4' on page 7 undefined on input line 143.
+
+
+LaTeX Warning: Reference `sec:4.1' on page 7 undefined on input line 147.
+
+) (./sections/3.tex
+
+LaTeX Warning: Reference `sec:B' on page 7 undefined on input line 5.
+
+
+LaTeX Warning: Reference `sec:B' on page 7 undefined on input line 7.
+
+
+LaTeX Warning: Reference `sec:C' on page 7 undefined on input line 7.
+
+[7]
+
+LaTeX Warning: Reference `prop:rank' on page 8 undefined on input line 21.
+
+
+LaTeX Warning: Reference `fig:2' on page 8 undefined on input line 23.
+
+
+LaTeX Warning: Reference `fig:2' on page 8 undefined on input line 25.
+
+[8]) (./sections/4.tex
+
+LaTeX Warning: Reference `sec:3' on page 9 undefined on input line 3.
+
+
+LaTeX Warning: Reference `fig:3' on page 9 undefined on input line 9.
+
+
+LaTeX Warning: Reference `sec:3.2' on page 9 undefined on input line 9.
+
+[9 <./figures/figure2.pdf>]
+
+LaTeX Warning: Reference `fig:3' on page 10 undefined on input line 13.
+
+
+LaTeX Warning: Reference `sec:4.1' on page 10 undefined on input line 31.
+
+
+LaTeX Warning: Reference `fig:3' on page 10 undefined on input line 35.
+
+[10]
+
+LaTeX Warning: Reference `fig:3' on page 11 undefined on input line 43.
+
+[11 <./figures/figure3ab.pdf> <./figures/figure3cd.pdf>]) (./sections/5.tex
+
+LaTeX Warning: Reference `sec:2.1' on page 12 undefined on input line 7.
+
+
+LaTeX Warning: Reference `fig:4' on page 12 undefined on input line 13.
+
+
+LaTeX Warning: Reference `fig:4' on page 12 undefined on input line 15.
+
+[12]
+
+LaTeX Warning: Reference `prop:rank' on page 13 undefined on input line 29.
+
+
+LaTeX Warning: Reference `sec:2.3' on page 13 undefined on input line 29.
+
+
+LaTeX Warning: Reference `fig:4' on page 13 undefined on input line 37.
+
+
+LaTeX Warning: Reference `sec:B' on page 13 undefined on input line 37.
+
+
+LaTeX Warning: Reference `tab:3' on page 13 undefined on input line 47.
+
+[13] (./tables/3.tex
+
+LaTeX Warning: Reference `tab:2' on page 14 undefined on input line 12.
+
+
+LaTeX Warning: Reference `tab:2' on page 14 undefined on input line 12.
+
+)
+
+LaTeX Warning: Reference `tab:3' on page 14 undefined on input line 51.
+
+) (./sections/6.tex
+
+LaTeX Warning: Reference `sec:1.3' on page 14 undefined on input line 5.
+
+[14 <./figures/figure4.pdf>]
+
+LaTeX Warning: Reference `sec:3.2' on page 15 undefined on input line 7.
+
+
+LaTeX Warning: Reference `prop:rank' on page 15 undefined on input line 13.
+
+[15]
+
+LaTeX Warning: Reference `prop:rank' on page 16 undefined on input line 17.
+
+
+LaTeX Warning: Reference `tab:4' on page 16 undefined on input line 29.
+
+(./tables/4.tex)
+
+LaTeX Warning: Reference `sec:5.3' on page 16 undefined on input line 37.
+
+
+LaTeX Warning: Reference `sec:2.4' on page 16 undefined on input line 39.
+
+
+LaTeX Warning: Reference `sec:B' on page 16 undefined on input line 41.
+
+[16]) (./sections/A.tex
+
+LaTeX Warning: Reference `sec:2' on page 17 undefined on input line 3.
+
+
+LaTeX Warning: Reference `prop:rank' on page 17 undefined on input line 3.
+
+[17]
+
+LaTeX Warning: Reference `eq:A2' on page 18 undefined on input line 25.
+
+
+LaTeX Warning: Reference `sec:A.3' on page 18 undefined on input line 25.
+
+
+LaTeX Warning: Reference `eq:A4' on page 18 undefined on input line 37.
+
+
+LaTeX Warning: Reference `eq:A5' on page 18 undefined on input line 37.
+
+
+LaTeX Warning: Reference `sec:B' on page 18 undefined on input line 45.
+
+
+LaTeX Warning: Reference `eq:A9' on page 18 undefined on input line 67.
+
+[18]
+
+LaTeX Warning: Reference `eq:A9' on page 19 undefined on input line 85.
+
+
+LaTeX Warning: Reference `sec:B' on page 19 undefined on input line 97.
+
+
+LaTeX Warning: Reference `prop:rank' on page 19 undefined on input line 105.
+
+
+LaTeX Warning: Reference `sec:2.3' on page 19 undefined on input line 109.
+
+
+LaTeX Warning: Reference `eq:A16' on page 19 undefined on input line 115.
+
+
+LaTeX Warning: Reference `prop:rank' on page 19 undefined on input line 115.
+
+
+LaTeX Warning: Reference `eq:A16' on page 19 undefined on input line 117.
+
+
+LaTeX Warning: Reference `eq:A17' on page 19 undefined on input line 123.
+
+[19]
+
+LaTeX Warning: Reference `prop:rank' on page 20 undefined on input line 135.
+
+
+LaTeX Warning: Reference `eq:A16' on page 20 undefined on input line 135.
+
+
+LaTeX Warning: Reference `eq:A18' on page 20 undefined on input line 141.
+
+
+LaTeX Warning: Reference `prop:rank' on page 20 undefined on input line 151.
+
+
+LaTeX Warning: Reference `eq:A14' on page 20 undefined on input line 157.
+
+
+LaTeX Warning: Reference `sec:5.2' on page 20 undefined on input line 165.
+
+[20]
+
+LaTeX Warning: Reference `eq:A16' on page 21 undefined on input line 171.
+
+
+LaTeX Warning: Reference `sec:5.2' on page 21 undefined on input line 171.
+
+
+LaTeX Warning: Reference `eq:A14' on page 21 undefined on input line 173.
+
+) (./sections/B.tex
+
+LaTeX Warning: Reference `sec:3.2' on page 21 undefined on input line 7.
+
+
+LaTeX Warning: Reference `sec:B.5' on page 21 undefined on input line 7.
+
+
+LaTeX Warning: Reference `sec:2.4' on page 21 undefined on input line 9.
+
+
+LaTeX Warning: Reference `sec:B.4' on page 21 undefined on input line 9.
+
+(./tables/B1.tex) [21] (./tables/B2.tex)
+
+LaTeX Warning: Reference `sec:C' on page 22 undefined on input line 31.
+
+
+LaTeX Warning: Reference `sec:A' on page 22 undefined on input line 33.
+
+[22] [23]
+
+LaTeX Warning: Reference `fig:2' on page 24 undefined on input line 47.
+
+
+LaTeX Warning: Reference `fig:B1' on page 24 undefined on input line 47.
+
+
+LaTeX Warning: Reference `sec:2.5' on page 24 undefined on input line 49.
+
+[24 <./figures/figure_b1.pdf>]
+
+LaTeX Warning: Reference `sec:4' on page 25 undefined on input line 53.
+
+
+LaTeX Warning: Reference `fig:3' on page 25 undefined on input line 63.
+
+
+LaTeX Warning: Reference `sec:4.3' on page 25 undefined on input line 63.
+
+
+LaTeX Warning: Reference `fig:4' on page 25 undefined on input line 71.
+
+[25] (./tables/B3.tex
+
+LaTeX Warning: Reference `prop:rank' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:1' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `sec:B.2' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:2' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:3' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:3' on page 26 undefined on input line 20.
+
+(/usr/share/texmf/tex/latex/lm/t1lmtt.fd)
+
+LaTeX Warning: Reference `fig:3' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:4' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:4' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:4' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `tab:3' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `prop:rank' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:1' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `sec:B.2' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:2' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:3' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:3' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:3' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:4' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:4' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `fig:4' on page 26 undefined on input line 20.
+
+
+LaTeX Warning: Reference `tab:3' on page 26 undefined on input line 20.
+
+[26])
+
+LaTeX Warning: Reference `fig:3' on page 27 undefined on input line 79.
+
+
+LaTeX Warning: Reference `fig:4' on page 27 undefined on input line 79.
+
+
+LaTeX Warning: Reference `fig:1' on page 27 undefined on input line 79.
+
+
+LaTeX Warning: Reference `tab:B3' on page 27 undefined on input line 85.
+
+) (./sections/C.tex (./tables/C1.tex
+
+LaTeX Warning: Reference `sec:C.2' on page 27 undefined on input line 16.
+
+
+LaTeX Warning: Reference `sec:C.4' on page 27 undefined on input line 16.
+
+)
+
+LaTeX Warning: Reference `tab:C1' on page 27 undefined on input line 7.
+
+
+LaTeX Warning: Reference `sec:3.1' on page 27 undefined on input line 15.
+
+
+LaTeX Warning: Reference `sec:B.2' on page 27 undefined on input line 15.
+
+[27]
+
+LaTeX Warning: Reference `sec:B.1' on page 28 undefined on input line 29.
+
+
+LaTeX Warning: Reference `sec:B.6' on page 28 undefined on input line 29.
+
+[28]
+
+LaTeX Warning: Reference `sec:6.2' on page 29 undefined on input line 31.
+
+)
+
+Package natbib Warning: Citation `bb16' undefined on input line 37.
+
+
+Package natbib Warning: Citation `ber20' undefined on input line 37.
+
+
+Package natbib Warning: Citation `desy6' undefined on input line 37.
+
+
+Package natbib Warning: Citation `bb19' undefined on input line 37.
+
+
+Package natbib Warning: Citation `bb21' undefined on input line 37.
+
+
+Package natbib Warning: Citation `pan24' undefined on input line 37.
+
+
+Package natbib Warning: Citation `davies' undefined on input line 37.
+
+
+Package natbib Warning: Citation `gross' undefined on input line 37.
+
+
+Package natbib Warning: Citation `hemerik' undefined on input line 37.
+
+
+Package natbib Warning: Citation `holman' undefined on input line 37.
+
+
+Package natbib Warning: Citation `mm16' undefined on input line 37.
+
+
+Package natbib Warning: Citation `merritt' undefined on input line 37.
+
+
+Package natbib Warning: Citation `napier' undefined on input line 37.
+
+
+Package natbib Warning: Citation `phipson' undefined on input line 37.
+
+
+Package natbib Warning: Citation `pb25' undefined on input line 37.
+
+
+Package natbib Warning: Citation `rw05' undefined on input line 37.
+
+
+Package natbib Warning: Citation `rosen' undefined on input line 37.
+
+
+Package natbib Warning: Citation `shankman' undefined on input line 37.
+
+
+Package natbib Warning: Citation `sct25' undefined on input line 37.
+
+
+Package natbib Warning: Citation `meanplane' undefined on input line 37.
+
+
+Package natbib Warning: Citation `sct26' undefined on input line 37.
+
+
+Package natbib Warning: Citation `trujillo' undefined on input line 37.
+
+
+Package natbib Warning: Citation `zderic20' undefined on input line 37.
+
+
+Package natbib Warning: Citation `zm20' undefined on input line 37.
+
+No file planet_nine_psj_twocol.bbl.
+
+Package natbib Warning: There were undefined citations.
+
+[29] (./planet_nine_psj_twocol.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `planet_nine_psj_twocol.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+pdfTeX warning (dest): name{cite.merritt} has been referenced but does not exis
+t, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.holman} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.rosen} has been referenced but does not exist,
+ replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.hemerik} has been referenced but does not exis
+t, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.phipson} has been referenced but does not exis
+t, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.rw05} has been referenced but does not exist, 
+replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.gross} has been referenced but does not exist,
+ replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.davies} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.meanplane} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.pan24} has been referenced but does not exist,
+ replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.zderic20} has been referenced but does not exi
+st, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.zm20} has been referenced but does not exist, 
+replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.mm16} has been referenced but does not exist, 
+replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.napier} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.desy6} has been referenced but does not exist,
+ replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.ber20} has been referenced but does not exist,
+ replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.shankman} has been referenced but does not exi
+st, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.pb25} has been referenced but does not exist, 
+replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.sct25} has been referenced but does not exist,
+ replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.bb21} has been referenced but does not exist, 
+replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.bb19} has been referenced but does not exist, 
+replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.bb16} has been referenced but does not exist, 
+replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.trujillo} has been referenced but does not exi
+st, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{cite.sct26} has been referenced but does not exist,
+ replaced by a fixed one
+
+</usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/type
+1/public/lm/lmbx8.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx9.pfb></usr/s
+hare/texmf/fonts/type1/public/lm/lmcsc10.pfb></usr/share/texmf/fonts/type1/publ
+ic/lm/lmex10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi10.pfb></usr/share
+/texmf/fonts/type1/public/lm/lmmi5.pfb></usr/share/texmf/fonts/type1/public/lm/
+lmmi6.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi7.pfb></usr/share/texmf/f
+onts/type1/public/lm/lmmi9.pfb></usr/share/texmf/fonts/type1/public/lm/lmr10.pf
+b></usr/share/texmf/fonts/type1/public/lm/lmr5.pfb></usr/share/texmf/fonts/type
+1/public/lm/lmr6.pfb></usr/share/texmf/fonts/type1/public/lm/lmr7.pfb></usr/sha
+re/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm
+/lmr9.pfb></usr/share/texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/texmf/
+fonts/type1/public/lm/lmri8.pfb></usr/share/texmf/fonts/type1/public/lm/lmri9.p
+fb></usr/share/texmf/fonts/type1/public/lm/lmss8.pfb></usr/share/texmf/fonts/ty
+pe1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy5.pfb></us
+r/share/texmf/fonts/type1/public/lm/lmsy6.pfb></usr/share/texmf/fonts/type1/pub
+lic/lm/lmsy7.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy9.pfb></usr/share/
+texmf/fonts/type1/public/lm/lmtt9.pfb></usr/share/texlive/texmf-dist/fonts/type
+1/public/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/symbols/msbm10.pfb>
+Output written on planet_nine_psj_twocol.pdf (29 pages, 864155 bytes).
+Transcript written on planet_nine_psj_twocol.log.
+
+$ bibtex planet_nine_psj_twocol
+This is BibTeX, Version 0.99d (TeX Live 2025/dev/Debian)
+The top-level auxiliary file: planet_nine_psj_twocol.aux
+The style file: aasjournalv7.1.bst
+Database file #1: references.bib
+
+$ python3 qa/normalize_bbl.py planet_nine_psj_twocol.bbl
+
+$ pdflatex -no-shell-escape -halt-on-error -file-line-error -interaction=nonstopmode -jobname=planet_nine_psj_twocol main.tex
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+entering extended mode
+(./main.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(./aastex702.cls
+Document Class: aastex702 2025/05/09 Version 7.0.2/AAS markup document class
+ltxfront[2022/06/05 4.2f frontmatter package (AO,DPC,MD)]
+ltxgrid[2022/06/05 4.2f page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+(/usr/share/texlive/texmf-dist/tex/latex/textcase/textcase.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/latexsym.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/epsfig.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def))))
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/rotating.sty)
+(./vendor/ulem.sty) (/usr/share/texlive/texmf-dist/tex/latex/lineno/lineno.sty)
+) (/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/share/texmf/tex/latex/lm/lmodern.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/xurl/xurl.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty)
+(/usr/share/texmf/tex/latex/lm/t1lmr.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./planet_nine_psj_twocol.aux)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+
+Package epstopdf Warning: Shell escape feature is not enabled.
+
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(./planet_nine_psj_twocol.out) (./planet_nine_psj_twocol.out)
+(./sections/abstract.tex (/usr/share/texmf/tex/latex/lm/ot1lmr.fd)
+(/usr/share/texmf/tex/latex/lm/omllmm.fd)
+(/usr/share/texmf/tex/latex/lm/omslmsy.fd)
+(/usr/share/texmf/tex/latex/lm/omxlmex.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/base/ulasy.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)) (./sections/1.tex
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/en
+c/dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share
+/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm
+-mathsy.enc}] (./tables/1.tex) (/usr/share/texmf/tex/latex/lm/ts1lmr.fd))
+(./sections/2.tex [2{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}{/usr/share
+/texmf/fonts/enc/dvips/lm/lm-mathex.enc}] [3]
+(/usr/share/texmf/tex/latex/lm/ot1lmss.fd) [4] (./tables/2.tex) [5 <./figures/f
+igure1.pdf>] [6]) (./sections/3.tex [7] [8]) (./sections/4.tex [9 <./figures/fi
+gure2.pdf>] [10] [11 <./figures/figure3ab.pdf> <./figures/figure3cd.pdf>])
+(./sections/5.tex [12] [13] (./tables/3.tex)) (./sections/6.tex [14 <./figures/
+figure4.pdf>] [15] (./tables/4.tex) [16]) (./sections/A.tex [17] [18] [19]
+[20]) (./sections/B.tex (./tables/B1.tex) [21] (./tables/B2.tex) [22] [23]
+[24 <./figures/figure_b1.pdf>] [25] (./tables/B3.tex
+(/usr/share/texmf/tex/latex/lm/t1lmtt.fd) [26])) (./sections/C.tex
+(./tables/C1.tex) [27] [28])
+
+Package natbib Warning: Citation `bb16' undefined on input line 37.
+
+
+Package natbib Warning: Citation `ber20' undefined on input line 37.
+
+
+Package natbib Warning: Citation `desy6' undefined on input line 37.
+
+
+Package natbib Warning: Citation `bb19' undefined on input line 37.
+
+
+Package natbib Warning: Citation `bb21' undefined on input line 37.
+
+
+Package natbib Warning: Citation `pan24' undefined on input line 37.
+
+
+Package natbib Warning: Citation `davies' undefined on input line 37.
+
+
+Package natbib Warning: Citation `gross' undefined on input line 37.
+
+
+Package natbib Warning: Citation `hemerik' undefined on input line 37.
+
+
+Package natbib Warning: Citation `holman' undefined on input line 37.
+
+
+Package natbib Warning: Citation `mm16' undefined on input line 37.
+
+
+Package natbib Warning: Citation `merritt' undefined on input line 37.
+
+
+Package natbib Warning: Citation `napier' undefined on input line 37.
+
+
+Package natbib Warning: Citation `phipson' undefined on input line 37.
+
+
+Package natbib Warning: Citation `pb25' undefined on input line 37.
+
+
+Package natbib Warning: Citation `rw05' undefined on input line 37.
+
+
+Package natbib Warning: Citation `rosen' undefined on input line 37.
+
+
+Package natbib Warning: Citation `shankman' undefined on input line 37.
+
+
+Package natbib Warning: Citation `sct25' undefined on input line 37.
+
+
+Package natbib Warning: Citation `meanplane' undefined on input line 37.
+
+
+Package natbib Warning: Citation `sct26' undefined on input line 37.
+
+
+Package natbib Warning: Citation `trujillo' undefined on input line 37.
+
+
+Package natbib Warning: Citation `zderic20' undefined on input line 37.
+
+
+Package natbib Warning: Citation `zm20' undefined on input line 37.
+
+(./planet_nine_psj_twocol.bbl) [29]
+
+Package natbib Warning: There were undefined citations.
+
+(./planet_nine_psj_twocol.aux
+
+Package natbib Warning: Citation(s) may have changed.
+(natbib)                Rerun to get citations correct.
+
+) )</usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/t
+ype1/public/lm/lmbx8.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx9.pfb></us
+r/share/texmf/fonts/type1/public/lm/lmcsc10.pfb></usr/share/texmf/fonts/type1/p
+ublic/lm/lmex10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi10.pfb></usr/sh
+are/texmf/fonts/type1/public/lm/lmmi5.pfb></usr/share/texmf/fonts/type1/public/
+lm/lmmi6.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi7.pfb></usr/share/texm
+f/fonts/type1/public/lm/lmmi9.pfb></usr/share/texmf/fonts/type1/public/lm/lmr10
+.pfb></usr/share/texmf/fonts/type1/public/lm/lmr5.pfb></usr/share/texmf/fonts/t
+ype1/public/lm/lmr6.pfb></usr/share/texmf/fonts/type1/public/lm/lmr7.pfb></usr/
+share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/public
+/lm/lmr9.pfb></usr/share/texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/tex
+mf/fonts/type1/public/lm/lmri8.pfb></usr/share/texmf/fonts/type1/public/lm/lmri
+9.pfb></usr/share/texmf/fonts/type1/public/lm/lmss8.pfb></usr/share/texmf/fonts
+/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy5.pfb><
+/usr/share/texmf/fonts/type1/public/lm/lmsy6.pfb></usr/share/texmf/fonts/type1/
+public/lm/lmsy7.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy9.pfb></usr/sha
+re/texmf/fonts/type1/public/lm/lmtt9.pfb></usr/share/texlive/texmf-dist/fonts/t
+ype1/public/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/symbols/msbm10.pfb>
+Output written on planet_nine_psj_twocol.pdf (29 pages, 874966 bytes).
+Transcript written on planet_nine_psj_twocol.log.
+
+$ pdflatex -no-shell-escape -halt-on-error -file-line-error -interaction=nonstopmode -jobname=planet_nine_psj_twocol main.tex
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+entering extended mode
+(./main.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(./aastex702.cls
+Document Class: aastex702 2025/05/09 Version 7.0.2/AAS markup document class
+ltxfront[2022/06/05 4.2f frontmatter package (AO,DPC,MD)]
+ltxgrid[2022/06/05 4.2f page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+(/usr/share/texlive/texmf-dist/tex/latex/textcase/textcase.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/latexsym.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/epsfig.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def))))
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/rotating.sty)
+(./vendor/ulem.sty) (/usr/share/texlive/texmf-dist/tex/latex/lineno/lineno.sty)
+) (/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/share/texmf/tex/latex/lm/lmodern.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/xurl/xurl.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty)
+(/usr/share/texmf/tex/latex/lm/t1lmr.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./planet_nine_psj_twocol.aux)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+
+Package epstopdf Warning: Shell escape feature is not enabled.
+
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(./planet_nine_psj_twocol.out) (./planet_nine_psj_twocol.out)
+(./sections/abstract.tex (/usr/share/texmf/tex/latex/lm/ot1lmr.fd)
+(/usr/share/texmf/tex/latex/lm/omllmm.fd)
+(/usr/share/texmf/tex/latex/lm/omslmsy.fd)
+(/usr/share/texmf/tex/latex/lm/omxlmex.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/base/ulasy.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)) (./sections/1.tex
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/en
+c/dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share
+/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm
+-mathsy.enc}] (./tables/1.tex) (/usr/share/texmf/tex/latex/lm/ts1lmr.fd))
+(./sections/2.tex [2{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}{/usr/share
+/texmf/fonts/enc/dvips/lm/lm-mathex.enc}] [3]
+(/usr/share/texmf/tex/latex/lm/ot1lmss.fd) [4] (./tables/2.tex) [5 <./figures/f
+igure1.pdf>] [6]) (./sections/3.tex [7] [8]) (./sections/4.tex [9 <./figures/fi
+gure2.pdf>] [10] [11 <./figures/figure3ab.pdf> <./figures/figure3cd.pdf>])
+(./sections/5.tex [12] [13] (./tables/3.tex)) (./sections/6.tex [14 <./figures/
+figure4.pdf>] [15] (./tables/4.tex) [16]) (./sections/A.tex [17] [18] [19]
+[20]) (./sections/B.tex (./tables/B1.tex) [21] (./tables/B2.tex) [22] [23]
+[24 <./figures/figure_b1.pdf>] [25] (./tables/B3.tex
+(/usr/share/texmf/tex/latex/lm/t1lmtt.fd) [26])) (./sections/C.tex
+(./tables/C1.tex) [27] [28]) (./planet_nine_psj_twocol.bbl) [29]
+(./planet_nine_psj_twocol.aux) )</usr/share/texmf/fonts/type1/public/lm/lmbx10.
+pfb></usr/share/texmf/fonts/type1/public/lm/lmbx8.pfb></usr/share/texmf/fonts/t
+ype1/public/lm/lmbx9.pfb></usr/share/texmf/fonts/type1/public/lm/lmcsc10.pfb></
+usr/share/texmf/fonts/type1/public/lm/lmex10.pfb></usr/share/texmf/fonts/type1/
+public/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi5.pfb></usr/sh
+are/texmf/fonts/type1/public/lm/lmmi6.pfb></usr/share/texmf/fonts/type1/public/
+lm/lmmi7.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi9.pfb></usr/share/texm
+f/fonts/type1/public/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr5.
+pfb></usr/share/texmf/fonts/type1/public/lm/lmr6.pfb></usr/share/texmf/fonts/ty
+pe1/public/lm/lmr7.pfb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/s
+hare/texmf/fonts/type1/public/lm/lmr9.pfb></usr/share/texmf/fonts/type1/public/
+lm/lmri10.pfb></usr/share/texmf/fonts/type1/public/lm/lmri8.pfb></usr/share/tex
+mf/fonts/type1/public/lm/lmri9.pfb></usr/share/texmf/fonts/type1/public/lm/lmss
+8.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb></usr/share/texmf/font
+s/type1/public/lm/lmsy5.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy6.pfb><
+/usr/share/texmf/fonts/type1/public/lm/lmsy7.pfb></usr/share/texmf/fonts/type1/
+public/lm/lmsy9.pfb></usr/share/texmf/fonts/type1/public/lm/lmtt9.pfb></usr/sha
+re/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/shar
+e/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on planet_nine_psj_twocol.pdf (29 pages, 874966 bytes).
+Transcript written on planet_nine_psj_twocol.log.

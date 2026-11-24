@@ -1,0 +1,175 @@
+\section{Mathematical Proofs and Edge Cases}\label{sec:A}
+
+This appendix derives the identities used in Section~\ref{sec:2} and proves Proposition~\ref{prop:rank} under its stated conditions. \hyperlink{cite.sct26}{SCT26} provides the Keplerian geometry and conditional directional likelihood (Sections 2--3, Equations (5), (6), (8), and (17)--(25)). We specialize that framework to the natural-parameter Score and synchronized semimajor-axis scan, using established finite-group randomization theory (\hyperlink{cite.phipson}{Phipson \& Smyth 2010}; \hyperlink{cite.hemerik}{Hemerik \& Goeman 2018}).
+
+\subsection{Mirror Geometry and Degenerate Cases}\label{sec:A.1}
+
+For a bound noncircular Kepler ellipse, let $p = a$(1 $-$ $e^{2}$), $q = a$(1 $-$ e), and $r_{\mathrm{apo}} = a$(1 + e). Using the directed orbital pole $\hat{J}$, set $u = \hat{r}$ and $t = \hat{J} \times  u$. Since $\hat{J} \cdot  u = 0$ and both vectors have unit norm, (u, t, $\hat{J}$) is a right-handed orthonormal basis. The radius and radial velocity are
+
+\begin{equation}
+r=\frac{p}{1+e\cos\nu},\quad v_r=\sqrt{\mu_\odot/p}\, e\sin\nu.\label{eq:A1}
+\end{equation}
+
+For fixed G = (u, r, a, e, $\hat{J}$), cos $\phi$ = (p/r $-$ 1)/e determines $\phi$ $\in$ [0, $\pi$]. The admissible true anomalies are $\nu  = \pm \phi$. The perihelion direction is obtained by rotating u through $-$$\nu$ around $\hat{J}$, yielding
+
+\begin{equation}
+\begin{gathered}\hat e_\pm=u\cos\phi\pm t\sin\phi,\\\nu(\hat e_\pm)=\mp\phi.\end{gathered}\label{eq:A2}
+\end{equation}
+
+For $0 <  \phi  <  \pi$, the positive branch is inbound and the negative branch outbound. The transverse velocity $\sqrt{\mu_\odot/p}(1+e\cos\nu)$ and the absolute radial velocity agree between the branches. Both directions have unit norm, lie in the orbital plane, and satisfy $\hat{e}_{\pm} \cdot  u = \cos$ $\phi$. Under uniform mean anomaly, the time weight dt/d$\nu$ is even in $\nu$; equivalently, the two interior solutions have equal |dt/dr|. This equality concerns phase weighting, not arbitrary directional or discovery preferences.
+
+\begin{equation}
+m=u\cos\phi,\quad x=t\sin\phi,\quad\hat e_s=m+sx,\label{eq:A3}
+\end{equation}
+
+where $s\in\{-1,+1\}$, $m \cdot  x = 0$, and $\lvert m\rvert^2+\lvert x\rvert^2=1$. For strictly coplanar, zero-inclination prograde ecliptic orbits ($\hat{J} = +\hat{z}$), u = (cos $\lambda$, sin $\lambda$, 0) and t = ($-$sin $\lambda$, cos $\lambda$, 0), so Equation~\eqref{eq:A2} reduces to the planar longitudes $\lambda  \pm  \phi$. Reversing the directed pole exchanges the branch labels; it is not the fixed-pole reflection used in Section~\ref{sec:A.3}.
+
+Near an apsis, the following identities provide a stable alternative to evaluating arccos directly:
+
+\begin{equation}
+1-\cos\phi=\frac{(1+e)(r-q)}{er},\label{eq:A4}
+\end{equation}
+
+\begin{equation}
+1+\cos\phi=\frac{(1-e)(r_{\mathrm{apo}}-r)}{er}.\label{eq:A5}
+\end{equation}
+
+Let A = $\sqrt{(1+e)(r-q)}$, D = $\sqrt{(1-e)(r-r_{\mathrm{apo}})}$, and H = $\sqrt{A^2+D^2}$. Equations~\eqref{eq:A4}--\eqref{eq:A5} imply $H^2=2er$, so $\sin(\phi/2)=A/H$ and $\cos(\phi/2)=D/H$. Computing the normalized half-angle components first gives
+
+\begin{equation}
+\sin\phi=2(A/H)(D/H),\quad\cos\phi=(D/H)^2-(A/H)^2.\label{eq:A6}
+\end{equation}
+
+At $r = q$ or $r = r_{\mathrm{apo}}$ the two directions coalesce into u or $-$u, respectively. In either case $x = 0$. The observed direction has probability one under the two-point conditional model, and the unobservable branch is represented by $s = 0$ and held fixed under randomization. Retaining two artificial labels instead changes the log-likelihood only by a parameter-independent constant; its derivatives and likelihood differences are unchanged. An exactly circular orbit has no defined perihelion and is outside this construction.
+
+Near-circular orbits can also be numerically uncertifiable. Only rounding-scale inconsistencies in the radius and frame directions may be corrected; otherwise, inadmissible or uncertifiable inputs are rejected. Appendix~\ref{sec:B} specifies the fixed tolerances, certification policy, and numerical verification. These rules do not model observational orbital uncertainty.
+
+\subsection{Natural-Parameter Score and Information Matrix}\label{sec:A.2}
+
+Write $\theta=\kappa\hat k\in\mathbb{R}^3$. On the unit circle perpendicular to $\hat{J}$, the normalized angular density corresponding to the weight in \hyperlink{cite.sct26}{SCT26} Equation (22) is $\exp(\theta^{\mathsf T}\hat e)/[2\pi I_0(\lvert\Pi_J\theta\rvert)]$, where $\Pi_J=I-\hat J\hat J^{\mathsf T}$ and $I_{0}$ is the modified Bessel function. This follows by integrating exp(|$\Pi _{J}$ $\theta$| cos $\psi$) over the circle. This normalization is not the spherical von Mises--Fisher normalization. In particular, \hyperlink{cite.sct26}{SCT26}'s forward generator samples $\hat{e}$ on the sphere and then $\hat{J}$ uniformly on its perpendicular circle. Under the tilted joint orthonormal-frame measure proportional to exp($\theta ^{\mathsf{T}}$$\hat{e}$), the marginal pole weight is proportional to $I_{0}$(|$\Pi _{J}$ $\theta$|). Sampling a uniform pole first and then a tilted in-plane direction generally changes this joint law for $\theta  \ne  0$, although the fixed-plane conditional density is the same.
+
+The plane normalizer and every branch-common phase or selection factor cancel in the conditional two-point probability. With $z = \theta ^{\mathsf{T}}$x, its remaining normalizer and probability are
+
+\begin{equation}
+\begin{aligned}Z&=\exp[\theta^{\mathsf T}(m+x)]+\exp[\theta^{\mathsf T}(m-x)]\\&=2\exp(\theta^{\mathsf T}m)\cosh z,\end{aligned}\label{eq:A7}
+\end{equation}
+
+\begin{equation}
+P_\theta(s\mid G)=\frac{\exp(sz)}{2\cosh z}.\label{eq:A8}
+\end{equation}
+
+For conditionally independent non-degenerate signs, the joint log-likelihood is
+
+\begin{equation}
+\ell(\theta)=\sum_i[s_i z_i-\ln(2\cosh z_i)].\label{eq:A9}
+\end{equation}
+
+Under dependence, the same sum can be used as a composite criterion but is not automatically the true joint log-likelihood. Differentiating Equation~\eqref{eq:A9}, using d ln(2 cosh z)/$dz = \tanh$ z and d tanh z/$dz = \operatorname{sech}^{2}$ z, yields
+
+\begin{equation}
+\nabla\ell(\theta)=\sum_i(s_i-\tanh z_i)x_i,\label{eq:A10}
+\end{equation}
+
+\begin{equation}
+\nabla^2\ell(\theta)=-\sum_i\operatorname{sech}^2(z_i)x_i x_i^{\mathsf T}.\label{eq:A11}
+\end{equation}
+
+The Hessian is negative semidefinite. The null $\theta  = 0$ is an interior point of the natural-parameter space, even though $\hat{k}$ is unidentifiable there. With X having rows $x_{i}^{\mathsf{T}}$, the null score and information are
+
+\begin{equation}
+U=X^{\mathsf T}s,\quad V=X^{\mathsf T}X.\label{eq:A12}
+\end{equation}
+
+Under independent fair signs conditional on G, E(U | G) = 0 and $\operatorname{Cov}(U\mid G)=X^{\mathsf T}I_n X=V$. Under a different joint sign law with conditional covariance $\sum _{s}$, the covariance is instead $X^{\mathsf T}\Sigma_s X$. Thus the Hessian alone does not establish the correct null covariance under arbitrary dependence.
+
+Because $h^{\mathsf T} Vh=\lvert Xh\rvert^2$, $\ker(V)=\ker(X)$. Adding any vector in this null space to $\theta$ leaves Equation~\eqref{eq:A9} unchanged. Let $X=LDR^{\mathsf T}$ be a thin singular-value decomposition and let $I_{+}$ index its strictly positive singular values. Substituting $U=RD L^{\mathsf T}s$ into the quadratic form gives
+
+\begin{equation}
+V^+=R_{I_+}D_{I_+}^{-2}R_{I_+}^{\mathsf T},\label{eq:A13}
+\end{equation}
+
+\begin{equation}
+Q=U^{\mathsf T}V^+U=\lvert L_{I_+}^{\mathsf T}s\rvert^2.\label{eq:A14}
+\end{equation}
+
+The exact rank $r_{\mathrm{eff}} = rank$(V) is 0, 1, 2, or 3: respectively no identifiable direction, one identifiable axis, an identifiable plane, or all three natural-parameter directions. At rank zero $Q = 0$, and a scan whose every eligible score is zero gives $p = 1$. For a proper rotation $O \in  SO$(3), X transforms to $XO^{\mathsf{T}}$, U to OU, V to $OVO^{\mathsf{T}}$, and $V^{+}$ to $OV^{+}$$O^{\mathsf{T}}$, leaving Q unchanged. For strictly coplanar ecliptic orbits, $V = V_{2D}$ $\oplus$ 0 and $V^{+} = V_{2D}^{+}$ $\oplus$ 0, recovering the planar statistic.
+
+The implemented inverse retains only certified spectral modes of V. Truncation of a mathematically positive mode gives a numerical approximation rather than the exact Moore--Penrose inverse. The prespecified spectral cutoff and guard band depend only on geometry, so rank certification and retained modes are unchanged under sign flips. Ambiguous ranks are not silently reassigned (see Appendix~\ref{sec:B} for numerical settings and verification).
+
+For a sequence of fixed-threshold problems of constant exact rank $r_{\mathrm{eff}} \ge  1$, let $L_{I_{+}}$ denote the retained exact left singular vectors. Under independent fair signs the vector $L_{I_{+}}^{\mathsf{T}}$s has zero mean and identity covariance. The squared norm of its i-th coefficient vector is $x_{i}^{\mathsf{T}}$$V^{+}$$x_{i}$. If $\max_i x_i^{\mathsf T}V^+x_i\to0$, the bounded Rademacher summands satisfy the multivariate Lindeberg condition (by the Cramér--Wold device). Hence
+
+\begin{equation}
+L_{I_+}^{\mathsf T}s\Rightarrow N(0,I_{r_{\mathrm{eff}}}),\quad Q\Rightarrow\chi^2_{r_{\mathrm{eff}}}.\label{eq:A15}
+\end{equation}
+
+This is a local asymptotic reference, not a finite-sample consequence of rank alone. It does not apply automatically to the maximum over overlapping thresholds. Proposition~\ref{prop:rank} requires neither this approximation nor correct specification of an alternative likelihood.
+
+\subsection{Full-Scan Conditional Randomization Validity}\label{sec:A.3}
+
+Let C = (G, Z, $I_{\mathrm{sel}}$) be as defined in Section~\ref{sec:2.3}. Conditional on C, the d selected non-degenerate objects have a sign vector $S\in\{-1,+1\}^d$; the remaining coalescent coordinates are fixed at zero. The full group $G_{\mathrm{flip}}=\{-1,+1\}^d$ acts by componentwise multiplication. The joint null invariance condition is
+
+\begin{equation}
+\begin{gathered}P(S=s\mid C,H_0)=P(S=g\cdot s\mid C,H_0)\\\text{for all }g\in G_{\mathrm{flip}}.\end{gathered}\label{eq:A16}
+\end{equation}
+
+For any two active sign vectors s and $s\prime$, there is a unique group element $g = s\prime  \cdot  s$ mapping one to the other. Thus Equation~\eqref{eq:A16} is equivalent to the uniform law on all 2\textasciicircum{}d configurations, or conditional independent fair signs. This is a sufficient distributional condition for the general rank guarantee of Proposition~\ref{prop:rank}, not a claim that invariance is necessary for every particular statistic to have level $\alpha$.
+
+A sufficient physical route to Equation~\eqref{eq:A16} uses the unselected joint angular law at fixed orbital parameters and exogenous survey variables. In each orbital plane, write $\omega _{i}$ for the perihelion angle, $M_{i}$ for the mean anomaly, and $\nu _{i}$($M_{i}$) for the true anomaly. Consider the coordinate reflection
+
+\begin{equation}
+\begin{gathered}(\omega_i,M_i)\mapsto(\omega_i+2\nu_i(M_i),-M_i)\\(\bmod 2\pi).\end{gathered}\label{eq:A17}
+\end{equation}
+
+The elliptic Kepler equation implies $\nu _{i}$($-$$M_{i}$) = $-$$\nu _{i}$($M_{i}$) modulo 2$\pi$. Equation~\eqref{eq:A17} preserves $r_{i}$, the observed radial angle $\omega _{i}$ + $\nu _{i}$($M_{i}$), and the directed pole, while reversing the radial velocity. Applying it twice gives the identity. It preserves the uniform angular product measure because it is a translation in $\omega _{i}$ at each $M_{i}$ followed by a reflection of $M_{i}$. More generally, it suffices that the complete conditional angular law be invariant under every such coordinate reflection; orbital parameters may be correlated. Because the conditioning geometry is unchanged, the induced unselected sign law is invariant.
+
+If the joint weight for the selected index set and its discovery, tracking, and filtering decisions satisfies $w(g\cdot s,G,Z)=w(s,G,Z)$, conditioning on selection multiplies each sign probability by the same weight and then renormalizes. At any conditioning configuration with positive selection probability, the selected joint law is therefore also invariant. A sufficient case is a fixed position-and-distance footprint with branch-independent subsampling. Neither marginal equality of detection efficiencies nor unconditional orbital isotropy alone proves the required joint conditional law.
+
+For the declared candidate grid A, define J($a_{0}$) = \{i : $a_{i} \ge  a_{0}$\} among selected objects and $A_{\mathrm{elig}}$(G) = \{$a_{0} \in  A$ : |J($a_{0}$)| $\ge$ $n_{\mathrm{min}}$\}. Membership and eligibility are fixed by the conditioned geometry, including any coalescent objects counted by the sample-size rule. When at least one threshold is eligible, define the single deterministic map
+
+\begin{equation}
+T(G,s)=\max_{a_0\in A_{\mathrm{elig}}(G)} Q_{a_0}(G,s).\label{eq:A18}
+\end{equation}
+
+Each randomization uses one complete sign vector throughout the scan, preserving the dependence between overlapping subsets. The required invariance is that the eligibility and evaluation rules do not depend on whether an input is observed or randomized; T(G,$g \cdot  s$) need not equal T(G,s). Independently flipping signs at each threshold generally produces a different null reference.
+
+Proof of Proposition~\ref{prop:rank}. Conditional on C under Equation~\eqref{eq:A16}, S is uniform on the active sign cube. Let $g^{(1)}$, \ldots{}, $g^{(B)}$ be independent uniform group elements, independent of S, with the identity allowed. For any fixed complete active vectors $s_{0}$, \ldots{}, $s_{B}$, the event $S = s_{0}$ and $g^{(b)} \cdot  S = s_{b}$ for every b has probability
+
+\begin{equation}
+\begin{aligned}&2^{-d}\prod_{b=1}^B P(g^{(b)}=s_b\cdot s_0\mid C,S=s_0)\\&\qquad =2^{-d(B+1)}.\end{aligned}\label{eq:A19}
+\end{equation}
+
+Therefore the observed and randomized vectors are independent uniform draws conditional on C, and their statistics $T_{0}$, \ldots{}, $T_{B}$ are exchangeable under the common deterministic map~\eqref{eq:A18}. Breaking equal statistics with independent continuous auxiliary variables makes the descending rank $R_{0}$ of $T_{0}$ uniform on \{1, \ldots{}, B + 1\}. Counting all ties in the upper tail instead gives the conservative rank $1+\sum_b 1(T_b\ge T_0)$, which is at least $R_{0}$. Thus
+
+\begin{equation}
+p_{\mathrm{MC}}=\frac{1+\sum_{b=1}^B 1(T_b\ge T_0)}{B+1},\label{eq:A20}
+\end{equation}
+
+\begin{equation}
+P(p_{\mathrm{MC}}\le\alpha\mid C,H_0)\le\frac{\lfloor(B+1)\alpha\rfloor}{B+1}\le\alpha.\label{eq:A21}
+\end{equation}
+
+Averaging over C gives the unconditional bound for the defined test. This proves Proposition~\ref{prop:rank}. For full enumeration the analogous exact p-value is the fraction of group elements with T(G,$g \cdot  S$) $\ge$ T(G,S). The Monte Carlo result is an application of the general finite-group theory of Hemerik \& Goeman (\hyperlink{cite.hemerik}{2018}), rather than a new general randomization theorem.
+
+With $B = 199$, the p-value resolution is 1/$200 = 0.005$; at $\alpha  = 0.05$ the maximum rejecting rank is 10. Ties can make the rejection probability smaller than the nominal level. The absolute numerical tie tolerance $5 \times  10^{-9}$ adds near-equal lower statistics to the upper-tail count, never removing any value already in that tail. This is conservative relative to the exact ordering of the same finite-valued, consistently computed numerical statistic, not a bound on its floating-point error. The proof presumes a well-defined statistic on the full group orbit. No-eligible-threshold or uncertifiable-rank cases must be handled by a prespecified sign-invariant rule, or by an explicitly defined non-rejection rule rather than selective deletion of failed transformations. The guarantee concerns the global intersection null; it gives neither strong family-wise control under arbitrary localized alternatives nor confidence coverage for the winning threshold.
+
+\subsection{Counterexamples and Validity Boundaries}\label{sec:A.4}
+
+Marginal fairness is insufficient. The following fixed-threshold toy example tests the joint group-invariance premise; it is not a production scan with $n_{\mathrm{min}} = 10$. For six non-degenerate objects, let $S_{i} = H$ for every i, where H is one fair Rademacher variable, and take $x_{i}$ = (1/2, 0, 0). Every coordinate is individually fair, but flipping one coordinate maps either supported vector outside the true support. Equation~\eqref{eq:A14} reduces to
+
+\begin{equation}
+Q=\biggl(\sum_{i=1}^6 S_i\biggr)^2/6.\label{eq:A22}
+\end{equation}
+
+Under the true law, $Q = 6$ with probability one. Exactly two of the 64 full-group sign configurations attain 6, so the incorrectly applied exact independent-coordinate randomization gives $p = 2$/$64 = 0.03125$ on both supported vectors. Its rejection probability at $\alpha  = 0.05$ is one. This is an analytic finite-group counterexample, not a simulated false-positive rate.
+
+The direction-structured shared-factor construction of Section~\ref{sec:5.2} extends this example. Conditional on geometry, let H be fair, let $h_{i}$ $\in$ \{$-$1,+1\} be fixed directional alignments, and let $Z_{i}$ $\in$ \{$-$1,+1\} be mutually independent innovations with E($Z_{i}$ | G) = $\rho$, independent of H. For $S_i=Hh_i Z_i$,
+
+\begin{equation}
+\begin{gathered}E(S_i\mid G)=0,\\E(S_i S_j\mid G)=\rho^2 h_i h_j\quad(i\ne j).\end{gathered}\label{eq:A23}
+\end{equation}
+
+For $\rho  >  0$ and at least two active signs, a single coordinate reflection reverses a nonzero cross-moment, contradicting Equation~\eqref{eq:A16}. The aligned cross-moment is $\rho ^{2}$, not a universal correlation of unaligned signs or a measured property of actual surveys. At $\rho  = 0$ the conditional full-group law is uniform; at $\rho  = 1$ the aligned signs share a single factor. The empirical rejection rates for this construction are reported in Section~\ref{sec:5.2} and are not part of the proof.
+
+A separate exact-enumeration toy example illustrates why synchronized scanning matters, using a deliberately smaller eligibility count than the production scan. Take five design rows $x_{1} = x_{2} = x_{3}$ = (0.4, 0, 0), $x_{4}$ = (0, 0.5, 0), $x_{5}$ = (0, 0, 0.6), and semimajor axes (200, 220, 230, 230, 230) AU. For the illustrative thresholds 200 and 220 AU and minimum count four, Equation~\eqref{eq:A14} gives $Q_{200}$ = $(s_{1} + s_{2} + s_{3})^{2}$/3 + 2 and $Q_{220}$ = $(s_{2} + s_{3})^{2}$/2 + 2. Direct enumeration of the 32 shared sign vectors gives maximum values (7/3, 4, 5) with multiplicities (16, 8, 8). Using independent signs for the two thresholds gives multiplicities (384, 384, 256) among 1,024 combinations. The reference distributions differ even in this small example.
+
+These constructions identify boundaries of the full-coordinate group, not a general prohibition against randomization with dependent data. A different group preserving the true joint law may support a valid test, and a particular statistic can remain conservative even in the absence of full-group invariance. For actual TNOs, fixed estimated geometry, velocity-sensitive discovery and tracking, orbit-quality selection, dynamical stability filtering, and shared astrometric errors must be examined before asserting the joint reflection premise. The results of this appendix are conditional mathematical statements; they do not establish a real-catalog global p-value or revise the significance reported by \hyperlink{cite.sct26}{SCT26}.

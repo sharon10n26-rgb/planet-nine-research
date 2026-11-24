@@ -1,0 +1,16 @@
+\begin{deluxetable*}{>{\raggedright\arraybackslash}p{0.142\textwidth}>{\raggedright\arraybackslash}p{0.226\textwidth}>{\raggedright\arraybackslash}p{0.154\textwidth}>{\raggedright\arraybackslash}p{0.183\textwidth}>{\raggedright\arraybackslash}p{0.184\textwidth}}[!t]
+\tablecaption{\textbf{Frozen experimental designs.} Counts are planned / attempted / valid outer units per indicated cell; inherited cohorts use source-valid identities. Each physical family has its own parent population, shared only within that family where nesting is specified. Repository aliases identify immutable result revisions below.\label{tab:B1}}
+\tabletypesize{\small}
+\tablewidth{0pt}
+\tablehead{\colhead{\parbox[t]{0.142\textwidth}{\raggedright \textbf{Experiment}}} & \colhead{\parbox[t]{0.226\textwidth}{\raggedright \textbf{N; design}}} & \colhead{\parbox[t]{0.154\textwidth}{\raggedright \textbf{Mother size}}} & \colhead{\parbox[t]{0.183\textwidth}{\raggedright \textbf{Outer counts}}} & \colhead{\parbox[t]{0.184\textwidth}{\raggedright \textbf{Configuration and output}}}}
+\startdata
+CP9 primary / auxiliary & 50 / 25; $\kappa =0$ & 131,072 & 5,000/5,000/4,997; 5,000/5,000/5,000 & R9 \nolinkurl{cp9/config.json}; \nolinkurl{cp9/results/fpr.csv} \\
+CP10-A Population A & 50; $\kappa =1$, onset 250 AU; fixed CP9 geometry & Inherited & 4,997/4,997/4,997 & R10 \nolinkurl{cp10/config-a.json}; \nolinkurl{cp10/results/a/power.csv} \\
+CP10-A physical-forward & 50; $\kappa =1$, onset 250 AU & 131,072 & 2,000/2,000/1,999 & R10 same configuration and \nolinkurl{power.csv}; physical mode \\
+CP10-A null training & 25 / 50; $\kappa =0$ & 131,072 & 5,000/5,000/5,000; 5,000/5,000/4,999 & R10 \nolinkurl{cp10/config-a.json}; \nolinkurl{cp10/results/a/calibration.csv} \\
+CP10-B Population C & Nested 25, 50, 100; $\kappa =1$, onset 250 AU & 262,144 & 3,000/3,000/3,000 at each N & R10 \nolinkurl{cp10/config-b.json}; \nolinkurl{cp10/results/b/scaling.csv} \\
+CP11 P0 & Nested 25, 50, 100; $\kappa =0$; S1/S2 $\times$ 11 $\eta$ doses & 524,288 & 3,000/3,000/3,000 per cell & R11 \nolinkurl{cp11/config.json}; \nolinkurl{cp11/results/fpr.csv} \\
+CP11 P2 & 25 / 50; CP9 geometry; seven $\eta$ doses & Inherited & 5,000 / 4,997 source-valid, respectively & R11 same configuration and \nolinkurl{fpr.csv}; P2-25/P2-50 \\
+CP11 P3 & Nested 25, 50, 100; CP10-B complete null families; five $\rho$ doses & Inherited & 2,997/2,997/2,997 per cell & R11 same configuration and \nolinkurl{fpr.csv}; \nolinkurl{source-cohorts.txt} in results \\
+\enddata
+\end{deluxetable*}

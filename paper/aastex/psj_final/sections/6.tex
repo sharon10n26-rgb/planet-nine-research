@@ -1,0 +1,51 @@
+\section{Discussion, Decision Guide, and Conclusions}\label{sec:6}
+
+\subsection{Answers to the Research Questions}\label{sec:6.1}
+
+Synthesizing the analytical derivations and protocol-frozen 3D synthetic experiments across Sections 2--5 yields three bounded answers to the research questions posed in Section~\ref{sec:1.3}.
+
+\textbf{RQ1 (Scan-induced false positives):} Evaluating a single-threshold asymptotic reference at the maximum of a nested semimajor-axis scan produces substantial false-positive inflation in isotropic synthetic catalogs. At $N = 50$, uncalibrated maxScore rejected 785/4,997 surveys (15.71\% [14.71\%, 16.75\%]), exceeding synchronized Global Score (221/4,$997 = 4.42$\% [3.87\%, 5.03\%]) by +11.29 percentage points (95\% paired CI [+10.21, +12.33] pp). As shown by the Fixed 200 AU diagnostic (Section~\ref{sec:3.2}), local asymptotic $\chi ^{2}$ references are not exact in finite samples, so this +11.29 pp excess reflects the combined behavior of threshold selection and finite-sample local approximation rather than a pure causal decomposition of look-elsewhere distortion alone.
+
+\textbf{RQ2 (Finite-sample conditional calibration):} Our evidence separates cleanly into three epistemic tiers:
+
+\begin{itemize}
+
+\item \textbf{PROVED:} Conditional on discovery geometries and exogenous survey/selection variables C = (G, Z, $I_{\mathrm{sel}}$), if the entire branch-sign vector S satisfies joint reflection-group invariance under $G_{\mathrm{flip}}$ and the prespecified full nested scan is applied identically to the observed and all transformed sign vectors, the Monte Carlo p-value $p_{\mathrm{MC}}$ obeys the finite-sample Type I error upper bound Pr($p_{\mathrm{MC}} \le  \alpha$ | C, $H_{0}$) $\le$ $\alpha$ (Proposition~\ref{prop:rank}).
+
+\item \textbf{SIMULATED:} Protocol-frozen 3D synthetic null simulations (CP9) are consistent with $this \le  5$\% upper bound, yielding empirical FPRs of 4.42\% at $N = 50$ and 4.96\% at $N = 25$.
+
+\item \textbf{OPEN:} Joint discovery, tracking, orbit-determination, and long-term stability symmetry in real TNO catalogs remains unaudited; Proposition~\ref{prop:rank} is a conditional mathematical guarantee and does not establish that real astronomical catalogs satisfy its premise.
+
+\end{itemize}
+
+\textbf{RQ3 (Power and onset localization):} Under injected clustering in Population A ($N = 50$, $\kappa  = 1$, $a_{\mathrm{onset}} = 250$ AU, +z), nominal Global Score reaches 56.65\% (2,831/4,997) power compared with 21.73\% (1,086/4,997) for nominal Bonferroni. Once both rules are empirically calibrated toward similar null FPRs (external CP9 FPRs of 4.38\% and 4.30\%), approximately size-targeted power becomes 56.35\% versus 56.37\% (paired difference $-$0.02 pp [$-$0.98, +0.94] pp). Thus, a large nominal power gap does not establish superior efficiency at comparable Type I error, nor does a zero-spanning interval prove strict equivalence; rather, Global Score's practical feature is calibrating directly from the observed dataset under joint reflection-group symmetry without relying on a synthetic training generator. Across Population C's unified 262,144-object pool, power scales from 32.87\% ($N = 25$) to 62.40\% ($N = 50$) and 92.10\% ($N = 100$) alongside linear growth in geometric information tr(V). However, global detection does not imply sharp onset recovery: in Population A, the winning cutoff $a^*$ falls $within \pm 20$ AU of the injected 250 AU onset in 52.45\% (2,621/4,997) of trials (median absolute error 20.0 AU), a synthetic localization uncertainty that cannot be extrapolated to Planet Nine's orbital semimajor axis.
+
+\textbf{RQ3 (Robustness and validity boundaries):} The CP11 stress tests confirm that symmetry violations can mimic clustering under $\theta  = 0$. Geometrically coherent branch preference (S2, $N = 50$, $\eta  = +0.4$) raises empirical FPR to 11.60\% (348/3,000), while direction-structured joint sign dependence with strictly 50/50 margins (P3, $N = 50$, $\rho  = 0.25$) inflates FPR to 16.85\% (505/2,997; 64.46\% at $\rho  = 0.50$). Both results represent controlled synthetic stress tests rather than measured survey parameters, demonstrating that scan-based clustering claims require joint---not merely marginal---verification of mirror-branch symmetry.
+
+Taken together, these findings shift how statistical evidence for distant-TNO clustering should be evaluated: credible scan-based inference requires simultaneous control of post-selection multiplicity, explicit separation of clustering detection from onset estimation, and joint---not merely marginal---verification of mirror-branch symmetry.
+
+\subsection{Limitations, Decision Guide, and Conclusions}\label{sec:6.2}
+
+To translate these findings into actionable guidance, Table~\ref{tab:4} maps five data and modeling regimes to the inferences they support, the validations required, and the claims that remain unsupported.
+
+\input{tables/4}
+
+Six concrete limitations bound the present work:
+
+\textbf{1. Unaudited real-survey symmetry and orbit covariance:} Real discovery/tracking efficiencies (A2), counterfactual mirror stability filtering (A4), cross-object dependence (A5), and discovery-epoch orbit-covariance propagation (OBS) remain unverified.
+
+\textbf{2. Incomplete public \hyperlink{cite.sct26}{SCT26} archive:} The full author-frozen 60-object catalog, clone initial conditions, and historical discovery-epoch solutions from \hyperlink{cite.sct26}{SCT26} are not publicly archived in full (Section~\ref{sec:5.3}).
+
+\textbf{3. Monte Carlo tail resolution:} Fixing $B = 199$ suits $\alpha  = 0.05$ calibration studies but cannot resolve $3\sigma$ or $5\sigma$ discovery tails (Section~\ref{sec:2.4}).
+
+\textbf{4. Open 3D LRT comparison:} Formal 3D large-sample calibration and approximately size-targeted power comparisons between \hyperlink{cite.sct26}{SCT26}'s likelihood-ratio statistic and our Score statistic remain open (2D diagnostic budgets are retained in Appendix~\ref{sec:B}).
+
+\textbf{5. Synthetic model idealization:} Our uniform a $\in$ [200, 500] AU parent pool, step onset at 250 AU, single +z direction, and idealized two-field sky windows do not replicate the steep semimajor-axis distribution or real cadence of DES, OSSOS, or Rubin/LSST.
+
+\textbf{6. Scope of mathematical guarantees:} All proved results establish conditional statistical properties of the test procedure, not physical constraints on an unseen outer planet.
+
+Accordingly, any future effort to compute a certified global significance on real distant TNOs should follow a strict four-step sequence: (1) verify the complete frozen object catalog and discovery-epoch state vectors; (2) audit orbit-determination covariance propagation, counterfactual inbound/outbound tracking efficiencies, and blinded N-body stability classification; (3) establish or validate an appropriate joint null reference---either certifying reflection-group invariance or adopting a characterized forward survey simulator such as Sorcha (\hyperlink{cite.holman}{Holman et al. 2025}; \hyperlink{cite.merritt}{Merritt et al. 2025}); and (4) only then execute high-resolution (large-B) full-scan global significance tests.
+
+\textbf{Contribution and concluding remarks:} This work builds directly on established foundations---specifically the 3D double-solution conditional geometry and semimajor-axis scanning of \hyperlink{cite.sct25}{SCT25} and \hyperlink{cite.sct26}{SCT26}, finite-group maxT randomization theory (\hyperlink{cite.rw05}{Romano \& Wolf 2005}; \hyperlink{cite.phipson}{Phipson \& Smyth 2010}; \hyperlink{cite.hemerik}{Hemerik \& Goeman 2018}), and odds-ratio sensitivity analysis (\hyperlink{cite.rosen}{Rosenbaum \& Silber 2009}). Rather than claiming invention of conditional likelihoods or randomization tests, our contribution is the specialized 3D natural-parameter Score construction, explicit mathematical hierarchy of validity conditions, and protocol-frozen synthetic quantification of scan calibration, approximately size-targeted power, onset localization limits, and selection/dependence failure boundaries. As upcoming wide-field surveys expand the census of distant TNOs, pairing scan-aware calibration with joint selection audits will be essential for distinguishing genuine outer solar system structure from statistical and observational artifacts.
+
+\textbf{AI Assistance Disclosure and Data Availability:} Large language models and AI coding agents were used under student direction to assist with mathematical verification, simulation scripting, literature cross-checking, and manuscript drafting; all research decisions, protocol freezes, verification checks, and iterative revisions are documented in the companion Research Note. Protocol-frozen simulation configurations, audit logs, and numerical outputs (CP4--CP12) are archived in the project repository and will be indexed in Appendices A--C upon final compilation.
