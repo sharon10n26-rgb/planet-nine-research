@@ -1,0 +1,10 @@
+CP12 deterministic archive verification
+Baseline: 05dcc2e30790121ab859869cbee40106db064495
+Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0
+Command: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python cp12/audit_archive.py
+Final execution: exit 0. Results: cp12/verified-numbers.json
+CP9: checked valid p vectors and row IDs against all frozen shards, as well as rates, exact intervals and paired differences.
+CP10: checked main conditional/physical scenario, nominal and calibrated decisions, matched comparisons, external CP9 calibration, onset coverage and the enlarged population's N=25/50/100 main alternative.
+CP11: checked 109 rows, all 66 simultaneous physical intervals, 28 physical-minus-fixed contrasts, 12 grid-boundary entries and P3 archived sign summaries.
+Original SHA-256 manifests: 137 CP9, 981 CP10-A, 531 CP10-B and 227 CP11 entries verified.
+No simulated surveys, model fits or real-data significance tests were initiated.

@@ -138,3 +138,13 @@ Codex 技术决定：A 的场景各用独立随机子流。经验校准以训练
 > Checkpoint 11 — Selection Asymmetry, Joint Exchangeability Failure and Robustness Boundaries
 
 学生明确指定唯一主要终点、网格及 6% 下限规则，原文见归档。Codex 的技术选择另列：不同设置跨家族独立、家族内共用均匀标记及翻转前缀。P3 完整家族要求三个 N 均有归档。P0 多重性家族为 66 项，包含重复零条件，并采用 Bonferroni 精确同时区间。 [完整学生指令](cp11/record/user-prompt.md) · [冻结协议](PROTOCOL_CP11.md)
+
+## 2026-11-24｜CP11 限定批准与 CP12 授权
+
+学生原文：
+
+> 我正式批准 CP11 在其冻结设计范围内完成。
+
+> 本轮所有科研判断由学生和 ChatGPT 审查确定。Codex 负责检索原始资料、提取证据、核对数据、发现冲突和整理可追溯研究材料。
+
+技术记录：已把原文阈值扫描、三种 N50 功效总体、size-targeted 校准、真实字段可行性分开登记。论文定位、课程使用方式、§5.1 范围和 Table 3 由学生决定，本轮没有代选。 [学生待决表](CP12_STUDENT_DECISION_SHEET.md)
