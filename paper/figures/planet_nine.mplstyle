@@ -1,0 +1,18 @@
+# PHYS1002 publication defaults. Set figure dimensions per layout.
+font.family: Liberation Sans
+font.size: 9
+mathtext.fontset: stixsans
+axes.titlesize: 10
+axes.labelsize: 9
+xtick.labelsize: 8
+ytick.labelsize: 8
+legend.fontsize: 8
+text.color: 242424
+lines.linewidth: 1.1
+patch.linewidth: 0.7
+axes.linewidth: 0.7
+figure.facecolor: white
+savefig.facecolor: white
+savefig.dpi: 450
+pdf.fonttype: 42
+svg.fonttype: none

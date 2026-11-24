@@ -1,3 +1,18 @@
 # Figure 1 caption
 
-**Figure 1.** Mirror-orbit geometry and synchronized randomization for the global Score test. **(A)** The observed heliocentric direction \(u\) and the directed orbital pole \(\hat{\mathbf{J}}\) define \(t=\hat{\mathbf{J}}\times u\). For the illustrated \(\phi=40^\circ\), the unit perihelion directions \(\hat{\mathbf{e}}_\pm=m\pm x\) share the midpoint \(m=u\cos\phi\). The half-difference \(x=t\sin\phi\) is shown translated for clarity. The plus branch is inbound and the minus branch is outbound. **(B)** Each replicate draws one uniform element of the sign-flip group and applies it to the full observed vector \(S\). The resulting \(S^{(b)}\) is restricted to each nested subset with \(a_i\geq a_{\min}\). The grid spans 200–440 AU in 10 AU steps, with at least ten objects required per cut. The reference statistic is the maximum \(Q_a\) over eligible cuts. Bars depict shared object membership schematically.
+AASTeX caption for use inside the figure environment. AASTeX supplies the figure number.
+
+~~~latex
+\caption{Mirror-orbit geometry and synchronized randomization.
+(A) The observed direction $u$ and directed pole $\hat{\mathbf J}$
+define $t=\hat{\mathbf J}\times u$. At $\phi=40^\circ$,
+$\hat{\mathbf e}_{\pm}=m\pm x$ are the inbound ($+$) and outbound ($-$)
+unit perihelion directions. The half-difference $x$ is translated
+parallel to $u$ for legibility.
+(B) Each replicate applies one uniformly drawn sign flip to the entire
+observed vector. Sorting objects by decreasing semimajor axis makes
+every eligible cut a prefix of the same transformed vector. Higher
+cuts retain no more objects. The replicate statistic $T_b$ is the
+largest Score across cuts with at least ten objects.
+\label{fig:mirror-scan}}
+~~~
