@@ -28,13 +28,13 @@ The current manuscript §4.1 and the Figure 3A–B placeholder were read in Goog
 
 - Nominal Global Score − Bonferroni = +34.92 pp (95% paired CI [+33.32, +36.45] pp).
 - Approximately size-targeted Global Score − Bonferroni = −0.02 pp (95% paired CI [−0.98, +0.94] pp).
-- Both contrasts and their intervals are taken directly from the unique Global/Bonferroni rows of `paired.csv`. The two pointwise intervals on the plot are not used to construct the paired intervals. Contrast values and the caption share those source rows.
+- Both contrasts and their intervals are taken directly from the unique Global/Bonferroni rows of `paired.csv`. The two pointwise intervals on the plot are not used to construct the paired intervals. Each on-figure annotation and the caption use the same paired row.
 - Independent synthetic null training targeted 5% using empirical critical values and randomized boundary decisions. CP9 was separate from training and previously used in method exploration. Its four validation FPRs differ. The near-zero estimated calibrated difference does not establish equality of true power.
 
 ## Typography and publication-size QA
 
 - Uses the [Figure 1 shared style](../planet_nine.mplstyle) with Liberation Sans, 9–10 pt labels, 8 pt ticks, and 11.5 pt bold panel identifiers. Figure 1 blue and rust are paired with diamond and square markers. Open circle and triangle marks distinguish the fixed and oracle references in grayscale.
 - 7.10 × 2.65 in at final two-column width. PNG at 450 dpi. The export is 3195 × 1192 px. The PDF is vector with embedded fonts, and SVG text remains editable with Liberation Sans and compatible fallback families.
-- Reviewed the actual PNG and vector PDF at publication size in color and grayscale, with an independent SVG render. Point and interval marks are separated by row; axes remain aligned and labels and titles remain within the canvas.
+- Reviewed the actual PNG and vector PDF at publication size in color and grayscale, with an independent SVG render. Point and interval marks are separated by row; axes remain aligned. Rendered bounding-box assertions verify that the contrast lines lie above the plotting areas and below the titles, with all headers inside the canvas.
 
 Reproduce from the repository root with `python paper/figures/figure3ab/plot_figure3ab.py`. Python 3.12.14 and Matplotlib 3.10.8 were used. No simulation, fitting, or interval calculation was performed.

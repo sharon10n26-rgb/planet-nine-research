@@ -104,14 +104,15 @@ def load_and_validate():
     return powers, pairs, calibration
 
 
-def plot(powers):
+def plot(powers, pairs):
     plt.style.use(STYLE)
     findfont(FontProperties(family=plt.rcParams["font.family"]), fallback_to_default=False)
     plt.rcParams["svg.hashsalt"] = "phys1002-figure3ab"
     fig, axes = plt.subplots(1, 2, sharex=True, sharey=True, figsize=SIZE)
-    fig.subplots_adjust(left=.168, right=.973, top=.821, bottom=.235, wspace=.17)
+    fig.subplots_adjust(left=.168, right=.973, top=.764, bottom=.224, wspace=.17)
     positions = tuple(range(len(METHODS) - 1, -1, -1))
     axes[0].set_yticks(positions, labels=LABELS, fontsize=9)
+    headers = []
     for axis, rule, title, panel in zip(axes, DECISIONS, TITLES, "(A) (B)".split(), strict=True):
         axis.set(xlim=LIMIT, ylim=(-.55, 3.55), xticks=TICKS)
         axis.xaxis.grid(True, linewidth=.55, color="#e4e4e4")
@@ -120,16 +121,23 @@ def plot(powers):
         axis.tick_params(axis="y", length=0, pad=8)
         axis.spines[["top", "right"]].set_visible(False)
         axis.spines[["bottom", "left"]].set_color("#4c4c4c")
-        axis.text(0, 1.14, panel, transform=axis.transAxes, va="center", fontsize=11.5, weight="bold")
-        axis.text(.141, 1.14, title, transform=axis.transAxes, va="center", fontsize=9.5, weight="bold")
+        label = axis.text(0, 1.31, panel, transform=axis.transAxes, va="center",
+                          fontsize=11.5, weight="bold")
+        heading = axis.text(.141, 1.31, title, transform=axis.transAxes, va="center",
+                            fontsize=9.5, weight="bold")
+        annotation = axis.text(0, 1.125, paired_label(pairs[rule]), transform=axis.transAxes,
+                               va="center", fontsize=9)
+        headers.append((axis, label, heading, annotation))
 
         for y, method, marker, color in zip(positions, METHODS, MARKERS, COLORS, strict=True):
             row = powers[rule, method]
             point, lo, hi = (100 * float(row[k]) for k in ("rate", "ci95_low", "ci95_high"))
-            style = {"markerfacecolor": color} if method in METHODS[:2] else {"markerfacecolor": "white"}
+            primary = method in METHODS[:2]
             artist = axis.errorbar(point, y, xerr=[[point - lo], [hi - point]], fmt=marker,
                                    markersize=3.3, color=color, markeredgewidth=.9,
-                                   elinewidth=1.05, capsize=2.8, capthick=.85, **style)
+                                   markerfacecolor=color if primary else "white",
+                                   elinewidth=1.15 if primary else .95,
+                                   capsize=2.8, capthick=.85)
             trace, caps, bars = artist.lines
             assert tuple(trace.get_xdata()) == (point,) and tuple(trace.get_ydata()) == (y,)
             segment = bars[0].get_segments()[0]
@@ -139,7 +147,22 @@ def plot(powers):
         assert tuple(axis.get_xticks()) == TICKS and axis.get_xlim() == LIMIT
     assert tuple(label.get_text() for label in axes[0].get_yticklabels()) == LABELS
     fig.supxlabel("Detection power (%)", x=.568, y=.057, fontsize=10)
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+    for axis, label, heading, annotation in headers:
+        panel_box, title_box, note_box = (
+            artist.get_window_extent(renderer) for artist in (label, heading, annotation)
+        )
+        assert panel_box.x1 < title_box.x0
+        assert axis.bbox.y1 < note_box.y0 < note_box.y1 < min(panel_box.y0, title_box.y0)
+        for box in (panel_box, title_box, note_box):
+            assert fig.bbox.x0 <= box.x0 < box.x1 <= fig.bbox.x1
+            assert fig.bbox.y0 <= box.y0 < box.y1 <= fig.bbox.y1
     return fig
+
+
+def paired_label(row):
+    return f"Global − Bonferroni = {percent(row['difference'], signed=True)} pp"
 
 
 def pair_string(row):
@@ -151,7 +174,7 @@ def caption(pairs, calibration):
     global_fpr = percent(calibration["global"]["validation_rate"])
     bonferroni_fpr = percent(calibration["bonferroni"]["validation_rate"])
     return (
-        f"Detection power in Population A ({TRIALS:,} valid CP9 discovery geometries, N = 50). "
+        f"Detection power in CP10-A Population A ({TRIALS:,} valid CP9 discovery geometries, N = 50). "
         "Conditional branch signs are tilted with κ = 1 along +z only above the injected "
         "onset of 250 AU. Whiskers are two-sided 95% Clopper–Pearson intervals. "
         "(A) Nominal rules use α = 0.05. (B) Approximately size-targeted rules use "
@@ -206,7 +229,7 @@ def validation(powers, pairs, calibration):
         f"- Approximately size-targeted Global Score − Bonferroni = {pair_string(pairs['matched'])}.",
         "- Both contrasts and their intervals are taken directly from the unique Global/Bonferroni "
         "rows of `paired.csv`. The two pointwise intervals on the plot are not used to construct "
-        "the paired intervals. Contrast values and the caption share those source rows.",
+        "the paired intervals. Each on-figure annotation and the caption use the same paired row.",
         "- Independent synthetic null training targeted 5% using empirical critical values "
         "and randomized boundary decisions. CP9 was separate from training and previously "
         "used in method exploration. Its four validation FPRs differ. The near-zero "
@@ -221,7 +244,8 @@ def validation(powers, pairs, calibration):
         "with Liberation Sans and compatible fallback families.",
         "- Reviewed the actual PNG and vector PDF at publication size in color and grayscale, "
         "with an independent SVG render. Point and interval marks are separated by row; "
-        "axes remain aligned and labels and titles remain within the canvas.",
+        "axes remain aligned. Rendered bounding-box assertions verify that the contrast lines "
+        "lie above the plotting areas and below the titles, with all headers inside the canvas.",
         "", "Reproduce from the repository root with "
         "`python paper/figures/figure3ab/plot_figure3ab.py`. "
         "Python 3.12.14 and Matplotlib 3.10.8 were used. No simulation, fitting, or interval calculation was performed.",
@@ -235,7 +259,7 @@ def main():
     args = parser.parse_args()
 
     powers, pairs, calibration = load_and_validate()
-    fig = plot(powers)
+    fig = plot(powers, pairs)
     caption_text = caption(pairs, calibration)
     report_text = validation(powers, pairs, calibration)
     for row in pairs.values():
