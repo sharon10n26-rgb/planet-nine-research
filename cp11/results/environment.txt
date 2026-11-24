@@ -1,0 +1,5 @@
+3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ] Linux-6.18.57-x86_64-with-glibc2.41
+numpy 2.3.5 scipy 1.17.0 matplotlib 3.10.8
+cpu.max 200000 100000
+memory.max 8589934592
+Set OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1

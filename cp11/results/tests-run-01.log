@@ -1,0 +1,32 @@
+test_actual_physical_retain_first_and_nesting (test_cp11.CP11.test_actual_physical_retain_first_and_nesting) ... ok
+test_cp8_reflection_keeps_cp7_orientation_and_candidates (test_cp11.CP11.test_cp8_reflection_keeps_cp7_orientation_and_candidates) ... ERROR
+test_efficiency_odds_bayes_and_mirror (test_cp11.CP11.test_efficiency_odds_bayes_and_mirror) ... ok
+test_frozen_cp7_scan_matches_cp9_and_explicit_vectors (test_cp11.CP11.test_frozen_cp7_scan_matches_cp9_and_explicit_vectors) ... FAIL
+test_rng_roles_and_old_namespace_root_separation (test_cp11.CP11.test_rng_roles_and_old_namespace_root_separation) ... ok
+test_shared_probability_exact_enumeration_and_cp7_counterexample (test_cp11.CP11.test_shared_probability_exact_enumeration_and_cp7_counterexample) ... ok
+test_spectral_rank_and_guard_band (test_cp11.CP11.test_spectral_rank_and_guard_band) ... ok
+
+======================================================================
+ERROR: test_cp8_reflection_keeps_cp7_orientation_and_candidates (test_cp11.CP11.test_cp8_reflection_keeps_cp7_orientation_and_candidates)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/work/cp10-git/cp11/tests/test_cp11.py", line 39, in test_cp8_reflection_keeps_cp7_orientation_and_candidates
+    mirror = reflected(states)
+             ^^^^^^^^^^^^^^^^^
+  File "/workspace/work/cp10-git/cp8/orbital_state.py", line 125, in reflected
+    c, s = np.cos(2*g.nu), np.sin(2*g.nu)
+                    ^^^^
+AttributeError: 'tuple' object has no attribute 'nu'
+
+======================================================================
+FAIL: test_frozen_cp7_scan_matches_cp9_and_explicit_vectors (test_cp11.CP11.test_frozen_cp7_scan_matches_cp9_and_explicit_vectors)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/work/cp10-git/cp11/tests/test_cp11.py", line 119, in test_frozen_cp7_scan_matches_cp9_and_explicit_vectors
+    self.assertGreaterEqual(got["ties"],1)
+AssertionError: 0 not greater than or equal to 1
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.739s
+
+FAILED (failures=1, errors=1)

@@ -1,0 +1,12 @@
+test_actual_physical_retain_first_and_nesting (test_cp11.CP11.test_actual_physical_retain_first_and_nesting) ... ok
+test_cp8_reflection_keeps_cp7_orientation_and_candidates (test_cp11.CP11.test_cp8_reflection_keeps_cp7_orientation_and_candidates) ... ok
+test_efficiency_odds_bayes_and_mirror (test_cp11.CP11.test_efficiency_odds_bayes_and_mirror) ... ok
+test_frozen_cp7_scan_matches_cp9_and_explicit_vectors (test_cp11.CP11.test_frozen_cp7_scan_matches_cp9_and_explicit_vectors) ... ok
+test_rng_roles_and_old_namespace_root_separation (test_cp11.CP11.test_rng_roles_and_old_namespace_root_separation) ... ok
+test_shared_probability_exact_enumeration_and_cp7_counterexample (test_cp11.CP11.test_shared_probability_exact_enumeration_and_cp7_counterexample) ... ok
+test_spectral_rank_and_guard_band (test_cp11.CP11.test_spectral_rank_and_guard_band) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.806s
+
+OK
