@@ -1,0 +1,5 @@
+benchmark_P0: 12 planned families
+benchmark_P2-25: 12 planned families
+benchmark_P2-50: 12 planned families
+benchmark_P3: 12 planned families
+{'P0': True, 'P2': True, 'P3': True}

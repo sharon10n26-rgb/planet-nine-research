@@ -128,3 +128,13 @@
 > CP10-A 为首要工作。CP10-B 是独立的预指定次级研究，必须在 A 已完整交付、B 的技术与预算门槛全部通过后才能启动。不得根据 A 的 Power 高低决定是否执行 B。
 
 Codex 技术决定：A 的场景各用独立随机子流。经验校准以训练样本中 p 值的下尾次序统计量为阈值，使用独立边界均匀变量处理离散性。配对差用 Discordant Bernoulli 概率的保守同时区间。B 的根另立，使用统一母体及单一均匀排列前缀，独立检查预算和候选数。 [学生原文摘录](cp10/record/student-directive.md) · [A 协议](PROTOCOL_CP10_A.md)
+
+## 2026-11-24｜CP10 限定批准与 CP11 授权
+
+学生决定原文：
+
+> 我正式批准 CP10-A、CP10-B 在各自冻结协议范围内的技术交付及限定统计结论，并授权开展：
+>
+> Checkpoint 11 — Selection Asymmetry, Joint Exchangeability Failure and Robustness Boundaries
+
+学生明确指定唯一主要终点、网格及 6% 下限规则，原文见归档。Codex 的技术选择另列：不同设置跨家族独立、家族内共用均匀标记及翻转前缀。P3 完整家族要求三个 N 均有归档。P0 多重性家族为 66 项，包含重复零条件，并采用 Bonferroni 精确同时区间。 [完整学生指令](cp11/record/user-prompt.md) · [冻结协议](PROTOCOL_CP11.md)

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/work/cp10-git/cp11/analyze.py", line 323, in <module>
+    main()
+  File "/workspace/work/cp10-git/cp11/analyze.py", line 282, in main
+    reviewed = audit_first(metadata,columns,batch)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/cp10-git/cp11/analyze.py", line 114, in audit_first
+    assert w["source"]==m["source"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

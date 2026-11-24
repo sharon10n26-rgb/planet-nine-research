@@ -111,7 +111,8 @@ def audit_first(all_meta, columns, batch):
         else:
             w = works[index]
             a,x = w["a"],w["x"]
-            assert w["source"]==m["source"]
+            # JSON object keys are strings even when source N keys are integers.
+            assert json.loads(json.dumps(w["source"])) == m["source"]
             if batch == DEPENDENCE:
                 u = rng(C,d,index,"innovation").random(len(a))
                 latent = 1 if rng(C,d,index,"latent").integers(2) else -1
