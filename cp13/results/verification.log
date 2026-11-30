@@ -1,0 +1,2 @@
+Real audit: 28 raw digests, 24 geometries, 29 thresholds; max spectral error 1.42e-14, observed Q error 3.11e-15.
+Directional audit: 30,000 archived slots; all geometry joins, rejection counts, paired cells, localization and exact intervals matched up to 1e-12.
