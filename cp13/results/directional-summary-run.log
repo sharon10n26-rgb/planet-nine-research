@@ -1,0 +1,2 @@
+Validated 29991/30000 planned direction rows; both historical +z counts match.
+Primary paired result: {'N': 50, 'first': 'x', 'second': 'z', 'outcome': 'rejection', 'role': 'primary', 'n_paired': 4997, 'first_only': np.int64(547), 'second_only': np.int64(1808), 'both': np.int64(1023), 'neither': np.int64(1619), 'difference': np.float64(-0.2523514108465079), 'conservative_lo95': -0.2774937646386778, 'conservative_hi95': -0.22683119757764153}
