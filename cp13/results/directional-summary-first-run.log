@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/work/cp10-git/cp13/src/summarize.py", line 135, in <module>
+    main()
+  File "/workspace/work/cp10-git/cp13/src/summarize.py", line 105, in main
+    np.testing.assert_allclose([row['reject_lo95'],row['reject_hi95']],
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=0, atol=2e-14
+
+Mismatched elements: 1 / 2 (50%)
+Max absolute difference among violations: 3.86357613e-14
+Max relative difference among violations: 6.99081745e-14
+ ACTUAL: array([0.552664, 0.580338])
+ DESIRED: array([0.552664, 0.580338])

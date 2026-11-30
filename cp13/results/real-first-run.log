@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/work/cp10-git/cp13/src/real_geometry.py", line 281, in <module>
+    main()
+  File "/workspace/work/cp10-git/cp13/src/real_geometry.py", line 237, in main
+    record = {'designation':object_id, 'spkid':r['spkid'], 'legacy_a_au':r['legacy_a'],
+                                                                         ~^^^^^^^^^^^^
+KeyError: 'legacy_a'

@@ -1,0 +1,21 @@
+N=50 geometry rows processed=500 failed=0
+N=50 geometry rows processed=1000 failed=0
+N=50 geometry rows processed=1500 failed=0
+N=50 geometry rows processed=2000 failed=0
+N=50 geometry rows processed=2500 failed=0
+N=50 geometry rows processed=3000 failed=0
+N=50 geometry rows processed=3500 failed=0
+N=50 geometry rows processed=4000 failed=0
+N=50 geometry rows processed=4500 failed=0
+N=50 {'geometry_valid': 4997, 'geometry_insufficient': 3, 'failed': 0, 'processed': 4997}
+N=25 geometry rows processed=500 failed=0
+N=25 geometry rows processed=1000 failed=0
+N=25 geometry rows processed=1500 failed=0
+N=25 geometry rows processed=2000 failed=0
+N=25 geometry rows processed=2500 failed=0
+N=25 geometry rows processed=3000 failed=0
+N=25 geometry rows processed=3500 failed=0
+N=25 geometry rows processed=4000 failed=0
+N=25 geometry rows processed=4500 failed=0
+N=25 geometry rows processed=5000 failed=0
+N=25 {'geometry_valid': 5000, 'geometry_insufficient': 0, 'failed': 0, 'processed': 5000}

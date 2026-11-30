@@ -1,0 +1,13 @@
+test_apses (test_geometry_direction.ExtensionTests.test_apses) ... ok
+test_elliptic_branches_and_elements (test_geometry_direction.ExtensionTests.test_elliptic_branches_and_elements) ... ok
+test_frozen_inputs (test_geometry_direction.ExtensionTests.test_frozen_inputs) ... ok
+test_geometry_units_and_plane_anisotropy (test_geometry_direction.ExtensionTests.test_geometry_units_and_plane_anisotropy) ... ok
+test_missing_sign_changes_only_descriptive_count (test_geometry_direction.ExtensionTests.test_missing_sign_changes_only_descriptive_count) ... ok
+test_onset_strict_and_logistic_direction (test_geometry_direction.ExtensionTests.test_onset_strict_and_logistic_direction) ... ok
+test_paired_counts_and_exact_endpoints (test_geometry_direction.ExtensionTests.test_paired_counts_and_exact_endpoints) ... ok
+test_shared_flip_matches_independent_scalar_scan (test_geometry_direction.ExtensionTests.test_shared_flip_matches_independent_scalar_scan) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.251s
+
+OK
